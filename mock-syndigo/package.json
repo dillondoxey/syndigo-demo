@@ -1,0 +1,30 @@
+{
+  "name": "level-up-demo-pim",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/server.js",
+    "test:unit": "npm run build && node --test dist/test/*.test.js",
+    "test": "npm run test:build && node --test dist/test/*.test.js && node dist/test/mcp-e2e.js acceptance",
+    "test:stdio": "npm run test:build && node dist/test/mcp-e2e.js stdio",
+    "test:http": "npm run test:build && node dist/test/mcp-e2e.js http",
+    "test:public": "npm run build && node dist/test/mcp-e2e.js public",
+    "test:build": "npm --prefix ../syndigo-mcp run build && npm run build"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "csv-parse": "7.0.2",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "typescript": "~5.9.0"
+  }
+}

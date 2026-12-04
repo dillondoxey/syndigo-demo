@@ -1,0 +1,454 @@
+[
+  {
+    "id": "elsa-sleeves-us-retail-box",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Ravensburger",
+    "market": "US",
+    "gtin": "04050368981776",
+    "productName": "Disney Lorcana TCG: The First Chapter Elsa Card Sleeves",
+    "productType": "Trading Card Game",
+    "packageType": "BaseUnit",
+    "mpn": "11098177",
+    "sourceUrl": "https://www.ravensburger.us/en-US/pdp/11098177",
+    "identityUrl": "https://ravensburger.cloud/images/produktseiten/1200x1200/11098177.webp",
+    "identityEvidence": "The US store identifies article 11098177, EAN 4050368981776, as one retail pack of 65 Elsa sleeves from The First Chapter. Its photographs show the closed branded box, hang tab and full opposite face.",
+    "facts": "The labeled Box size entry gives 2.50 × 7.50 × 12.60 cm and is distinct from the Size entry. Under the GS1 branded-front convention for rigid hanging items (§§4.2–4.4.1), vertical extent includes the tab. The full box silhouette in the manufacturer’s original front view is about 674 px wide by 1127 px high, a ratio of 0.598. Only 7.50/12.60 (0.595) fits. The rear panel independently shows the tall, broad face. Actual lengths come from the manufacturer’s box specification.",
+    "supportingUrls": [
+      "https://ravensburger.cloud/images/produktseiten/1200x1200/11098177_1.webp",
+      "https://ref.gs1.org/standards/ppm/2.0.0/",
+      "https://www.ozone.bg/product/protektori-disney-lorcana-tcg-the-first-chapter-card-sleeves-elsa-65-br/",
+      "https://dl1.ravensburger.de/gpsr_compliance_support/11098177.pdf",
+      "https://product-files.ravensburger.cloud/declarations/739480.pdf"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "fillOnly": true,
+        "value": {
+          "Value": 7.5,
+          "UOM": "cm"
+        },
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "width",
+          "unit": "cm"
+        },
+        "sourceFact": "The 7.50 cm member of the Box size triple is the horizontal extent across the branded face. The full pack front has width/height ≈ 0.598; 7.50/12.60 ≈ 0.595. Ozone also lists approximately 12.7 × 7.6 × 2.54 cm for the package."
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "fillOnly": true,
+        "value": {
+          "Value": 12.6,
+          "UOM": "cm"
+        },
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "height",
+          "unit": "cm"
+        },
+        "sourceFact": "The 12.60 cm member is the vertical extent of the complete branded box and hang tab. The front and rear views both exclude the other numerical pairings. Ozone independently lists a 12.7 cm packaged edge."
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "fillOnly": true,
+        "value": {
+          "Value": 2.5,
+          "UOM": "cm"
+        },
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "depth",
+          "unit": "cm"
+        },
+        "sourceFact": "Box size specifies 2.50 cm as the remaining physical edge after the 7.50 × 12.60 cm front is identified. The upper panel shows the box thickness. Ozone independently lists a 2.54 cm packaged edge."
+      }
+    ],
+    "openQuestions": [
+      {
+        "attribute": "Choking Hazard Warning",
+        "detail": "The manufacturer’s exact-EAN compliance sheet identifies its photographed panel as Back flat. Neither that panel nor its linked EU declaration specifies the US choking-warning field. Inspect the remaining faces of the US box or obtain the manufacturer’s warning declaration."
+      },
+      {
+        "attribute": "Country of Origin",
+        "detail": "The back panel lists importer and manufacturer contact addresses. Obtain an origin-marked panel or declaration for the finished 65-sleeve US pack."
+      }
+    ]
+  },
+  {
+    "id": "fabled-trove-us-package-width",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Ravensburger",
+    "market": "US",
+    "gtin": "04050368986139",
+    "productName": "Disney Lorcana TCG: Fabled Illumineer’s Trove",
+    "productType": "Trading Card Game",
+    "packageType": "BaseUnit",
+    "mpn": "11098613",
+    "sourceUrl": "https://www.ravensburger.us/en-US/pdp/11098613",
+    "identityUrl": "https://ravensburger.cloud/images/produktseiten/1200x1200/11098613.webp",
+    "identityEvidence": "The US manufacturer page identifies the English Fabled Illumineer’s Trove under EAN 4050368986139 and article 11098613. Both US retailer records match this barcode.",
+    "facts": "Ravensburger's US product page lists box size in centimeters and shows the branded retail box. Both US retailers identify the wider edge as the package width, approximately 6.25 in (15.88 cm). Their reported height uses the short edge. Height and depth require verification of the GS1 default front on the sealed US retail package.",
+    "boxSpecification": {
+      "dimensions": [15.70, 15.70, 10.20],
+      "unit": "cm",
+      "orientation": "unlabeled",
+      "frontImageUrl": "https://ravensburger.cloud/images/produktseiten/1200x1200/11098613.webp",
+      "defaultFront": {
+        "geometry": "square-upright-branded-front",
+        "retailer": "Maziply Toys",
+        "sourceUrl": "https://www.maziply.com/products/disney-lorcana-tcg-fabled-illumineers-trove.js",
+        "retailSku": "RAVENSBURGER11098613",
+        "retailFrontAlt": "Front of Disney Lorcana Fabled Illumineer’s Trove package featuring Mickey Mouse in fantasy costume on carousel artwork, with bold logo and Ravensburger branding.",
+        "retailFrontUrl": "https://cdn.shopify.com/s/files/1/0863/0758/files/disney-lorcana-tcg-fabled-illumineers-trove-package-front.webp?v=1757512924",
+        "retailFrontSha256": "412230bdc4d9b176cea173b42a8eb1d9f72b9a10d696c47c4dfc9d5cce27d377",
+        "manufacturerFrontSha256": "51a30567ce0596ee97a9fdd266ac19424650b585bdac18e1b32449486c6e7a3c",
+        "retailPackagingSize": "4 x 6.25 x 6.25 (H x W x L) Inches",
+        "dimensionsSha256": "c58e1a8995dbf9d55628864198abeae6025658d5291e01565324d5d2dfd71b8c"
+      }
+    },
+    "supportingUrls": [
+      "https://www.maziply.com/products/disney-lorcana-tcg-fabled-illumineers-trove",
+      "https://www.entertainmentearth.com/product/disney-lorcana-set-9-fabled-illumineers-trove/ra8613",
+      "https://dl1.ravensburger.de/gpsr_compliance_support/11098613.pdf",
+      "https://product-files.ravensburger.cloud/declarations/781130.pdf"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "fillOnly": true,
+        "value": {
+          "Value": 15.7,
+          "UOM": "cm"
+        },
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "width",
+          "unit": "cm"
+        },
+        "sourceFact": "Both consumer-box orientations identify 15.70 cm as the horizontal width. Maziply specifies H × W × L with W = 6.25 in, and Entertainment Earth independently labels Packaging Width = 6.25 in. Use the manufacturer’s published precision."
+      }
+    ],
+    "openQuestions": [
+      {
+        "attribute": "Package Height",
+        "detail": "Ravensburger lists three box edges without axis labels. Verify the GS1 default front on the sealed US package for this GTIN before assigning package height."
+      },
+      {
+        "attribute": "Package Depth",
+        "detail": "Ravensburger lists three box edges without axis labels. Verify the GS1 default front on the sealed US package for this GTIN before assigning package depth."
+      },
+      {
+        "attribute": "Country of Origin",
+        "detail": "Maziply and Entertainment Earth list United States. The exact-item manufacturer compliance sheet provides a contents photo and its linked declaration concerns EU conformity. Obtain the origin-marked bottom panel or a declaration covering the complete US Trove."
+      },
+      {
+        "attribute": "Choking Hazard Warning",
+        "detail": "Maziply lists a small-parts warning; the manufacturer’s exact-ID sheet shows the opened contents. Check the sealed US Trove’s warning panel or obtain the US manufacturer declaration."
+      }
+    ]
+  },
+  {
+    "id": "fanatic-starter-pack-mediamarkt",
+    "simulated": false,
+    "kind": "retailer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "MediaMarkt",
+    "market": "US",
+    "gtin": "05713799806603",
+    "productName": "Warpaints Fanatic: Starter Set",
+    "productType": "Hobby Paint Set",
+    "packageType": "BaseUnit",
+    "mpn": "WP8066P",
+    "sourceUrl": "https://www.mediamarkt.hu/hu/product/_the-army-painter-warpaint-fanatic-starter-fest%C3%A9k-k%C3%A9szlet-wp8066-1473078.html",
+    "identityUrl": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+    "identityEvidence": "MediaMarkt pairs GTIN 5713799806603 and item 1473078 with the single Warpaint Fanatic Starter kit WP8066. The Army Painter’s US store redirects to its USD storefront. Its sole sellable variant, ID 47726447657235, SKU WP8066P, EAN 5713799806603, has the same variant ID, barcode and English retail-box photo in the manufacturer’s Hungarian and Dutch catalogs. The boxed set contains eleven 18 ml bottles, a brush, miniature and guide.",
+    "facts": "The Hungarian packaging-size field Csomag mérete (szé/ma/mé) (cm) specifies width 22.5 cm, height 15 cm and depth 3 cm. EC3D independently lists the same dimensions in millimeters. The US Bellford listing shows the kit SKU, but the Specifications block with 8.8 × 6.0 × 1.25 in identifies product code WP3006. Asmodee identifies WP3006 as a single Brigade Grey bottle, EAN 5713799300606. Those measurements cannot be assigned unambiguously to WP8066P.",
+    "supportingUrls": [
+      "https://thearmypainter.com/en-hu/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+      "https://thearmypainter.com/en-nl/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+      "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+      "https://bellfordtoysandhobbies.com/products/the-army-painter-warpaints-fanatic-starter-paint-set",
+      "https://shop.asmodee.ca/en/wp3000",
+      "https://ec3d.nl/en/products/warpaints-fanatic-starter-set",
+      "https://www.gametrade.it/Product/146585/The_Army_Painter_Warpaint_Fanatic_Starter_Set_WP8066P",
+      "https://www.philibertnet.com/en/start/132486-army-painter-warpaints-fanatic-starter-set-5713799806603.html"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "fillOnly": true,
+        "value": {
+          "Value": 22.5,
+          "UOM": "cm"
+        },
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "width",
+          "unit": "cm",
+          "packageDimensions": [
+            22.5,
+            15,
+            3
+          ]
+        },
+        "sourceFact": "The single kit’s Csomag mérete (szé/ma/mé) (cm) field is 22.5 / 15 / 3, explicitly ordering width, height and depth. Its width is 22.5 cm."
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "fillOnly": true,
+        "value": {
+          "Value": 15,
+          "UOM": "cm"
+        },
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "height",
+          "unit": "cm",
+          "packageDimensions": [
+            22.5,
+            15,
+            3
+          ]
+        },
+        "sourceFact": "The single kit’s Csomag mérete (szé/ma/mé) (cm) field is 22.5 / 15 / 3, explicitly ordering width, height and depth. Its height is 15 cm."
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "fillOnly": true,
+        "value": {
+          "Value": 3,
+          "UOM": "cm"
+        },
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "depth",
+          "unit": "cm",
+          "packageDimensions": [
+            22.5,
+            15,
+            3
+          ]
+        },
+        "sourceFact": "The single kit’s Csomag mérete (szé/ma/mé) (cm) field is 22.5 / 15 / 3, explicitly ordering width, height and depth. Its depth is 3 cm."
+      }
+    ],
+    "sourceMarket": "HU",
+    "marketEvidence": "The Army Painter’s US store redirects to its USD storefront. Its sole sellable variant, ID 47726447657235, SKU WP8066P, EAN 5713799806603, has the same variant ID, barcode and English retail-box photo in the manufacturer’s Hungarian and Dutch catalogs. The boxed set contains eleven 18 ml bottles, a brush, miniature and guide.",
+    "openQuestions": [
+      {
+        "attribute": "Country of Origin",
+        "detail": "For EAN 5713799806603, Gametrade lists Norway and Philibert lists Spain. Ask The Army Painter for the origin of the complete US set, including the brush and miniature, and applicable lot or revision."
+      }
+    ]
+  },
+  {
+    "id": "fanatic-starter-pack-ec3d",
+    "simulated": false,
+    "kind": "retailer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "EC3D",
+    "market": "US",
+    "gtin": "05713799806603",
+    "productName": "Warpaints Fanatic: Starter Set",
+    "productType": "Hobby Paint Set",
+    "packageType": "BaseUnit",
+    "mpn": "WP8066P",
+    "sourceUrl": "https://ec3d.nl/en/products/warpaints-fanatic-starter-set",
+    "identityUrl": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+    "identityEvidence": "EC3D identifies the retail kit as SKU WP8066P, EAN 5713799806603. The Army Painter’s US store redirects to its USD storefront. Its sole sellable variant, ID 47726447657235, SKU WP8066P, EAN 5713799806603, has the same variant ID, barcode and English retail-box photo in the manufacturer’s Hungarian and Dutch catalogs. The boxed set contains eleven 18 ml bottles, a brush, miniature and guide.",
+    "facts": "EC3D gives Packaging Size as 225 × 150 × 30 mm without naming the axes. The exact-GTIN MediaMarkt packaging field independently labels the matching three values as W × H × D. The US Bellford listing shows the kit SKU, but the Specifications block with 8.8 × 6.0 × 1.25 in identifies product code WP3006. Asmodee identifies WP3006 as a single Brigade Grey bottle, EAN 5713799300606. Those measurements cannot be assigned unambiguously to WP8066P.",
+    "supportingUrls": [
+      "https://thearmypainter.com/en-hu/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+      "https://thearmypainter.com/en-nl/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+      "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+      "https://bellfordtoysandhobbies.com/products/the-army-painter-warpaints-fanatic-starter-paint-set",
+      "https://shop.asmodee.ca/en/wp3000",
+      "https://www.mediamarkt.hu/hu/product/_the-army-painter-warpaint-fanatic-starter-fest%C3%A9k-k%C3%A9szlet-wp8066-1473078.html"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "fillOnly": true,
+        "value": {
+          "Value": 225,
+          "UOM": "mm"
+        },
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "unspecified",
+          "unit": "mm",
+          "packageDimensions": [
+            225,
+            150,
+            30
+          ]
+        },
+        "sourceFact": "Extra informatie lists Packaging Size 225 × 150 × 30 mm. Its 225 mm length is corroborative; MediaMarkt supplies the independent width label on the matching retail kit."
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "fillOnly": true,
+        "value": {
+          "Value": 150,
+          "UOM": "mm"
+        },
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "unspecified",
+          "unit": "mm",
+          "packageDimensions": [
+            225,
+            150,
+            30
+          ]
+        },
+        "sourceFact": "Extra informatie lists Packaging Size 225 × 150 × 30 mm. Its 150 mm length is corroborative; MediaMarkt supplies the independent height label on the matching retail kit."
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "fillOnly": true,
+        "value": {
+          "Value": 30,
+          "UOM": "mm"
+        },
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "unspecified",
+          "unit": "mm",
+          "packageDimensions": [
+            225,
+            150,
+            30
+          ]
+        },
+        "sourceFact": "Extra informatie lists Packaging Size 225 × 150 × 30 mm. Its 30 mm length is corroborative; MediaMarkt supplies the independent depth label on the matching retail kit."
+      }
+    ],
+    "sourceMarket": "NL",
+    "marketEvidence": "The Army Painter’s US store redirects to its USD storefront. Its sole sellable variant, ID 47726447657235, SKU WP8066P, EAN 5713799806603, has the same variant ID, barcode and English retail-box photo in the manufacturer’s Hungarian and Dutch catalogs. The boxed set contains eleven 18 ml bottles, a brush, miniature and guide."
+  },
+  {
+    "id": "jafar-us-display-pack-research",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Ravensburger",
+    "market": "US",
+    "gtin": "04050368985583",
+    "productName": "Disney Lorcana TCG: Reign of Jafar Booster Display Box",
+    "productType": "Trading Card Game",
+    "packageType": "BaseUnit",
+    "mpn": "11098558",
+    "sourceUrl": "https://www.ravensburger.us/en-US/pdp/11098558",
+    "identityUrl": "https://dl1.ravensburger.de/gpsr_compliance_support/11098558.pdf",
+    "identityEvidence": "The manufacturer’s English 24-booster display compliance sheet gives SKU 11098558, GTIN 4050368985583. Its US store and gallery depict the same display and three examples of the individual booster pack art.",
+    "facts": "The US gallery shows the open display and individual packs. Two US retailers give different weight descriptions; neither supplies sealed-unit gross-weight evidence.",
+    "supportingUrls": [
+      "https://product-files.ravensburger.cloud/declarations/739358.pdf",
+      "https://www.maziply.com/products/lorcana-tcg-reign-of-jafar-booster-display-box-24-packs",
+      "https://www.target.com/p/-/A-94681761",
+      "https://www.gamestop.com/toys-games/trading-cards/products/ravensburger-disney-lorcana-reign-of-jafar-chapter-8-booster-box/425860.html",
+      "https://ravensburger.cloud/images/produktseiten/1200x1200/11098558_1.webp",
+      "https://ravensburger.cloud/images/produktseiten/1200x1200/11098558_2.webp",
+      "https://ravensburger.cloud/images/produktseiten/1200x1200/11098558_3.webp"
+    ],
+    "claims": [],
+    "openQuestions": [
+      {
+        "attribute": "Package Weight",
+        "detail": "Maziply lists 1.2 lb without identifying gross weight. GameStop lists 5 lb as product weight, and Target labels 5 lb estimated ship weight. Obtain a sealed 24-pack display measurement or a supplier gross-weight specification."
+      },
+      {
+        "attribute": "Country of Origin",
+        "detail": "Maziply reports USA. Target permits domestic or imported stock. Verify the visible marking on the sealed display or a declaration specific to the US lots."
+      },
+      {
+        "attribute": "Choking Hazard Warning",
+        "detail": "Target and Maziply identify small parts. The maker’s exact-EAN compliance document shows the opened display and links an EU conformity declaration. Check the warning printed on the sealed US display."
+      },
+      {
+        "attribute": "Images",
+        "detail": "The US gallery’s three separate content views show individual booster wrapper art. Each of the linked 1200 × 1200 WebP files was inspected. Confirm whether the recipient accepts individual contents as secondary views and whether syndication is permitted."
+      }
+    ]
+  },
+  {
+    "id": "airlite-us-origin-research",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Turtle Beach",
+    "market": "US",
+    "gtin": "00840454402179",
+    "productName": "Turtle Beach Airlite Fit Wired Gaming Headset for Nintendo Switch 2 – White & Black",
+    "productType": "Headset",
+    "packageType": "BaseUnit",
+    "mpn": "TBS-8003-05",
+    "sourceUrl": "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack",
+    "identityUrl": "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/",
+    "identityEvidence": "Nintendo identifies the US white-and-black Switch 2 headset under SKU 127447 and UPC 00840454402179. Dateks identifies TBS-8003-05 under UPC 840454402179.",
+    "facts": "Turtle Beach’s US item identifies the model and finish. A European retailer identifies China in its specification.",
+    "supportingUrls": [
+      "https://www.dateks.lv/en/cenas/austinas/1272554-turtle-beach-headset-airlite-fit-nintendo-switch-black-white"
+    ],
+    "claims": [],
+    "openQuestions": [
+      {
+        "attribute": "Country of Origin",
+        "detail": "Dateks reports China for the matching GTIN in Europe. Obtain the US box’s origin marking or a Turtle Beach declaration with US shipment and lot coverage."
+      }
+    ]
+  },
+  {
+    "id": "tunic-deluxe-pack-research",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Fangamer",
+    "market": "US",
+    "gtin": "00850021028527",
+    "productName": "TUNIC Deluxe Edition – Nintendo Switch",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "mpn": "TUNIC-GAME-DX-SWITCH",
+    "sourceUrl": "https://www.fangamer.com/products/tunic-deluxe-edition-game",
+    "identityUrl": "https://www.fangamer.com/products/tunic-deluxe-edition-game.js",
+    "identityEvidence": "Fangamer’s variant names TUNIC-GAME-DX-SWITCH; PNP Games lists the deluxe slipcase contents and UPC 850021028527.",
+    "facts": "The manufacturer distinguishes the full Switch edition and its printed extras. Its store offers separate photographs of the outer box and inner Switch case.",
+    "supportingUrls": [
+      "https://pnpgamesonline.com/product/tunic-e10-switch/",
+      "https://www.nobleknight.com/P/2148374289/Tunic-Deluxe-Edition",
+      "https://www.sanborns.com.mx/producto/338315/tunic-deluxe-edition-nintendo-switch"
+    ],
+    "claims": [],
+    "openQuestions": [
+      {
+        "attribute": "Country of Origin",
+        "detail": "PNP Games in Canada reports Japan for this UPC. Confirm the completed US deluxe slipcase origin and distinguish any marking restricted to the game card or case."
+      },
+      {
+        "attribute": "Package Weight",
+        "detail": "PNP Games reports 0.295 lb as Weight and leaves its scope undefined. Weigh the sealed US deluxe slipcase or obtain a vendor record specifying gross weight."
+      },
+      {
+        "attribute": "Package Depth",
+        "detail": "Noble Knight lists the boxed US Switch deluxe game at 4.25 × 6.75 × 0.75 in with no axis labels. Sanborns gives a depth of 1 for the same UPC in Mexico without a unit. Verify the sealed slipcase, including the manual and other extras."
+      }
+    ]
+  }
+]

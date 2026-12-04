@@ -1,0 +1,3 @@
+[mcp_servers.syndigo_demo]
+command = "/bin/sh"
+args = ["syndigo-mcp/local-demo.sh"]

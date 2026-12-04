@@ -1,0 +1,16 @@
+# Machine-specific configuration and private feedback journals.
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.eml
+
+# Local installs, build outputs, and operating-system caches.
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.DS_Store

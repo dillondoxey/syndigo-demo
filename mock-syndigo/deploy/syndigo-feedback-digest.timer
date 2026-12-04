@@ -1,0 +1,9 @@
+[Unit]
+Description=Send the daily Syndigo feedback digest after the Detroit cutoff
+
+[Timer]
+OnCalendar=*-*-* 17:05:00 America/Detroit
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,35 @@
+[
+  {
+    "ProductId": "1d3cdcdb-db7b-51f9-93ed-0346a0ff120a",
+    "Attribute": "Product Name",
+    "OldValue": null,
+    "NewValue": "WindBots: 6-in-1 Wind-Powered Machine Kit",
+    "Actor": "rchen",
+    "Approver": null,
+    "Timestamp": "2025-10-21T14:00:00Z",
+    "SourceUrl": "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit",
+    "Event": "product.updated"
+  },
+  {
+    "ProductId": "c5886b42-9269-5203-b925-2e2de01a486a",
+    "Attribute": "Product Name",
+    "OldValue": null,
+    "NewValue": "Air-Power Turbo Racer",
+    "Actor": "rchen",
+    "Approver": null,
+    "Timestamp": "2026-10-09T14:00:00Z",
+    "SourceUrl": "https://thamesandkosmos.com/products/air-power-turbo-racer",
+    "Event": "product.updated"
+  },
+  {
+    "ProductId": "b671420f-685c-500f-aea6-cf101e33ac0a",
+    "Attribute": "Product Name",
+    "OldValue": null,
+    "NewValue": "The Legend of Zelda: Tears of the Kingdom Collector’s Edition – Nintendo Switch",
+    "Actor": "rchen",
+    "Approver": null,
+    "Timestamp": "2026-10-09T14:00:00Z",
+    "SourceUrl": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/",
+    "Event": "product.updated"
+  }
+]

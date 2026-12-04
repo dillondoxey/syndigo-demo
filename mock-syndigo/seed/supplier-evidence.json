@@ -1,0 +1,327 @@
+[
+  {
+    "id": "windbots-kit",
+    "simulated": true,
+    "issuer": "Demo supplier item sheet • WindBots",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "00814743016934",
+    "productName": "WindBots: 6-in-1 Wind-Powered Machine Kit",
+    "productType": "Model Kit",
+    "packageType": "BaseUnit",
+    "mpn": "550047",
+    "facts": "Model 550047 makes six wind-powered machines with snap-fit components. A hand-cranked fan supplies wind. The package carries a small-parts warning.",
+    "claims": [
+      {
+        "attribute": "Long Description",
+        "expectedOldValue": null,
+        "value": "Build six machines from snap-fit parts and use the hand-cranked fan to set them in motion. Rebuild the kit to explore how each design uses wind."
+      },
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": null,
+        "value": "Build six wind-powered machines from one kit."
+      },
+      {
+        "attribute": "Feature Bullet 2",
+        "expectedOldValue": null,
+        "value": "Use the hand-cranked fan to supply wind."
+      },
+      {
+        "attribute": "Feature Bullet 3",
+        "expectedOldValue": null,
+        "value": "Connect the snap-fit parts and rebuild them into another machine."
+      },
+      {
+        "attribute": "Choking Hazard Warning",
+        "expectedOldValue": null,
+        "value": "Small Parts"
+      }
+    ]
+  },
+  {
+    "id": "fabled-deck",
+    "simulated": true,
+    "issuer": "Demo supplier item sheet • Fabled deck",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "04050368986030",
+    "productName": "Disney Lorcana TCG: Fabled Amber & Sapphire Ariel & Mulan Single-Player Deck",
+    "productType": "Trading Card Game",
+    "packageType": "BaseUnit",
+    "mpn": "11098603",
+    "facts": "This single-player starter deck features Ariel and Mulan. Its two ink colors are Amber and Sapphire.",
+    "claims": [
+      {
+        "attribute": "Search Keywords",
+        "expectedOldValue": "starter deck",
+        "value": "Disney Lorcana, Fabled, starter deck, Amber, Sapphire, Ariel, Mulan",
+        "feedbackId": "5ea1eff3-f5f8-58c7-82bc-d5177a34e654",
+        "feedbackMessage": "Include the deck’s two ink colors and lead characters in the search keywords.",
+        "recipientId": "6ec2f769-4647-5910-8f90-d0bd297526a4"
+      },
+      {
+        "attribute": "Long Description",
+        "expectedOldValue": null,
+        "value": "Play Disney Lorcana with a ready-to-play deck that pairs Amber and Sapphire inks. Ariel and Mulan feature in this single-player Fabled deck."
+      },
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": null,
+        "value": "Pairs Amber and Sapphire ink colors."
+      },
+      {
+        "attribute": "Feature Bullet 2",
+        "expectedOldValue": null,
+        "value": "Features Ariel and Mulan."
+      },
+      {
+        "attribute": "Feature Bullet 3",
+        "expectedOldValue": null,
+        "value": "Includes a ready-to-play single-player deck."
+      }
+    ]
+  },
+  {
+    "id": "jafar-display",
+    "simulated": true,
+    "issuer": "Demo supplier item sheet • Reign of Jafar display",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "04050368985583",
+    "productName": "Disney Lorcana TCG: Reign of Jafar Booster Display Box",
+    "productType": "Trading Card Game",
+    "packageType": "BaseUnit",
+    "mpn": "11098558",
+    "facts": "One retail booster display contains 24 individual Reign of Jafar booster packs.",
+    "claims": [
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": "This boxed display contains individual booster packs from the Reign of Jafar set for Disney Lorcana. This boxed display contains individual booster packs from the Reign of Jafar set for Disney Lorcana. This boxed display contains individual booster packs from the Reign of Jafar set for Disney Lorcana.",
+        "value": "Contains 24 Reign of Jafar booster packs.",
+        "feedbackId": "d1be0e71-cdd2-514a-8805-69e5907696c6",
+        "feedbackMessage": "Bullet 1 exceeds the 250-character limit. Replace it with a short line stating the pack count.",
+        "recipientId": "6ec2f769-4647-5910-8f90-d0bd297526a4"
+      }
+    ]
+  },
+  {
+    "id": "elsa-sleeves",
+    "simulated": true,
+    "issuer": "Demo supplier item sheet • Elsa sleeves",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "04050368981776",
+    "productName": "Disney Lorcana TCG: The First Chapter Elsa Card Sleeves",
+    "productType": "Trading Card Game",
+    "packageType": "BaseUnit",
+    "mpn": "11098177",
+    "facts": "One retail pack contains 65 individual matte card sleeves with Elsa artwork.",
+    "claims": [
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": "Each pack includes a set of card sleeves.",
+        "value": "Includes 65 individual card sleeves with Elsa artwork.",
+        "feedbackId": "0640c98e-d7f9-53d9-8e2a-fcfcfbd9b0d5",
+        "feedbackMessage": "State how many individual sleeves are included in the first bullet.",
+        "recipientId": "6ec2f769-4647-5910-8f90-d0bd297526a4"
+      }
+    ]
+  },
+  {
+    "id": "warpaints-set",
+    "simulated": true,
+    "issuer": "Demo supplier item sheet • Warpaints",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "05713799806603",
+    "productName": "Warpaints Fanatic: Starter Set",
+    "productType": "Hobby Paint Set",
+    "packageType": "BaseUnit",
+    "mpn": "WP8066P",
+    "facts": "The brand of WP8066P is The Army Painter.",
+    "claims": [
+      {
+        "attribute": "Brand",
+        "expectedOldValue": "The Army Paintre",
+        "value": "The Army Painter"
+      }
+    ]
+  },
+  {
+    "id": "minecraft-switch",
+    "simulated": true,
+    "issuer": "Demo supplier item sheet • Minecraft",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "00045496591779",
+    "productName": "Minecraft",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "facts": "This North American selling unit is the Nintendo Switch edition.",
+    "claims": [
+      {
+        "attribute": "Platform",
+        "expectedOldValue": [
+          "PlayStation 4"
+        ],
+        "value": [
+          "Nintendo Switch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airlite-headset",
+    "simulated": true,
+    "issuer": "Demo supplier item sheet • Airlite Fit",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "00840454402179",
+    "productName": "Turtle Beach Airlite Fit Wired Gaming Headset for Nintendo Switch 2 – White & Black",
+    "productType": "Headset",
+    "packageType": "BaseUnit",
+    "mpn": "TBS-8003-05",
+    "facts": "The unpackaged headset weighs 8.04 ounces.",
+    "claims": [
+      {
+        "attribute": "Product Weight",
+        "expectedOldValue": {
+          "Value": 8.04,
+          "UOM": "lb"
+        },
+        "value": {
+          "Value": 8.04,
+          "UOM": "oz"
+        }
+      }
+    ]
+  },
+  {
+    "id": "game-watch",
+    "simulated": true,
+    "issuer": "Demo supplier lifecycle bulletin • Game & Watch",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "00045496883041",
+    "productName": "Game & Watch: Super Mario Bros.",
+    "productType": "Console",
+    "packageType": "BaseUnit",
+    "mpn": "HXA-001",
+    "facts": "The supplier has discontinued this limited-edition item. Remaining retailer inventory and retailer lifecycle are unconfirmed.",
+    "claims": [
+      {
+        "attribute": "Product Status",
+        "expectedOldValue": "Active",
+        "value": "Discontinued"
+      }
+    ]
+  },
+  {
+    "id": "switch-system",
+    "simulated": true,
+    "issuer": "Demo supplier price sheet • Switch 2 system",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "00045496885816",
+    "productName": "Nintendo Switch 2 System",
+    "productType": "Console",
+    "packageType": "BaseUnit",
+    "facts": "The simulated US list price for this GTIN is USD 499.99 as of the evidence date.",
+    "claims": [
+      {
+        "attribute": "MSRP (USD)",
+        "expectedOldValue": 449.99,
+        "value": 499.99
+      }
+    ]
+  },
+  {
+    "id": "switch-controller",
+    "simulated": true,
+    "issuer": "Demo supplier price sheet • Switch Pro Controller",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "00045496590161",
+    "productName": "Nintendo Switch Pro Controller",
+    "productType": "Controller",
+    "packageType": "BaseUnit",
+    "facts": "The simulated US list price for this GTIN is USD 79.99 as of the evidence date.",
+    "claims": [
+      {
+        "attribute": "MSRP (USD)",
+        "expectedOldValue": 69.99,
+        "value": 79.99
+      }
+    ]
+  },
+  {
+    "id": "tunic-deluxe",
+    "simulated": true,
+    "issuer": "Demo supplier item sheet • TUNIC Deluxe Edition",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "00850021028527",
+    "productName": "TUNIC Deluxe Edition – Nintendo Switch",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "facts": "The physical Nintendo Switch Deluxe Edition includes TUNIC, printed booklets and a foldout map.",
+    "claims": [
+      {
+        "attribute": "Long Description",
+        "expectedOldValue": null,
+        "value": "Play TUNIC on Nintendo Switch with the printed booklets and foldout map from the physical Deluxe Edition."
+      },
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": null,
+        "value": "Includes TUNIC for Nintendo Switch."
+      },
+      {
+        "attribute": "Feature Bullet 2",
+        "expectedOldValue": null,
+        "value": "Consult the printed booklets included in the box."
+      },
+      {
+        "attribute": "Feature Bullet 3",
+        "expectedOldValue": null,
+        "value": "Unfold the map supplied with the Deluxe Edition."
+      }
+    ],
+    "mpn": "TUNIC-GAME-DX-SWITCH"
+  },
+  {
+    "id": "odyssey-switch",
+    "simulated": true,
+    "issuer": "Demo supplier item sheet • Super Mario Odyssey",
+    "kind": "supplier-sheet",
+    "observedOn": "2026-12-02",
+    "gtin": "00045496590741",
+    "productName": "Super Mario Odyssey",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "facts": "Mario travels across 3D kingdoms with his companion Cappy to collect Power Moons in this Nintendo Switch game.",
+    "claims": [
+      {
+        "attribute": "Long Description",
+        "expectedOldValue": null,
+        "value": "Travel with Mario and Cappy across three-dimensional kingdoms on Nintendo Switch. Search each kingdom for Power Moons as you explore."
+      },
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": null,
+        "value": "Explore three-dimensional kingdoms with Mario."
+      },
+      {
+        "attribute": "Feature Bullet 2",
+        "expectedOldValue": null,
+        "value": "Travel with Mario’s companion Cappy."
+      },
+      {
+        "attribute": "Feature Bullet 3",
+        "expectedOldValue": null,
+        "value": "Search the kingdoms for Power Moons."
+      }
+    ]
+  }
+]

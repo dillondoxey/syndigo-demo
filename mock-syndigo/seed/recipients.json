@@ -1,0 +1,53 @@
+[
+  {
+    "Id": "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+    "Name": "Level Up Online Store",
+    "Aliases": ["level up", "online store", "internal"],
+    "RequirementSetId": "6951aae6-3258-5472-8981-c654fb1aabe8",
+    "Rules": [
+      {"Attribute": "Product Name", "Severity": "Critical"},
+      {"Attribute": "Brand", "Severity": "Warning"},
+      {"Attribute": "Short Description", "Severity": "Warning"},
+      {"Attribute": "Long Description", "Severity": "Critical"},
+      {"Attribute": "Feature Bullet 1", "Severity": "Warning"},
+      {"Attribute": "Feature Bullet 2", "Severity": "Warning"},
+      {"Attribute": "Feature Bullet 3", "Severity": "Warning"},
+      {"Attribute": "Primary Image", "Severity": "Warning"},
+      {"Attribute": "MSRP (USD)", "Severity": "Warning"},
+      {"Attribute": "Product Status", "Severity": "Warning"},
+      {"Attribute": "ESRB Rating", "Severity": "Critical", "Condition": "Video game"},
+      {"Attribute": "Minimum Age (years)", "Severity": "Critical", "Condition": "Hobby or toy"}
+    ]
+  },
+  {
+    "Id": "6ec2f769-4647-5910-8f90-d0bd297526a4",
+    "Name": "Marketplace Partner",
+    "Aliases": ["marketplace"],
+    "RequirementSetId": "56f7ee6a-e40b-5062-b3a9-15746ad99973",
+    "Rules": [
+      {"Attribute": "Product Name", "Severity": "Critical"},
+      {"Attribute": "Brand", "Severity": "Warning"},
+      {"Attribute": "Short Description", "Severity": "Warning"},
+      {"Attribute": "Long Description", "Severity": "Critical"},
+      {"Attribute": "Feature Bullet 1", "Severity": "Warning"},
+      {"Attribute": "Feature Bullet 2", "Severity": "Warning"},
+      {"Attribute": "Feature Bullet 3", "Severity": "Warning"},
+      {"Attribute": "Primary Image", "Severity": "Warning"},
+      {"Attribute": "MSRP (USD)", "Severity": "Warning"},
+      {"Attribute": "Product Status", "Severity": "Warning"},
+      {"Attribute": "ESRB Rating", "Severity": "Critical", "Condition": "Video game"},
+      {"Attribute": "Minimum Age (years)", "Severity": "Critical", "Condition": "Hobby or toy"},
+      {"Attribute": "Package Height", "Severity": "Warning"},
+      {"Attribute": "Package Width", "Severity": "Warning"},
+      {"Attribute": "Package Depth", "Severity": "Warning"},
+      {"Attribute": "Package Weight", "Severity": "Warning"},
+      {"Attribute": "Country of Origin", "Severity": "Warning"},
+      {"Attribute": "Images", "Severity": "Critical", "MinimumImages": 3},
+      {"Attribute": "Choking Hazard Warning", "Severity": "Critical", "Condition": "Minimum age under 14"},
+      {"Attribute": "Batteries Required", "Severity": "Critical", "Condition": "RC or electronics"},
+      {"Attribute": "Batteries Included", "Severity": "Critical", "Condition": "RC or electronics"},
+      {"Attribute": "Battery Type", "Severity": "Critical", "Condition": "RC or electronics with battery details applicable"},
+      {"Attribute": "Battery Quantity", "Severity": "Critical", "Condition": "RC or electronics with battery details applicable"}
+    ]
+  }
+]

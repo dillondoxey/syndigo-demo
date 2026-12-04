@@ -1,0 +1,5805 @@
+[
+  {
+    "Id": "1d3cdcdb-db7b-51f9-93ed-0346a0ff120a",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00814743016934"
+    },
+    "Values": [
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "550047"
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 8
+        }
+      },
+      {
+        "AttributeId": "3db40392-2e91-5133-9cd2-1bbd59303482",
+        "Name": "Batteries Required",
+        "ValuesByLocale": {
+          "": false
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 29.95
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Build six wind-powered machines with snap-fit parts and a hand-cranked fan."
+        }
+      },
+      {
+        "AttributeId": "45044ca6-dbfb-5b6b-a159-7e6f034e7bc6",
+        "Name": "Manual/Instructions PDF",
+        "ValuesByLocale": {
+          "": "https://www.thamesandkosmos.com/manuals/full/550047-WindBots%20Manual%2002-041022.pdf"
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 7.3,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 11.0,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "f543d6b9-4c5b-5777-8c7d-ded8e4b70d10",
+        "Name": "Product Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 0.9,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 1.2,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "e810b67d-b871-555d-a051-146ac8d94841",
+        "Name": "Case Pack Quantity",
+        "ValuesByLocale": {
+          "": 6
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Taiwan"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00814743016934"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "WindBots: 6-in-1 Wind-Powered Machine Kit"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Model Kit"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit",
+            "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit.js",
+            "https://toysandco.com/product/windbots-6-n-1-machine/"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2025-10-21"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "ee03bcc6-d115-5ebe-a5d6-2d465731233f"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "03ec95ba-f3d2-526d-b651-1db061912c93"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "ee03bcc6-d115-5ebe-a5d6-2d465731233f",
+        "Role": "Primary Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550047_windbots_3Dbox.jpg?v=1793296460",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2025-10-21"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2025-10-21T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "ab7d2edb-a48b-56e5-a3fe-90a48c145ee6",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00810172680975"
+    },
+    "Values": [
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "620405"
+        }
+      },
+      {
+        "AttributeId": "31240f44-0d61-59ea-b3b1-7cb20df55c7e",
+        "Name": "Choking Hazard Warning",
+        "ValuesByLocale": {
+          "": "Small Parts"
+        }
+      },
+      {
+        "AttributeId": "7d47d9c2-1fb0-58fc-b0c6-f8e9d5194edf",
+        "Name": "Piece Count",
+        "ValuesByLocale": {
+          "": 230
+        }
+      },
+      {
+        "AttributeId": "45044ca6-dbfb-5b6b-a159-7e6f034e7bc6",
+        "Name": "Manual/Instructions PDF",
+        "ValuesByLocale": {
+          "": "https://www.thamesandkosmos.com/manuals/full/620405-RemoteControlMachines-Manual-020626.pdf"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Build and drive a remote-control car, then rebuild its parts into nine other motorized models."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Use a six-button controller to run three motors independently. The 80-page illustrated manual starts with mechanisms such as cars and cranes and uses them to introduce gear ratios, pulleys and torque."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Ten builds use the same set of components."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Control motor direction from a six-button remote."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Build a crane or a bulldozer after trying the race car."
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 14.6,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 11.5,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 2.7,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 2.2,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "e810b67d-b871-555d-a051-146ac8d94841",
+        "Name": "Case Pack Quantity",
+        "ValuesByLocale": {
+          "": 6
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 8
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 69.95
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Taiwan"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00810172680975"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Remote-Control Robotics"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "RC"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://thamesandkosmos.com/products/remote-control-robotics",
+            "https://thamesandkosmos.com/products/remote-control-robotics.js",
+            "https://toysandco.com/product/remote-control-robotics/"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-09-15"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "9e8f7d9a-3027-5ee1-bdc3-76c8b693ae0a"
+        }
+      },
+      {
+        "AttributeId": "f772c6c8-899c-5d44-a8f8-abff1fcbf45d",
+        "Name": "Detail 1 Image",
+        "ValuesByLocale": {
+          "": "03e948b5-ab76-58c1-9868-d4eb4c220093"
+        }
+      },
+      {
+        "AttributeId": "0eaf4fec-89b3-5b79-be5c-3575b190ccfb",
+        "Name": "Detail 2 Image",
+        "ValuesByLocale": {
+          "": "9af5b540-1726-557c-92f2-530f4ec92b1a"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "03ec95ba-f3d2-526d-b651-1db061912c93"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "9e8f7d9a-3027-5ee1-bdc3-76c8b693ae0a",
+        "Role": "Primary Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/1_3bad3418-c873-4858-9b36-1edf433f4db7.jpg?v=1785870548",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-09-15"
+      },
+      {
+        "AssetId": "03e948b5-ab76-58c1-9868-d4eb4c220093",
+        "Role": "Detail 1 Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/2_660727c3-47c7-4794-af90-65d64bfc2016.jpg?v=1785870548",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-09-15"
+      },
+      {
+        "AssetId": "9af5b540-1726-557c-92f2-530f4ec92b1a",
+        "Role": "Detail 2 Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/3_1ce59cd7-a759-4a01-b0b0-bb02f02f716a.jpg?v=1785870548",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-09-15"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-09-15T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "c5886b42-9269-5203-b925-2e2de01a486a",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00814743019430"
+    },
+    "Values": [
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "550057"
+        }
+      },
+      {
+        "AttributeId": "3db40392-2e91-5133-9cd2-1bbd59303482",
+        "Name": "Batteries Required",
+        "ValuesByLocale": {
+          "": false
+        }
+      },
+      {
+        "AttributeId": "31240f44-0d61-59ea-b3b1-7cb20df55c7e",
+        "Name": "Choking Hazard Warning",
+        "ValuesByLocale": {
+          "": "Small Parts"
+        }
+      },
+      {
+        "AttributeId": "7d47d9c2-1fb0-58fc-b0c6-f8e9d5194edf",
+        "Name": "Piece Count",
+        "ValuesByLocale": {
+          "": 91
+        }
+      },
+      {
+        "AttributeId": "45044ca6-dbfb-5b6b-a159-7e6f034e7bc6",
+        "Name": "Manual/Instructions PDF",
+        "ValuesByLocale": {
+          "": "https://www.thamesandkosmos.com/manuals/full/550057_TurboRacer-WebManual_120924.pdf"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Build a model race car with a hand pump and a pneumatic piston."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Assemble the car and use its pump to fill the air tank. Air from the tank moves a piston, which turns the rear axle as the car travels. The manual walks through construction and the engine cycle."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Build the car from 91 pieces."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Use the integrated pump to compress air in the tank."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Watch the piston drive the rear axle."
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 7.3,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 12.5,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 3.8,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 1.1,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "e810b67d-b871-555d-a051-146ac8d94841",
+        "Name": "Case Pack Quantity",
+        "ValuesByLocale": {
+          "": 6
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 8
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 29.95
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Taiwan"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00814743019430"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Air-Power Turbo Racer"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Model Kit"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://thamesandkosmos.com/products/air-power-turbo-racer",
+            "https://thamesandkosmos.com/products/air-power-turbo-racer.js",
+            "https://www.microcenter.com/product/694596/thames-and-kosmos-air-power-turbo-racer"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-12-03"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "869f0d7e-00a4-5548-8caf-2ad9e604215c"
+        }
+      },
+      {
+        "AttributeId": "1929918f-9457-579e-b9f7-a9095e558d52",
+        "Name": "Back Image",
+        "ValuesByLocale": {
+          "": "d13de572-0afb-5b06-ac3a-ca5ee5e44270"
+        }
+      },
+      {
+        "AttributeId": "a6600d09-5389-5148-a0b7-be8a69f0c76b",
+        "Name": "Lifestyle Image",
+        "ValuesByLocale": {
+          "": "0789e388-30bb-5cfa-87e4-1beb7f84b40c"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "03ec95ba-f3d2-526d-b651-1db061912c93"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "869f0d7e-00a4-5548-8caf-2ad9e604215c",
+        "Role": "Primary Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550057_TurboRacer-3DBox-Front.jpg?v=1782503591",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "d13de572-0afb-5b06-ac3a-ca5ee5e44270",
+        "Role": "Back Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550057_TurboRacer-3DBox-Back.jpg?v=1782503591",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "0789e388-30bb-5cfa-87e4-1beb7f84b40c",
+        "Role": "Lifestyle Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/4-APTRGo_1d5863a9-1e08-4830-b0e5-6c3286ceb391.jpg?v=1782503591",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-12-03T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "2c387dfd-6cda-57c9-b486-92b987d8d17b",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "05713799806603"
+    },
+    "Values": [
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "The Army Paintre"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "The Army Painter"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "WP8066P"
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 14
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "8e7d1121-ee14-589e-976d-068fbf556a94",
+        "Name": "Paint Type",
+        "ValuesByLocale": {
+          "": "Acrylic"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Paint a first gaming miniature with a brush, primer, wash and a selection of acrylic colors."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Prime the supplied miniature and build up color with the included brush. The assortment pairs seven acrylic colors with two metallics and a wash for shading. A painting guide accompanies the tools and paints."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Eleven bottles cover primer, color and shading."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Two metallic paints add a metal finish to details."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Practice on the included miniature using the starter brush."
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 43.19
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 445,
+            "UOM": "g"
+          }
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "05713799806603"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Warpaints Fanatic: Starter Set"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Hobby Paint Set"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p",
+            "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+            "https://valhallahobby.com/shop/product/army-painter-warpaints-fanatic-starter-set/"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-10-09"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "4278e1ab-cc06-51ba-9df7-8a2f0e8aefa4"
+        }
+      },
+      {
+        "AttributeId": "f772c6c8-899c-5d44-a8f8-abff1fcbf45d",
+        "Name": "Detail 1 Image",
+        "ValuesByLocale": {
+          "": "af99a682-7a94-5409-90c6-5c1053bfbbc2"
+        }
+      },
+      {
+        "AttributeId": "0eaf4fec-89b3-5b79-be5c-3575b190ccfb",
+        "Name": "Detail 2 Image",
+        "ValuesByLocale": {
+          "": "e1f06b35-f096-582d-be8e-9fc18f93897e"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "03ec95ba-f3d2-526d-b651-1db061912c93"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "4278e1ab-cc06-51ba-9df7-8a2f0e8aefa4",
+        "Role": "Primary Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP8066-PROMOWebshop-Amazon02_fefc065f-e424-47b1-bdef-b29ce045255f.jpg?v=1755001599",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-10-09"
+      },
+      {
+        "AssetId": "af99a682-7a94-5409-90c6-5c1053bfbbc2",
+        "Role": "Detail 1 Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP8066-PROMOWebshop-Amazon03.jpg?v=1755001599",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-10-09"
+      },
+      {
+        "AssetId": "e1f06b35-f096-582d-be8e-9fc18f93897e",
+        "Role": "Detail 2 Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP8066-PROMOWebshop-Amazon04.jpg?v=1755001599",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-10-09"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-10-09T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "b671420f-685c-500f-aea6-cf101e33ac0a",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00045496598082"
+    },
+    "Values": [
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "c3eb9f98-5882-51b1-8bb0-be44ef7e8d1a",
+        "Name": "Platform",
+        "ValuesByLocale": {
+          "": [
+            "Nintendo Switch"
+          ]
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "1"
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Japan"
+        }
+      },
+      {
+        "AttributeId": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+        "Name": "Release Date",
+        "ValuesByLocale": {
+          "": "2023-05-12"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 129.99
+        }
+      },
+      {
+        "AttributeId": "1e481552-c67b-5d1a-a270-3e00f5fe6d80",
+        "Name": "ESRB Rating",
+        "ValuesByLocale": {
+          "": "E10+"
+        }
+      },
+      {
+        "AttributeId": "fec10184-7728-53b8-86b9-3e1e7faff882",
+        "Name": "ESRB Content Descriptors",
+        "ValuesByLocale": {
+          "": [
+            "Fantasy Violence",
+            "Mild Suggestive Themes"
+          ]
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Explore the sky islands and surface of Hyrule with a boxed Switch game and a collection of physical extras."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "This Collector’s Edition pairs the Nintendo Switch adventure with a hardcover art book, a SteelBook case, a poster and a pin set. Play as Link and use his new abilities to travel between Hyrule’s surface and the islands overhead."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Includes a physical copy of the Nintendo Switch game."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Display the poster and pin set or browse the hardcover art book."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "A SteelBook case accompanies the game."
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00045496598082"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "The Legend of Zelda: Tears of the Kingdom Collector’s Edition – Nintendo Switch"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Video Game"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/",
+            "https://bitjumpgames.com/products/legend-of-zelda-tears-of-the-kingdom-collectors-edition-nintendo-switch"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-10-09"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "84723258-d1d0-57df-b51f-13f5b56ffa6e"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "4dc1794b-e154-5565-8ee8-7ec89b3cbbda"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "84723258-d1d0-57df-b51f-13f5b56ffa6e",
+        "Role": "Primary Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%20Software/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/114529-legend-of-zelda-tears-of-the-kingdom-ce-package-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-10-09"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-10-09T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "a306a736-d283-572a-bedb-31387e045689",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00850021028527"
+    },
+    "Values": [
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Fangamer"
+        }
+      },
+      {
+        "AttributeId": "c3eb9f98-5882-51b1-8bb0-be44ef7e8d1a",
+        "Name": "Platform",
+        "ValuesByLocale": {
+          "": [
+            "Nintendo Switch"
+          ]
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "TUNIC-GAME-DX-SWITCH"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 45.0
+        }
+      },
+      {
+        "AttributeId": "1e481552-c67b-5d1a-a270-3e00f5fe6d80",
+        "Name": "ESRB Rating",
+        "ValuesByLocale": {
+          "": "E10+"
+        }
+      },
+      {
+        "AttributeId": "fec10184-7728-53b8-86b9-3e1e7faff882",
+        "Name": "ESRB Content Descriptors",
+        "ValuesByLocale": {
+          "": [
+            "Fantasy Violence"
+          ]
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Play TUNIC on Switch with printed booklets and a foldout map in the Deluxe Edition box."
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00850021028527"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "TUNIC Deluxe Edition – Nintendo Switch"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Video Game"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.fangamer.com/products/tunic-deluxe-edition-game",
+            "https://www.gamestop.com/video-games/nintendo-switch/products/tunic---nintendo-switch/397514.html",
+            "https://www.popngames.com/products/tunic-deluxe-edition"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-10-09"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "295ddb7c-99d8-5d66-97ed-0f848a5322f6"
+        }
+      },
+      {
+        "AttributeId": "c52c9fac-9fcb-51bf-99ec-d4b047aae968",
+        "Name": "Contents Image",
+        "ValuesByLocale": {
+          "": "37e1005c-ca96-5288-9c66-8d733ddf6a46"
+        }
+      },
+      {
+        "AttributeId": "311b8c57-37bc-5a61-81c7-a79282bad104",
+        "Name": "Booklet Image",
+        "ValuesByLocale": {
+          "": "773ddda9-6f9f-56f4-b40f-c805bddf60fb"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "4dc1794b-e154-5565-8ee8-7ec89b3cbbda"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "295ddb7c-99d8-5d66-97ed-0f848a5322f6",
+        "Role": "Primary Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0014/1962/files/TUNIC_DX_carousel_switch_box.png?v=1778544003",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-10-09"
+      },
+      {
+        "AssetId": "37e1005c-ca96-5288-9c66-8d733ddf6a46",
+        "Role": "Contents Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0014/1962/products/TUNIC_DX_carousel-SWITCH-CASE.jpg?v=1704477172",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-10-09"
+      },
+      {
+        "AssetId": "773ddda9-6f9f-56f4-b40f-c805bddf60fb",
+        "Role": "Booklet Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0014/1962/files/TUNIC_DX_carousel_switch_booklet.png?v=1778544076",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-10-09"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-10-09T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "526ef956-091e-54f9-ac3e-3ae9f5a20994",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00814743018983"
+    },
+    "Values": [
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "The Gang"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00814743018983"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "683887"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Board Game"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Read the other players’ poker hands without showing anyone your cards in this cooperative heist game."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Each player chooses a chip to signal the strength of their hand relative to the others. As community cards appear, the team can revise its rankings. Correctly rank every hand to open a vault."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Play together in a group of three to six."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Use chips to signal how your hand compares with the rest of the table."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "A session takes about 20 minutes."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "cooperative poker, heist game, hand ranking"
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "3 to 6"
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 10
+        }
+      },
+      {
+        "AttributeId": "31240f44-0d61-59ea-b3b1-7cb20df55c7e",
+        "Name": "Choking Hazard Warning",
+        "ValuesByLocale": {
+          "": "Small Parts"
+        }
+      },
+      {
+        "AttributeId": "3db40392-2e91-5133-9cd2-1bbd59303482",
+        "Name": "Batteries Required",
+        "ValuesByLocale": {
+          "": false
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "China"
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 7.0,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 5.0,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 1.5,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 1.0,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 14.95
+        }
+      },
+      {
+        "AttributeId": "e810b67d-b871-555d-a051-146ac8d94841",
+        "Name": "Case Pack Quantity",
+        "ValuesByLocale": {
+          "": 24
+        }
+      },
+      {
+        "AttributeId": "45044ca6-dbfb-5b6b-a159-7e6f034e7bc6",
+        "Name": "Manual/Instructions PDF",
+        "ValuesByLocale": {
+          "": "https://www.thamesandkosmos.com/manuals/full/683887_TheGang_Manual-Web_051624.pdf"
+        }
+      },
+      {
+        "AttributeId": "7d47d9c2-1fb0-58fc-b0c6-f8e9d5194edf",
+        "Name": "Piece Count",
+        "ValuesByLocale": {
+          "": 114
+        }
+      },
+      {
+        "AttributeId": "25b2703d-a82e-5240-b0af-5f690dd1ff9d",
+        "Name": "Product Video URL",
+        "ValuesByLocale": {
+          "": "https://youtu.be/gxZiKhkbsAU"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://thamesandkosmos.com/products/the-gang",
+            "https://thamesandkosmos.com/products/the-gang.js",
+            "https://www.indigo.ca/products/the-gang-1"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-12-03"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "e23da28c-18eb-5d1b-b5f4-61e26a70d81a"
+        }
+      },
+      {
+        "AttributeId": "1929918f-9457-579e-b9f7-a9095e558d52",
+        "Name": "Back Image",
+        "ValuesByLocale": {
+          "": "a41550d2-9c59-52e5-9720-28ef6af780c5"
+        }
+      },
+      {
+        "AttributeId": "a6600d09-5389-5148-a0b7-be8a69f0c76b",
+        "Name": "Lifestyle Image",
+        "ValuesByLocale": {
+          "": "04a39f06-a86f-514e-b8cc-972cf2b78419"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "f8f4d70f-b3ca-518e-93e1-a7610d1650c0"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "e23da28c-18eb-5d1b-b5f4-61e26a70d81a",
+        "Role": "Primary Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/FINALIST__0000_TheGang-Nominee_1bd972a0-ad42-4533-af60-2059299a3d40.jpg?v=1731961617",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "a41550d2-9c59-52e5-9720-28ef6af780c5",
+        "Role": "Back Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/TheGang_BoxBack.jpg?v=1722549869",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "04a39f06-a86f-514e-b8cc-972cf2b78419",
+        "Role": "Lifestyle Image",
+        "SourceUrl": "https://www.thamesandkosmos.co.uk/wp-content/uploads/2024/02/the-gang-kosmos-game-1.jpg",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-12-03T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "c00bf3ec-083e-5dc1-ab57-bc7c2fe1a0fd",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00814743013896"
+    },
+    "Values": [
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Lost Cities: The Card Game with 6th Expedition"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00814743013896"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "691821"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Board Game"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Two explorers compete to score expeditions by playing cards along different routes."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Choose which expeditions to pursue and when to wager on their success. The double-sided board lets you play the original five-route game or add a sixth expedition using the cards in this edition."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Choose between five expeditions and a six-expedition variant."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Compare expedition scores after three rounds."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Designed for two players, with a play time of about 30 minutes."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "expedition card game, two players, Reiner Knizia"
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "2"
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 10
+        }
+      },
+      {
+        "AttributeId": "31240f44-0d61-59ea-b3b1-7cb20df55c7e",
+        "Name": "Choking Hazard Warning",
+        "ValuesByLocale": {
+          "": "Small Parts"
+        }
+      },
+      {
+        "AttributeId": "3db40392-2e91-5133-9cd2-1bbd59303482",
+        "Name": "Batteries Required",
+        "ValuesByLocale": {
+          "": false
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Germany"
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 8.0,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 8.0,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 1.9,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 1.0,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 19.95
+        }
+      },
+      {
+        "AttributeId": "e810b67d-b871-555d-a051-146ac8d94841",
+        "Name": "Case Pack Quantity",
+        "ValuesByLocale": {
+          "": 6
+        }
+      },
+      {
+        "AttributeId": "45044ca6-dbfb-5b6b-a159-7e6f034e7bc6",
+        "Name": "Manual/Instructions PDF",
+        "ValuesByLocale": {
+          "": "https://www.thamesandkosmos.com/manuals/full/691821_LC_Card_Game.pdf"
+        }
+      },
+      {
+        "AttributeId": "7d47d9c2-1fb0-58fc-b0c6-f8e9d5194edf",
+        "Name": "Piece Count",
+        "ValuesByLocale": {
+          "": 73
+        }
+      },
+      {
+        "AttributeId": "25b2703d-a82e-5240-b0af-5f690dd1ff9d",
+        "Name": "Product Video URL",
+        "ValuesByLocale": {
+          "": "https://vimeopro.com/thamesandkosmos/productvideos/video/120164656"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+            "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition.js",
+            "https://shop.thirdeyecomics.com/products/lost-cities-with-6th-expedition"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-12-03"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "3ec4d81f-dbe5-52ac-af7b-9a8b59a23ce7"
+        }
+      },
+      {
+        "AttributeId": "1929918f-9457-579e-b9f7-a9095e558d52",
+        "Name": "Back Image",
+        "ValuesByLocale": {
+          "": "c3e560be-57e1-562c-bad2-1b0a86f4f0ce"
+        }
+      },
+      {
+        "AttributeId": "a6600d09-5389-5148-a0b7-be8a69f0c76b",
+        "Name": "Lifestyle Image",
+        "ValuesByLocale": {
+          "": "df087c60-b26f-55c0-aa47-cb5428d6c709"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "f8f4d70f-b3ca-518e-93e1-a7610d1650c0"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "3ec4d81f-dbe5-52ac-af7b-9a8b59a23ce7",
+        "Role": "Primary Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/691821_LC_Card_Game_3DBox.jpg?v=1607125008",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "c3e560be-57e1-562c-bad2-1b0a86f4f0ce",
+        "Role": "Back Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/691821_LC_Card_Game_Boxback_4ca80172-76e1-4cb8-a726-4a52e8d16c54.jpg?v=1663596246",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "df087c60-b26f-55c0-aa47-cb5428d6c709",
+        "Role": "Lifestyle Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/691821_LC_Card_Game_Contents_4e00c734-70dc-418b-8caa-3741e6958ad9.jpg?v=1663596246",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-12-03T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "ddced60f-6ed4-541b-a2d4-d8068fbd126c",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "05060282511316"
+    },
+    "Values": [
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Ubongo 3D"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "05060282511316"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "694258"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Board Game"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Race to fill a three-dimensional space with blocks before the timer runs out."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Pick a puzzle board and fit the required blocks inside its outline and height limit. Players collect gems for solving puzzles. Four difficulty levels let players adjust the challenge."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Solve 671 puzzles across 72 boards."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Play solo or race up to three opponents."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Use the included hourglass to time each round."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "geometric puzzle, 3D blocks, spatial reasoning"
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "1 to 4"
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 8
+        }
+      },
+      {
+        "AttributeId": "31240f44-0d61-59ea-b3b1-7cb20df55c7e",
+        "Name": "Choking Hazard Warning",
+        "ValuesByLocale": {
+          "": "Small Parts"
+        }
+      },
+      {
+        "AttributeId": "3db40392-2e91-5133-9cd2-1bbd59303482",
+        "Name": "Batteries Required",
+        "ValuesByLocale": {
+          "": false
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Germany"
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 11.6,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 11.6,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 2.8,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 2.3,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 39.95
+        }
+      },
+      {
+        "AttributeId": "e810b67d-b871-555d-a051-146ac8d94841",
+        "Name": "Case Pack Quantity",
+        "ValuesByLocale": {
+          "": 5
+        }
+      },
+      {
+        "AttributeId": "45044ca6-dbfb-5b6b-a159-7e6f034e7bc6",
+        "Name": "Manual/Instructions PDF",
+        "ValuesByLocale": {
+          "": "https://www.thamesandkosmos.com/manuals/full/694258_Ubongo3D_Manual.pdf"
+        }
+      },
+      {
+        "AttributeId": "7d47d9c2-1fb0-58fc-b0c6-f8e9d5194edf",
+        "Name": "Piece Count",
+        "ValuesByLocale": {
+          "": 165
+        }
+      },
+      {
+        "AttributeId": "25b2703d-a82e-5240-b0af-5f690dd1ff9d",
+        "Name": "Product Video URL",
+        "ValuesByLocale": {
+          "": "https://vimeopro.com/thamesandkosmos/productvideos/video/757619555"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://thamesandkosmos.com/products/ubongo-3d",
+            "https://thamesandkosmos.com/products/ubongo-3d.js",
+            "https://www.uplay.it/en/gioco-da-tavolo-ubongo-3d--edizione-inglese-.html"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-12-03"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "9c55b346-33b6-51ab-a154-2c79a71025ae"
+        }
+      },
+      {
+        "AttributeId": "1929918f-9457-579e-b9f7-a9095e558d52",
+        "Name": "Back Image",
+        "ValuesByLocale": {
+          "": "b96d925f-60ff-5c84-93a8-0fc638dc840d"
+        }
+      },
+      {
+        "AttributeId": "a6600d09-5389-5148-a0b7-be8a69f0c76b",
+        "Name": "Lifestyle Image",
+        "ValuesByLocale": {
+          "": "58baad7f-d122-537b-8c9d-459f46d69502"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "f8f4d70f-b3ca-518e-93e1-a7610d1650c0"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "9c55b346-33b6-51ab-a154-2c79a71025ae",
+        "Role": "Primary Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Ubongo3D_3DBox.jpg?v=1663616998",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "b96d925f-60ff-5c84-93a8-0fc638dc840d",
+        "Role": "Back Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Ubongo3D_Boxback.jpg?v=1663616998",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "58baad7f-d122-537b-8c9d-459f46d69502",
+        "Role": "Lifestyle Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Ubongo3D_Contents4.jpg?v=1663616998",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-12-03T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "e00567c1-5f21-5b9c-a964-1172f6bb0cf2",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00814743018167"
+    },
+    "Values": [
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "My Island"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00814743018167"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Thames & Kosmos"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "691487"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Discontinued"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Board Game"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Build an island with hexagonal tiles across a 24-game campaign designed by Reiner Knizia."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Each player develops a separate island. Place tiles for fields, houses and trails as the island takes shape. At the beginning of each chapter, a sealed envelope introduces rules and components that change subsequent games."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Play 24 games grouped into eight chapters."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Give each player an individual island board."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Continue with the repeatable play mode after the campaign."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "legacy game, tile placement, island building"
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "2 to 4"
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 10
+        }
+      },
+      {
+        "AttributeId": "31240f44-0d61-59ea-b3b1-7cb20df55c7e",
+        "Name": "Choking Hazard Warning",
+        "ValuesByLocale": {
+          "": "Small Parts"
+        }
+      },
+      {
+        "AttributeId": "3db40392-2e91-5133-9cd2-1bbd59303482",
+        "Name": "Batteries Required",
+        "ValuesByLocale": {
+          "": false
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "China"
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 11.6,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 11.6,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 3.0,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 3.8,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 44.95
+        }
+      },
+      {
+        "AttributeId": "e810b67d-b871-555d-a051-146ac8d94841",
+        "Name": "Case Pack Quantity",
+        "ValuesByLocale": {
+          "": 6
+        }
+      },
+      {
+        "AttributeId": "45044ca6-dbfb-5b6b-a159-7e6f034e7bc6",
+        "Name": "Manual/Instructions PDF",
+        "ValuesByLocale": {
+          "": "https://www.thamesandkosmos.com/manuals/full/691487_MyIsland_Manual_042523.pdf"
+        }
+      },
+      {
+        "AttributeId": "25b2703d-a82e-5240-b0af-5f690dd1ff9d",
+        "Name": "Product Video URL",
+        "ValuesByLocale": {
+          "": "https://youtu.be/OK6qXPgD53U"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://thamesandkosmos.com/products/my-island",
+            "https://thamesandkosmos.com/products/my-island.js",
+            "https://www.cardhaus.com/my-island/"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-12-03"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "cb131e11-87bc-5fef-b988-5a5ff591cc48"
+        }
+      },
+      {
+        "AttributeId": "1929918f-9457-579e-b9f7-a9095e558d52",
+        "Name": "Back Image",
+        "ValuesByLocale": {
+          "": "ea8b4d43-700e-5ec1-8c40-d774687ae3f7"
+        }
+      },
+      {
+        "AttributeId": "a6600d09-5389-5148-a0b7-be8a69f0c76b",
+        "Name": "Lifestyle Image",
+        "ValuesByLocale": {
+          "": "db3c2675-d633-540c-978f-d0acc36b260e"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "f8f4d70f-b3ca-518e-93e1-a7610d1650c0"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "cb131e11-87bc-5fef-b988-5a5ff591cc48",
+        "Role": "Primary Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/MyIsland-1.jpg?v=1706650139",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "ea8b4d43-700e-5ec1-8c40-d774687ae3f7",
+        "Role": "Back Image",
+        "SourceUrl": "https://www.thamesandkosmos.co.uk/wp-content/uploads/2023/02/my-island-back-1.jpg",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "db3c2675-d633-540c-978f-d0acc36b260e",
+        "Role": "Lifestyle Image",
+        "SourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/My-Island-contents-web.jpg?v=1706650139",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-12-03T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "8d5633a7-fd53-5a7e-9d0d-b1a7d68484c5",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00045496590475"
+    },
+    "Values": [
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00045496590475"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Mario Kart 8 Deluxe"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 59.99
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Race across Mushroom Kingdom courses or challenge friends in Battle Mode."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Mario Kart 8 Deluxe brings the original Mario Kart 8 courses and its downloadable tracks to Nintendo Switch. Drive as familiar Mushroom Kingdom racers or choose an Inkling, then race together on the TV or online."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Race with up to four people on one TV."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Start a battle on dedicated battle courses."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Choose from racers including King Boo, Dry Bones and Bowser Jr."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "kart racing, Nintendo Switch, battle mode"
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Japan"
+        }
+      },
+      {
+        "AttributeId": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+        "Name": "Release Date",
+        "ValuesByLocale": {
+          "": "2017-04-28"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Video Game"
+        }
+      },
+      {
+        "AttributeId": "c3eb9f98-5882-51b1-8bb0-be44ef7e8d1a",
+        "Name": "Platform",
+        "ValuesByLocale": {
+          "": [
+            "Nintendo Switch"
+          ]
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "131ce050-169d-54a8-84f4-cbe71f373283",
+        "Name": "Genre",
+        "ValuesByLocale": {
+          "": "Racing"
+        }
+      },
+      {
+        "AttributeId": "fec10184-7728-53b8-86b9-3e1e7faff882",
+        "Name": "ESRB Content Descriptors",
+        "ValuesByLocale": {
+          "": [
+            "Comic Mischief"
+          ]
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "1–4 on one system, up to 12 online"
+        }
+      },
+      {
+        "AttributeId": "5a432387-8618-53d3-b1cd-77e5ca623a00",
+        "Name": "Online Features",
+        "ValuesByLocale": {
+          "": "Save Data Cloud, Online Play"
+        }
+      },
+      {
+        "AttributeId": "a9f333c0-5bb8-50fc-9a57-b34f222a24b5",
+        "Name": "Developer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/",
+            "https://www.target.com/p/-/A-52161278"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-08-10"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "7c7870c6-dba2-5616-9fdc-8399ddc14701"
+        }
+      },
+      {
+        "AttributeId": "69944f1c-279c-53e8-8ee1-7dc58c7cc430",
+        "Name": "Screenshot 1 Image",
+        "ValuesByLocale": {
+          "": "1449ba07-a4b5-5fb5-89c9-b97d0282fb80"
+        }
+      },
+      {
+        "AttributeId": "4f9ebddc-53b8-5aa2-b3d9-5e4c0fdbaa52",
+        "Name": "Screenshot 2 Image",
+        "ValuesByLocale": {
+          "": "dd0b2284-29bc-5f24-bfdc-9529155b4741"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "b43ad84d-52b6-5968-b28d-2ffcb5bbcb10"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "7c7870c6-dba2-5616-9fdc-8399ddc14701",
+        "Role": "Primary Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/games/switch/mario-kart-8-deluxe/105275-switch-mario-kart-8-deluxe-us-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-08-10"
+      },
+      {
+        "AssetId": "1449ba07-a4b5-5fb5-89c9-b97d0282fb80",
+        "Role": "Screenshot 1 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/mario-kart-8-deluxe-switch/screenshot-gallery/screenshot01",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-08-10"
+      },
+      {
+        "AssetId": "dd0b2284-29bc-5f24-bfdc-9529155b4741",
+        "Role": "Screenshot 2 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/mario-kart-8-deluxe-switch/screenshot-gallery/screenshot02",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-08-10"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-08-10T14:00:00Z",
+    "LastModifiedBy": "aortiz"
+  },
+  {
+    "Id": "d3aa05c9-7aad-5577-9aa1-0789d286dd2f",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00045496590741"
+    },
+    "Values": [
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00045496590741"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Super Mario Odyssey"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 59.99
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Travel with Mario and Cappy to collect Power Moons across a series of 3D kingdoms."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "Mario, Cappy, 3D platforming, Power Moons"
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Japan"
+        }
+      },
+      {
+        "AttributeId": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+        "Name": "Release Date",
+        "ValuesByLocale": {
+          "": "2017-10-27"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Video Game"
+        }
+      },
+      {
+        "AttributeId": "c3eb9f98-5882-51b1-8bb0-be44ef7e8d1a",
+        "Name": "Platform",
+        "ValuesByLocale": {
+          "": [
+            "Nintendo Switch"
+          ]
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "131ce050-169d-54a8-84f4-cbe71f373283",
+        "Name": "Genre",
+        "ValuesByLocale": {
+          "": "Adventure"
+        }
+      },
+      {
+        "AttributeId": "1e481552-c67b-5d1a-a270-3e00f5fe6d80",
+        "Name": "ESRB Rating",
+        "ValuesByLocale": {
+          "": "E10+"
+        }
+      },
+      {
+        "AttributeId": "fec10184-7728-53b8-86b9-3e1e7faff882",
+        "Name": "ESRB Content Descriptors",
+        "ValuesByLocale": {
+          "": [
+            "Cartoon Violence",
+            "Comic Mischief"
+          ]
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "1–2"
+        }
+      },
+      {
+        "AttributeId": "5a432387-8618-53d3-b1cd-77e5ca623a00",
+        "Name": "Online Features",
+        "ValuesByLocale": {
+          "": "Save Data Cloud"
+        }
+      },
+      {
+        "AttributeId": "a9f333c0-5bb8-50fc-9a57-b34f222a24b5",
+        "Name": "Developer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/",
+            "https://www.target.com/p/-/A-52161284"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-06-09"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "a2a34a33-1410-531a-b265-c04079eddb49"
+        }
+      },
+      {
+        "AttributeId": "69944f1c-279c-53e8-8ee1-7dc58c7cc430",
+        "Name": "Screenshot 1 Image",
+        "ValuesByLocale": {
+          "": "b96213e2-f518-5b52-914c-a7ab8875d929"
+        }
+      },
+      {
+        "AttributeId": "4f9ebddc-53b8-5aa2-b3d9-5e4c0fdbaa52",
+        "Name": "Screenshot 2 Image",
+        "ValuesByLocale": {
+          "": "529dd5c2-dd04-522d-9a18-b543e30ea6a0"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "b43ad84d-52b6-5968-b28d-2ffcb5bbcb10"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "a2a34a33-1410-531a-b265-c04079eddb49",
+        "Role": "Primary Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/games/switch/super-mario-odyssey/105879-switch-super-mario-odyssey-us-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-06-09"
+      },
+      {
+        "AssetId": "b96213e2-f518-5b52-914c-a7ab8875d929",
+        "Role": "Screenshot 1 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/s/super-mario-odyssey-switch/screenshot-gallery/screenshot01",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-06-09"
+      },
+      {
+        "AssetId": "529dd5c2-dd04-522d-9a18-b543e30ea6a0",
+        "Role": "Screenshot 2 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/s/super-mario-odyssey-switch/screenshot-gallery/screenshot02",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-06-09"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-06-09T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "5aa61053-91fd-5d33-a426-c66756a78e73",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00045496905453"
+    },
+    "Values": [
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00045496905453"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Mario Kart World"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Pre-Order"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 79.99
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Drive between courses in an interconnected racing world on Nintendo Switch 2."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Follow connected roads from one Grand Prix course to the next. Knockout Tour narrows the field at checkpoints, while Free Roam lets players leave the race route to explore."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Race with a field of up to 24 drivers."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Use rails and wall jumps to find new routes."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Join up to three other players on one system."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "kart racing, Knockout Tour, Free Roam, Nintendo Switch 2"
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Japan"
+        }
+      },
+      {
+        "AttributeId": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+        "Name": "Release Date",
+        "ValuesByLocale": {
+          "": "2025-06-05"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Video Game"
+        }
+      },
+      {
+        "AttributeId": "c3eb9f98-5882-51b1-8bb0-be44ef7e8d1a",
+        "Name": "Platform",
+        "ValuesByLocale": {
+          "": [
+            "Nintendo Switch 2"
+          ]
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "131ce050-169d-54a8-84f4-cbe71f373283",
+        "Name": "Genre",
+        "ValuesByLocale": {
+          "": "Racing"
+        }
+      },
+      {
+        "AttributeId": "1e481552-c67b-5d1a-a270-3e00f5fe6d80",
+        "Name": "ESRB Rating",
+        "ValuesByLocale": {
+          "": "E"
+        }
+      },
+      {
+        "AttributeId": "fec10184-7728-53b8-86b9-3e1e7faff882",
+        "Name": "ESRB Content Descriptors",
+        "ValuesByLocale": {
+          "": [
+            "Mild Fantasy Violence"
+          ]
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "1–4 on one system, up to 24 online"
+        }
+      },
+      {
+        "AttributeId": "5a432387-8618-53d3-b1cd-77e5ca623a00",
+        "Name": "Online Features",
+        "ValuesByLocale": {
+          "": "Online Play, Save Data Cloud"
+        }
+      },
+      {
+        "AttributeId": "a9f333c0-5bb8-50fc-9a57-b34f222a24b5",
+        "Name": "Developer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 6.69,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 4.13,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 0.43,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 0.13,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/",
+            "https://www.target.com/p/-/A-94694198"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2025-06-04"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "f9b2d5cf-b393-5ca7-97ff-bd1e957e842d"
+        }
+      },
+      {
+        "AttributeId": "69944f1c-279c-53e8-8ee1-7dc58c7cc430",
+        "Name": "Screenshot 1 Image",
+        "ValuesByLocale": {
+          "": "750ba3e0-34ec-561c-93fe-de073de7a364"
+        }
+      },
+      {
+        "AttributeId": "4f9ebddc-53b8-5aa2-b3d9-5e4c0fdbaa52",
+        "Name": "Screenshot 2 Image",
+        "ValuesByLocale": {
+          "": "45f4cda6-cff4-5c62-bd68-2926c59feb86"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "b43ad84d-52b6-5968-b28d-2ffcb5bbcb10"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "f9b2d5cf-b393-5ca7-97ff-bd1e957e842d",
+        "Role": "Primary Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Mario%20Kart%20World/121472-nintendo-switch-2-mario-kart-world-2000x2000",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2025-06-04"
+      },
+      {
+        "AssetId": "750ba3e0-34ec-561c-93fe-de073de7a364",
+        "Role": "Screenshot 1 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000095431/b8ca3bbb06f7a4149bea701e6764ed302b9ec0b41b3d7137d52eddb6ed05d704",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2025-06-04"
+      },
+      {
+        "AssetId": "45f4cda6-cff4-5c62-bd68-2926c59feb86",
+        "Role": "Screenshot 2 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000095431/9d7ae6016a8ebf66742a83298fe229aaf81784ea6eb05f69625acdbd070b2b8b",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2025-06-04"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2025-06-04T14:00:00Z",
+    "LastModifiedBy": "mreyes"
+  },
+  {
+    "Id": "29e4682a-8c73-57df-a5c3-f8940d07fe1c",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00045496905576"
+    },
+    "Values": [
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00045496905576"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Donkey Kong Bananza"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 69.99
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Dig through underground landscapes with Donkey Kong and Pauline."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Donkey Kong tears through rock and carves paths into underground layers in pursuit of stolen bananas. A second player can join as Pauline to help from Donkey Kong’s shoulder."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Break walls and dig tunnels into new areas."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Explore forests, canyons and lagoons beneath the surface."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Play together on one system as Donkey Kong and Pauline."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "Donkey Kong, Pauline, platform game, Nintendo Switch 2"
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Japan"
+        }
+      },
+      {
+        "AttributeId": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+        "Name": "Release Date",
+        "ValuesByLocale": {
+          "": "2025-07-17"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Video Game"
+        }
+      },
+      {
+        "AttributeId": "c3eb9f98-5882-51b1-8bb0-be44ef7e8d1a",
+        "Name": "Platform",
+        "ValuesByLocale": {
+          "": [
+            "Nintendo Switch 2"
+          ]
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "131ce050-169d-54a8-84f4-cbe71f373283",
+        "Name": "Genre",
+        "ValuesByLocale": {
+          "": "Adventure"
+        }
+      },
+      {
+        "AttributeId": "1e481552-c67b-5d1a-a270-3e00f5fe6d80",
+        "Name": "ESRB Rating",
+        "ValuesByLocale": {
+          "": "E10+"
+        }
+      },
+      {
+        "AttributeId": "fec10184-7728-53b8-86b9-3e1e7faff882",
+        "Name": "ESRB Content Descriptors",
+        "ValuesByLocale": {
+          "": [
+            "Fantasy Violence"
+          ]
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "1–2"
+        }
+      },
+      {
+        "AttributeId": "5a432387-8618-53d3-b1cd-77e5ca623a00",
+        "Name": "Online Features",
+        "ValuesByLocale": {
+          "": "Save Data Cloud"
+        }
+      },
+      {
+        "AttributeId": "a9f333c0-5bb8-50fc-9a57-b34f222a24b5",
+        "Name": "Developer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 6.69,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 4.13,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 0.43,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 0.13,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/",
+            "https://www.target.com/p/-/A-94694203"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-12-03"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "c62c84c4-3b72-5997-aaed-40984cdc2a7a"
+        }
+      },
+      {
+        "AttributeId": "69944f1c-279c-53e8-8ee1-7dc58c7cc430",
+        "Name": "Screenshot 1 Image",
+        "ValuesByLocale": {
+          "": "12cdd529-d5a7-5b54-a223-70994544b645"
+        }
+      },
+      {
+        "AttributeId": "4f9ebddc-53b8-5aa2-b3d9-5e4c0fdbaa52",
+        "Name": "Screenshot 2 Image",
+        "ValuesByLocale": {
+          "": "2fe64dc7-43f4-5224-84d8-7f709ac88018"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "b43ad84d-52b6-5968-b28d-2ffcb5bbcb10"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "c62c84c4-3b72-5997-aaed-40984cdc2a7a",
+        "Role": "Primary Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Donkey%20Kong%20Bananza/121485-nintendo-switch-2-donkey-kong-bananza-2000x2000",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "12cdd529-d5a7-5b54-a223-70994544b645",
+        "Role": "Screenshot 1 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000096809/c111819ae2b07f446ab92d64c8d37e9ef8e541e30b687121fa6d5976096b61f9",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      },
+      {
+        "AssetId": "2fe64dc7-43f4-5224-84d8-7f709ac88018",
+        "Role": "Screenshot 2 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000096809/b8ae4b278d62fb9683adf9939c79a3fc5ac71a671d1d644eb8774c4904e34ee2",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-12-03"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-12-03T14:00:00Z",
+    "LastModifiedBy": "jpatel"
+  },
+  {
+    "Id": "d6e721ee-ff61-51e4-b900-713bd4637b1c",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00045496906047"
+    },
+    "Values": [
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00045496906047"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Pokémon Pokopia"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Pre-Order"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 69.99
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Build a town for Pokémon as a Ditto who has taken human form."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Learn moves from other Pokémon to reshape the land. Gather materials, grow crops and build habitats with Professor Tangrowth as new residents move into the town. This physical edition uses a game-key card and requires a game download."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Use Leafage to grow grass and Surf to cross water."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Decorate habitats with crafted furniture."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Visit other players’ towns through local wireless or online play."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "Pokémon, Ditto, town building, simulation, game-key card"
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Japan"
+        }
+      },
+      {
+        "AttributeId": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+        "Name": "Release Date",
+        "ValuesByLocale": {
+          "": "2026-03-05"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Video Game"
+        }
+      },
+      {
+        "AttributeId": "c3eb9f98-5882-51b1-8bb0-be44ef7e8d1a",
+        "Name": "Platform",
+        "ValuesByLocale": {
+          "": [
+            "Nintendo Switch 2"
+          ]
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "131ce050-169d-54a8-84f4-cbe71f373283",
+        "Name": "Genre",
+        "ValuesByLocale": {
+          "": "Simulation"
+        }
+      },
+      {
+        "AttributeId": "1e481552-c67b-5d1a-a270-3e00f5fe6d80",
+        "Name": "ESRB Rating",
+        "ValuesByLocale": {
+          "": "E"
+        }
+      },
+      {
+        "AttributeId": "fec10184-7728-53b8-86b9-3e1e7faff882",
+        "Name": "ESRB Content Descriptors",
+        "ValuesByLocale": {
+          "": []
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "1 per system, up to 4 through linked systems"
+        }
+      },
+      {
+        "AttributeId": "5a432387-8618-53d3-b1cd-77e5ca623a00",
+        "Name": "Online Features",
+        "ValuesByLocale": {
+          "": "Online Play, Save Data Cloud"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/",
+            "https://www.target.com/p/-/A-95060636"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-02-24"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "6f4c324f-6b63-5354-b333-6c02a5a1803c"
+        }
+      },
+      {
+        "AttributeId": "69944f1c-279c-53e8-8ee1-7dc58c7cc430",
+        "Name": "Screenshot 1 Image",
+        "ValuesByLocale": {
+          "": "b443d0e3-1af1-5ac9-8f43-58b0a3f89fa2"
+        }
+      },
+      {
+        "AttributeId": "4f9ebddc-53b8-5aa2-b3d9-5e4c0fdbaa52",
+        "Name": "Screenshot 2 Image",
+        "ValuesByLocale": {
+          "": "464a01b9-6f64-5dc5-aa83-731807e4e36a"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "b43ad84d-52b6-5968-b28d-2ffcb5bbcb10"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "6f4c324f-6b63-5354-b333-6c02a5a1803c",
+        "Role": "Primary Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Pokemon%20Pokopia/121593-nintendo-pokemon-pokopia-2000x2000",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-02-24"
+      },
+      {
+        "AssetId": "b443d0e3-1af1-5ac9-8f43-58b0a3f89fa2",
+        "Role": "Screenshot 1 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Pokemon%20Pokopia/121593-125647-nintendo-pokemon-pokopia-ss-1-1280x720",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-02-24"
+      },
+      {
+        "AssetId": "464a01b9-6f64-5dc5-aa83-731807e4e36a",
+        "Role": "Screenshot 2 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Pokemon%20Pokopia/121593-125647-nintendo-pokemon-pokopia-ss-3-1280x720",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-02-24"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-02-24T14:00:00Z",
+    "LastModifiedBy": "aortiz"
+  },
+  {
+    "Id": "c19683cd-cd3e-5668-adfe-a2017e99da87",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00045496591779"
+    },
+    "Values": [
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00045496591779"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Minecraft"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Minecraft"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Mojang"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 29.99
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Build with blocks, explore generated worlds and craft tools in Minecraft for Nintendo Switch."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Start in Creative mode with access to unlimited resources, or gather supplies in Survival mode while defending against hostile mobs. The Bedrock release supports play with friends on compatible platforms."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Build structures in Creative mode."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Mine materials and craft armor in Survival mode."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Share the screen with up to four players on one system."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "Minecraft, Bedrock, crafting, sandbox, Nintendo Switch"
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Japan"
+        }
+      },
+      {
+        "AttributeId": "9f611891-d128-5d88-a6b4-fb8600d32efe",
+        "Name": "Street Date",
+        "ValuesByLocale": {
+          "": "2018-06-21"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Video Game"
+        }
+      },
+      {
+        "AttributeId": "c3eb9f98-5882-51b1-8bb0-be44ef7e8d1a",
+        "Name": "Platform",
+        "ValuesByLocale": {
+          "": [
+            "PlayStation 4"
+          ]
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Mojang"
+        }
+      },
+      {
+        "AttributeId": "131ce050-169d-54a8-84f4-cbe71f373283",
+        "Name": "Genre",
+        "ValuesByLocale": {
+          "": "Simulation"
+        }
+      },
+      {
+        "AttributeId": "1e481552-c67b-5d1a-a270-3e00f5fe6d80",
+        "Name": "ESRB Rating",
+        "ValuesByLocale": {
+          "": "E10+"
+        }
+      },
+      {
+        "AttributeId": "fec10184-7728-53b8-86b9-3e1e7faff882",
+        "Name": "ESRB Content Descriptors",
+        "ValuesByLocale": {
+          "": [
+            "Fantasy Violence"
+          ]
+        }
+      },
+      {
+        "AttributeId": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+        "Name": "Number of Players",
+        "ValuesByLocale": {
+          "": "1–4 on one system, up to 8 online"
+        }
+      },
+      {
+        "AttributeId": "5a432387-8618-53d3-b1cd-77e5ca623a00",
+        "Name": "Online Features",
+        "ValuesByLocale": {
+          "": "Save Data Cloud, Online Play"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.nintendo.com/us/store/products/minecraft-106679/",
+            "https://www.target.com/p/-/A-53662394"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-08-10"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "8ace8ee6-5418-5fc0-86eb-cf941342a8f6"
+        }
+      },
+      {
+        "AttributeId": "69944f1c-279c-53e8-8ee1-7dc58c7cc430",
+        "Name": "Screenshot 1 Image",
+        "ValuesByLocale": {
+          "": "2e7f300a-dd6d-5f03-9f90-6bdd90f47a2e"
+        }
+      },
+      {
+        "AttributeId": "4f9ebddc-53b8-5aa2-b3d9-5e4c0fdbaa52",
+        "Name": "Screenshot 2 Image",
+        "ValuesByLocale": {
+          "": "178efe30-8961-5e2d-9027-874ef4627d6a"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "b43ad84d-52b6-5968-b28d-2ffcb5bbcb10"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "8ace8ee6-5418-5fc0-86eb-cf941342a8f6",
+        "Role": "Primary Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/games/switch/minecraft/106679-switch-minecraft-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-08-10"
+      },
+      {
+        "AssetId": "2e7f300a-dd6d-5f03-9f90-6bdd90f47a2e",
+        "Role": "Screenshot 1 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/minecraft-switch/screenshot-gallery/screenshot01",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-08-10"
+      },
+      {
+        "AssetId": "178efe30-8961-5e2d-9027-874ef4627d6a",
+        "Role": "Screenshot 2 Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/minecraft-switch/screenshot-gallery/screenshot02",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-08-10"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-08-10T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "cf25a3f8-04e2-517d-b751-c53354b00d65",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00045496885816"
+    },
+    "Values": [
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00045496885816"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Nintendo Switch 2 System"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 449.99
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Play on a 7.9-inch handheld display or connect the included dock to a television."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "The standalone Nintendo Switch 2 system includes left and right Joy-Con 2 controllers that attach magnetically. Use the console in handheld, TV or tabletop mode, with 256 GB of internal storage for system software and games."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "The built-in LCD supports 1080p resolution."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Use Joy-Con 2 mouse controls in compatible software."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "The dock supports up to 4K output with a compatible game and TV."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "Nintendo Switch 2, game console, Joy-Con 2, TV dock"
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "China"
+        }
+      },
+      {
+        "AttributeId": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+        "Name": "Release Date",
+        "ValuesByLocale": {
+          "": "2025-06-05"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Console"
+        }
+      },
+      {
+        "AttributeId": "83de1641-1835-5cee-a1b1-9958a240e597",
+        "Name": "Battery Quantity",
+        "ValuesByLocale": {
+          "": 3
+        }
+      },
+      {
+        "AttributeId": "50584327-4db4-5792-9011-8fc42121a359",
+        "Name": "Battery Type",
+        "ValuesByLocale": {
+          "": "Lithium-ion"
+        }
+      },
+      {
+        "AttributeId": "3db40392-2e91-5133-9cd2-1bbd59303482",
+        "Name": "Batteries Required",
+        "ValuesByLocale": {
+          "": true
+        }
+      },
+      {
+        "AttributeId": "0636443a-8cb3-563c-95ad-673a265e87a3",
+        "Name": "Batteries Included",
+        "ValuesByLocale": {
+          "": true
+        }
+      },
+      {
+        "AttributeId": "e3d54abf-3689-54ca-b7c3-da4aae42a551",
+        "Name": "Product Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 4.5,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "b6fe5406-c1d8-535d-a8d3-5fde59e6560f",
+        "Name": "Product Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 10.7,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "984ea547-b988-5d18-939c-10b1796c1684",
+        "Name": "Product Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 0.55,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "f543d6b9-4c5b-5777-8c7d-ded8e4b70d10",
+        "Name": "Product Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 1.18,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 8.86,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 8.66,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 4.21,
+            "UOM": "in"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 3.74,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/",
+            "https://www.target.com/p/-/A-94693225"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-04-15"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "63470a33-c993-58ab-8ab7-b952ef584600"
+        }
+      },
+      {
+        "AttributeId": "1929918f-9457-579e-b9f7-a9095e558d52",
+        "Name": "Back Image",
+        "ValuesByLocale": {
+          "": "2668d848-44ee-5354-a574-a7bd954583bf"
+        }
+      },
+      {
+        "AttributeId": "a6600d09-5389-5148-a0b7-be8a69f0c76b",
+        "Name": "Lifestyle Image",
+        "ValuesByLocale": {
+          "": "f3165261-311d-5dc7-86e6-8ea20758f0b2"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "d4e6d0f7-f61f-5b8c-a5b9-6df334907ae8"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "63470a33-c993-58ab-8ab7-b952ef584600",
+        "Role": "Primary Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/123669-nintendo-switch-2-package-front-2000x2000",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-04-15"
+      },
+      {
+        "AssetId": "2668d848-44ee-5354-a574-a7bd954583bf",
+        "Role": "Back Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/123669-nintendo-switch-2-back-2000x2000",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-04-15"
+      },
+      {
+        "AssetId": "f3165261-311d-5dc7-86e6-8ea20758f0b2",
+        "Role": "Lifestyle Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/123669-nintendo-switch-2-hand-pulling-right-joy-con-off-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-04-15"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-04-15T14:00:00Z",
+    "LastModifiedBy": "mreyes"
+  },
+  {
+    "Id": "9f3fd202-1541-5e2e-856b-f7d7f1b9e708",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00045496590161"
+    },
+    "Values": [
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00045496590161"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Nintendo Switch Pro Controller"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 69.99
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Use motion controls and HD rumble with a full-size wireless Nintendo Switch controller."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "The black Nintendo Switch Pro Controller pairs with the system for wireless play. Its NFC touchpoint reads compatible amiibo figures, and the internal battery recharges through USB."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Use motion controls in supported games."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Read compatible amiibo with the built-in NFC touchpoint."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Recharge the internal battery through the USB port."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "Nintendo Switch Pro Controller, wireless gamepad, HD rumble, amiibo"
+        }
+      },
+      {
+        "AttributeId": "dc360185-9db6-576c-97b2-10bab034164c",
+        "Name": "Country of Origin",
+        "ValuesByLocale": {
+          "": "Cambodia"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Controller"
+        }
+      },
+      {
+        "AttributeId": "83de1641-1835-5cee-a1b1-9958a240e597",
+        "Name": "Battery Quantity",
+        "ValuesByLocale": {
+          "": 1
+        }
+      },
+      {
+        "AttributeId": "50584327-4db4-5792-9011-8fc42121a359",
+        "Name": "Battery Type",
+        "ValuesByLocale": {
+          "": "Lithium-ion"
+        }
+      },
+      {
+        "AttributeId": "3db40392-2e91-5133-9cd2-1bbd59303482",
+        "Name": "Batteries Required",
+        "ValuesByLocale": {
+          "": true
+        }
+      },
+      {
+        "AttributeId": "0636443a-8cb3-563c-95ad-673a265e87a3",
+        "Name": "Batteries Included",
+        "ValuesByLocale": {
+          "": true
+        }
+      },
+      {
+        "AttributeId": "e3d54abf-3689-54ca-b7c3-da4aae42a551",
+        "Name": "Product Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 106,
+            "UOM": "mm"
+          }
+        }
+      },
+      {
+        "AttributeId": "b6fe5406-c1d8-535d-a8d3-5fde59e6560f",
+        "Name": "Product Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 152,
+            "UOM": "mm"
+          }
+        }
+      },
+      {
+        "AttributeId": "984ea547-b988-5d18-939c-10b1796c1684",
+        "Name": "Product Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 60,
+            "UOM": "mm"
+          }
+        }
+      },
+      {
+        "AttributeId": "f543d6b9-4c5b-5777-8c7d-ded8e4b70d10",
+        "Name": "Product Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 246,
+            "UOM": "g"
+          }
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.nintendo.com/us/store/products/pro-controller/",
+            "https://www.target.com/p/-/A-52180631"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2025-06-18"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "106cb6f3-9d53-571f-92f9-bd7ba2a199d5"
+        }
+      },
+      {
+        "AttributeId": "1929918f-9457-579e-b9f7-a9095e558d52",
+        "Name": "Back Image",
+        "ValuesByLocale": {
+          "": "c5a682f4-e0da-5a59-a1a6-a2caee745ffb"
+        }
+      },
+      {
+        "AttributeId": "a6600d09-5389-5148-a0b7-be8a69f0c76b",
+        "Name": "Lifestyle Image",
+        "ValuesByLocale": {
+          "": "4e7fb22c-6158-571a-9b41-b660213b93b4"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "d4e6d0f7-f61f-5b8c-a5b9-6df334907ae8"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "106cb6f3-9d53-571f-92f9-bd7ba2a199d5",
+        "Role": "Primary Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/accessories/nintendo-switch/controllers/pro-controllers/nintendo-switch-pro-controller/104888-nintendo-switch-pro-controller-black-package-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2025-06-18"
+      },
+      {
+        "AssetId": "c5a682f4-e0da-5a59-a1a6-a2caee745ffb",
+        "Role": "Back Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/accessories/nintendo-switch/controllers/pro-controllers/nintendo-switch-pro-controller/104888-nintendo-switch-pro-controller-black-back-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2025-06-18"
+      },
+      {
+        "AssetId": "4e7fb22c-6158-571a-9b41-b660213b93b4",
+        "Role": "Lifestyle Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/accessories/nintendo-switch/controllers/pro-controllers/nintendo-switch-pro-controller/104888-nintendo-switch-pro-controller-black-lifestyle-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2025-06-18"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2025-06-18T14:00:00Z",
+    "LastModifiedBy": "jpatel"
+  },
+  {
+    "Id": "ce57c516-9339-5783-9ea7-a2c3ffcf8795",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00840454402179"
+    },
+    "Values": [
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00840454402179"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Turtle Beach Airlite Fit Wired Gaming Headset for Nintendo Switch 2 – White & Black"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Turtle Beach"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Turtle Beach"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 27.99
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Connect this white and black wired gaming headset to a Nintendo Switch 2 audio jack."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "The Airlite Fit pairs 40 mm drivers with closed over-ear cushions wrapped in jersey knit. Adjust the volume on the earcup and lift the microphone to mute it during play."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Plug the 3.5 mm cable into a compatible Switch system."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Flip the bidirectional microphone up to mute it."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Adjust the master volume with the onboard wheel."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "gaming headset, 3.5 mm, flip-to-mute, Nintendo Switch 2"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Headset"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "TBS-8003-05"
+        }
+      },
+      {
+        "AttributeId": "72afa38f-7b4e-5ea2-b8c8-22dc7e8a5a3b",
+        "Name": "Material",
+        "ValuesByLocale": {
+          "": "Jersey knit over foam (ear cushions)"
+        }
+      },
+      {
+        "AttributeId": "f543d6b9-4c5b-5777-8c7d-ded8e4b70d10",
+        "Name": "Product Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 8.04,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "5d0842f0-3ef8-5617-a5ff-ff553f9e93c6",
+        "Name": "Compatible With",
+        "ValuesByLocale": {
+          "": "Nintendo Switch 2, Nintendo Switch, Nintendo Switch Lite, Nintendo Switch OLED Model"
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 228,
+            "UOM": "mm"
+          }
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 228,
+            "UOM": "mm"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 98,
+            "UOM": "mm"
+          }
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 470,
+            "UOM": "g"
+          }
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/",
+            "https://www.target.com/p/-/A-1006521709"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-10-02"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "fd91bc1d-8342-5007-a569-2087a835d25b"
+        }
+      },
+      {
+        "AttributeId": "dd49cc5f-bfd3-5dd7-a70d-6de880be0faa",
+        "Name": "Side Image",
+        "ValuesByLocale": {
+          "": "d886d900-d132-5131-b578-6d7debd78a3d"
+        }
+      },
+      {
+        "AttributeId": "dcd197bf-fe31-5215-8abe-011e0ab3d983",
+        "Name": "Top Image",
+        "ValuesByLocale": {
+          "": "fe77e2ae-00c1-5a11-9f0d-afce557af783"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "d4e6d0f7-f61f-5b8c-a5b9-6df334907ae8"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "fd91bc1d-8342-5007-a569-2087a835d25b",
+        "Role": "Primary Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/Nintendo%20Stores%20Merchandise/Video%20Game%20Accessories%20(VGA)/Peripherals/127447-turtle-beach-airlite-fit-wired-headset-black-and-white-front-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-10-02"
+      },
+      {
+        "AssetId": "d886d900-d132-5131-b578-6d7debd78a3d",
+        "Role": "Side Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/Nintendo%20Stores%20Merchandise/Video%20Game%20Accessories%20(VGA)/Peripherals/127447-turtle-beach-airlite-fit-wired-headset-black-and-white-right-side-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-10-02"
+      },
+      {
+        "AssetId": "fe77e2ae-00c1-5a11-9f0d-afce557af783",
+        "Role": "Top Image",
+        "SourceUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/Nintendo%20Stores%20Merchandise/Video%20Game%20Accessories%20(VGA)/Peripherals/127447-turtle-beach-airlite-fit-wired-headset-black-and-white-top-1200x675",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-10-02"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-10-02T14:00:00Z",
+    "LastModifiedBy": "aortiz"
+  },
+  {
+    "Id": "59c6b795-f52d-5411-acac-4433da8c8cbf",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "00045496883041"
+    },
+    "Values": [
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "00045496883041"
+        }
+      },
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Game & Watch: Super Mario Bros."
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Nintendo"
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 49.99
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "Play Super Mario Bros. on a gold-and-red handheld made for the game’s 35th anniversary."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "This Game & Watch system includes Super Mario Bros., Super Mario Bros.: The Lost Levels and a Mario version of Ball. Its digital clock displays scenes inspired by the original Super Mario Bros."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Switch between three built-in games."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Check the time on the animated Mario clock."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Charge the internal battery using the supplied USB cable."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "Game & Watch, Super Mario Bros., 35th anniversary, handheld"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Console"
+        }
+      },
+      {
+        "AttributeId": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+        "Name": "Release Date",
+        "ValuesByLocale": {
+          "": "2020-11-13"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "HXA-001"
+        }
+      },
+      {
+        "AttributeId": "83de1641-1835-5cee-a1b1-9958a240e597",
+        "Name": "Battery Quantity",
+        "ValuesByLocale": {
+          "": 1
+        }
+      },
+      {
+        "AttributeId": "50584327-4db4-5792-9011-8fc42121a359",
+        "Name": "Battery Type",
+        "ValuesByLocale": {
+          "": "Lithium-ion"
+        }
+      },
+      {
+        "AttributeId": "3db40392-2e91-5133-9cd2-1bbd59303482",
+        "Name": "Batteries Required",
+        "ValuesByLocale": {
+          "": true
+        }
+      },
+      {
+        "AttributeId": "0636443a-8cb3-563c-95ad-673a265e87a3",
+        "Name": "Batteries Included",
+        "ValuesByLocale": {
+          "": true
+        }
+      },
+      {
+        "AttributeId": "e3d54abf-3689-54ca-b7c3-da4aae42a551",
+        "Name": "Product Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 67,
+            "UOM": "mm"
+          }
+        }
+      },
+      {
+        "AttributeId": "b6fe5406-c1d8-535d-a8d3-5fde59e6560f",
+        "Name": "Product Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 112,
+            "UOM": "mm"
+          }
+        }
+      },
+      {
+        "AttributeId": "984ea547-b988-5d18-939c-10b1796c1684",
+        "Name": "Product Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 12.5,
+            "UOM": "mm"
+          }
+        }
+      },
+      {
+        "AttributeId": "f543d6b9-4c5b-5777-8c7d-ded8e4b70d10",
+        "Name": "Product Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 0.15,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/",
+            "https://www.gamestop.com/toys-games/electronic-toys/products/nintendo-game-and-watch-super-mario-bros/234393.html",
+            "https://bitjumpgames.com/collections/nintendo-nes-consoles/products/game-watch-super-mario-bros"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2025-12-02"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "59ee1722-4800-593a-a060-e9fa98f7db1c"
+        }
+      },
+      {
+        "AttributeId": "a6600d09-5389-5148-a0b7-be8a69f0c76b",
+        "Name": "Lifestyle Image",
+        "ValuesByLocale": {
+          "": "2ed1f0de-8fd8-5dd5-bbdf-77eba57dc35d"
+        }
+      },
+      {
+        "AttributeId": "6990864b-40f2-5223-bb14-129626d79257",
+        "Name": "Display Image",
+        "ValuesByLocale": {
+          "": "7c524d53-a78d-55d2-a46a-32947d11f423"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "d4e6d0f7-f61f-5b8c-a5b9-6df334907ae8"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "59ee1722-4800-593a-a060-e9fa98f7db1c",
+        "Role": "Primary Image",
+        "SourceUrl": "https://www.nintendo.com/eu/media/images/08_content_images/others_2/game___watch__super_mario_bros_/NSwitch_GameWatch_Legendary_Hardware.png",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2025-12-02"
+      },
+      {
+        "AssetId": "2ed1f0de-8fd8-5dd5-bbdf-77eba57dc35d",
+        "Role": "Lifestyle Image",
+        "SourceUrl": "https://www.nintendo.com/eu/media/images/08_content_images/others_2/game___watch__super_mario_bros_/NSwitch_GameWatch_Blast_Hardware_Hands_image600w.png",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2025-12-02"
+      },
+      {
+        "AssetId": "7c524d53-a78d-55d2-a46a-32947d11f423",
+        "Role": "Display Image",
+        "SourceUrl": "https://www.nintendo.com/eu/media/images/08_content_images/others_2/game___watch__super_mario_bros_/NSwitch_GameWatch_Fun_Hardware_image600w.png",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2025-12-02"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2025-12-02T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "38633275-2c3f-5fe4-b4ae-f26a16464158",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "04050368986139"
+    },
+    "Values": [
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Disney Lorcana TCG: Fabled Illumineer’s Trove"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "04050368986139"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "11098613"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Disney Lorcana"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Ravensburger Verlag GmbH"
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Ravensburger"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Trading Card Game"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "A Fabled card storage box with eight booster packs and accessories for organizing a Disney Lorcana collection."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Sort cards by ink with six dividers, then use the dice and counter during play. Each of the eight booster packs adds 12 cards to your collection."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Store cards in the included illustrated box."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Six ink-themed dice track damage."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Use the spin-dial counter to keep score during play."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "card storage, Fabled boosters, dice, lore counter"
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 8
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 49.99
+        }
+      },
+      {
+        "AttributeId": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+        "Name": "Release Date",
+        "ValuesByLocale": {
+          "": "2025-09-05"
+        }
+      },
+      {
+        "AttributeId": "9f611891-d128-5d88-a6b4-fb8600d32efe",
+        "Name": "Street Date",
+        "ValuesByLocale": {
+          "": "2025-09-05"
+        }
+      },
+      {
+        "AttributeId": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+        "Name": "Package Weight",
+        "ValuesByLocale": {
+          "": {
+            "Value": 0.9,
+            "UOM": "lb"
+          }
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.ravensburger.us/en-US/pdp/11098613",
+            "https://www.target.com/p/-/A-94734932"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-04-06"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "b69dfe36-bcad-52bd-8b18-f97b6170b553"
+        }
+      },
+      {
+        "AttributeId": "f772c6c8-899c-5d44-a8f8-abff1fcbf45d",
+        "Name": "Detail 1 Image",
+        "ValuesByLocale": {
+          "": "fc18f8e7-255a-517b-bba5-1a01a2ceb298"
+        }
+      },
+      {
+        "AttributeId": "0eaf4fec-89b3-5b79-be5c-3575b190ccfb",
+        "Name": "Detail 2 Image",
+        "ValuesByLocale": {
+          "": "1be9cad4-238a-5989-bff0-502d929a3d9c"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "4bb6771a-5e1f-5a58-997e-18041b6bf068"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "b69dfe36-bcad-52bd-8b18-f97b6170b553",
+        "Role": "Primary Image",
+        "SourceUrl": "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-Fabled-Illumineers-Trove-11098613.webp",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-04-06"
+      },
+      {
+        "AssetId": "fc18f8e7-255a-517b-bba5-1a01a2ceb298",
+        "Role": "Detail 1 Image",
+        "SourceUrl": "https://ravensburger.cloud/images/produktseiten/650x445/11098613_1.webp",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-04-06"
+      },
+      {
+        "AssetId": "1be9cad4-238a-5989-bff0-502d929a3d9c",
+        "Role": "Detail 2 Image",
+        "SourceUrl": "https://ravensburger.cloud/images/produktseiten/650x445/11098613_2.webp",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-04-06"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-04-06T14:00:00Z",
+    "LastModifiedBy": "jpatel"
+  },
+  {
+    "Id": "9fb5abd8-40db-5d33-b212-045504bba6d8",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "04050368986030"
+    },
+    "Values": [
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Disney Lorcana TCG: Fabled Amber & Sapphire Ariel & Mulan Single-Player Deck"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "04050368986030"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "11098603"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Disney Lorcana"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Ravensburger Verlag GmbH"
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Ravensburger"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Trading Card Game"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "A ready-to-play deck featuring Ariel and Mulan in the Amber and Sapphire ink colors."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "starter deck"
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 8
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 16.99
+        }
+      },
+      {
+        "AttributeId": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+        "Name": "Release Date",
+        "ValuesByLocale": {
+          "": "2025-09-05"
+        }
+      },
+      {
+        "AttributeId": "9f611891-d128-5d88-a6b4-fb8600d32efe",
+        "Name": "Street Date",
+        "ValuesByLocale": {
+          "": "2025-09-05"
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 15.8,
+            "UOM": "cm"
+          }
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 9.6,
+            "UOM": "cm"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 2.9,
+            "UOM": "cm"
+          }
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.ravensburger.us/en-US/pdp/11098603",
+            "https://www.gamestop.com/toys-games/trading-cards/products/disney-lorcana-fabled-chapter-9-starter-deck---amber-sapphire-ariel-and-mulan/428163.html"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-05-07"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "d8abab45-81b4-5e94-8c98-b2c4fa1ba0a4"
+        }
+      },
+      {
+        "AttributeId": "f772c6c8-899c-5d44-a8f8-abff1fcbf45d",
+        "Name": "Detail 1 Image",
+        "ValuesByLocale": {
+          "": "25dc0253-a2b5-558e-89ec-c92ff9faea28"
+        }
+      },
+      {
+        "AttributeId": "0eaf4fec-89b3-5b79-be5c-3575b190ccfb",
+        "Name": "Detail 2 Image",
+        "ValuesByLocale": {
+          "": "97590a3b-c93b-5968-ac3e-8a4ce1e4b455"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "4bb6771a-5e1f-5a58-997e-18041b6bf068"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "d8abab45-81b4-5e94-8c98-b2c4fa1ba0a4",
+        "Role": "Primary Image",
+        "SourceUrl": "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-Fabled-Amber-Sapphire-Ariel-Mulan-11098603.webp",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-05-07"
+      },
+      {
+        "AssetId": "25dc0253-a2b5-558e-89ec-c92ff9faea28",
+        "Role": "Detail 1 Image",
+        "SourceUrl": "https://ravensburger.cloud/images/produktseiten/650x445/11098603_1.webp",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-05-07"
+      },
+      {
+        "AssetId": "97590a3b-c93b-5968-ac3e-8a4ce1e4b455",
+        "Role": "Detail 2 Image",
+        "SourceUrl": "https://ravensburger.cloud/images/produktseiten/650x445/11098603_2.webp",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-05-07"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-05-07T14:00:00Z",
+    "LastModifiedBy": "rchen"
+  },
+  {
+    "Id": "aeedbee2-5a41-585b-91f6-a6ebb0ea08a2",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "04050368985583"
+    },
+    "Values": [
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Disney Lorcana TCG: Reign of Jafar Booster Display Box"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "04050368985583"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "11098558"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Disney Lorcana"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Ravensburger Verlag GmbH"
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Ravensburger"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Trading Card Game"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "A 24-pack display of Reign of Jafar boosters for the Disney Lorcana trading card game."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Each pack adds twelve randomized cards. Open the full display for 288 cards to collect, exchange or use to customize decks."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "This boxed display contains individual booster packs from the Reign of Jafar set for Disney Lorcana. This boxed display contains individual booster packs from the Reign of Jafar set for Disney Lorcana. This boxed display contains individual booster packs from the Reign of Jafar set for Disney Lorcana."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Each pack has six common and three uncommon cards."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "A foil of random rarity occupies one slot per pack."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "Reign of Jafar, booster display, trading cards"
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 8
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 143.99
+        }
+      },
+      {
+        "AttributeId": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+        "Name": "Package Height",
+        "ValuesByLocale": {
+          "": {
+            "Value": 3.9,
+            "UOM": "cm"
+          }
+        }
+      },
+      {
+        "AttributeId": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+        "Name": "Package Width",
+        "ValuesByLocale": {
+          "": {
+            "Value": 20.5,
+            "UOM": "cm"
+          }
+        }
+      },
+      {
+        "AttributeId": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+        "Name": "Package Depth",
+        "ValuesByLocale": {
+          "": {
+            "Value": 12.5,
+            "UOM": "cm"
+          }
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.ravensburger.us/en-US/pdp/11098558",
+            "https://www.target.com/p/-/A-94681761"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-05-08"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "93ad3e7b-ae47-5871-891c-a9ab16820a82"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "4bb6771a-5e1f-5a58-997e-18041b6bf068"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "93ad3e7b-ae47-5871-891c-a9ab16820a82",
+        "Role": "Primary Image",
+        "SourceUrl": "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-Reign-of-Jafar-Booster-Display-Box-11098558.webp",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-05-08"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-05-08T14:00:00Z",
+    "LastModifiedBy": "aortiz"
+  },
+  {
+    "Id": "1340340f-6cd5-5c36-8b34-3d07ba73f5fc",
+    "DataOwner": "f0864386-7b4e-5853-9f5f-cb5966edbeb4",
+    "Archived": false,
+    "PackageType": "BaseUnit",
+    "Identifiers": {
+      "GTIN": "04050368981776"
+    },
+    "Values": [
+      {
+        "AttributeId": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+        "Name": "Product Name",
+        "ValuesByLocale": {
+          "en-US": "Disney Lorcana TCG: The First Chapter Elsa Card Sleeves"
+        }
+      },
+      {
+        "AttributeId": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+        "Name": "GTIN",
+        "ValuesByLocale": {
+          "": "04050368981776"
+        }
+      },
+      {
+        "AttributeId": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+        "Name": "Manufacturer Part Number",
+        "ValuesByLocale": {
+          "": "11098177"
+        }
+      },
+      {
+        "AttributeId": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+        "Name": "Brand",
+        "ValuesByLocale": {
+          "": "Disney Lorcana"
+        }
+      },
+      {
+        "AttributeId": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+        "Name": "Manufacturer",
+        "ValuesByLocale": {
+          "": "Ravensburger Verlag GmbH"
+        }
+      },
+      {
+        "AttributeId": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+        "Name": "Publisher",
+        "ValuesByLocale": {
+          "": "Ravensburger"
+        }
+      },
+      {
+        "AttributeId": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+        "Name": "Product Type",
+        "ValuesByLocale": {
+          "": "Trading Card Game"
+        }
+      },
+      {
+        "AttributeId": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+        "Name": "Short Description",
+        "ValuesByLocale": {
+          "en-US": "A pack of 65 matte trading card sleeves illustrated with Elsa from The First Chapter."
+        }
+      },
+      {
+        "AttributeId": "89262fd8-cd05-573d-93d9-9538337fde66",
+        "Name": "Long Description",
+        "ValuesByLocale": {
+          "en-US": "Slide Disney Lorcana cards into individual sleeves to protect them during play. The Elsa illustration matches a coordinating First Chapter deck box sold separately."
+        }
+      },
+      {
+        "AttributeId": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+        "Name": "Feature Bullet 1",
+        "ValuesByLocale": {
+          "en-US": "Each pack includes a set of card sleeves."
+        }
+      },
+      {
+        "AttributeId": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+        "Name": "Feature Bullet 2",
+        "ValuesByLocale": {
+          "en-US": "Matte-finish sleeves carry art from The First Chapter."
+        }
+      },
+      {
+        "AttributeId": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+        "Name": "Feature Bullet 3",
+        "ValuesByLocale": {
+          "en-US": "Coordinate the Elsa artwork with the matching deck box."
+        }
+      },
+      {
+        "AttributeId": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+        "Name": "Search Keywords",
+        "ValuesByLocale": {
+          "en-US": "Elsa, The First Chapter, matte sleeves, Disney Lorcana accessories"
+        }
+      },
+      {
+        "AttributeId": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+        "Name": "Minimum Age (years)",
+        "ValuesByLocale": {
+          "": 8
+        }
+      },
+      {
+        "AttributeId": "99f3c936-c6d4-5497-9d72-40b09b011994",
+        "Name": "MSRP (USD)",
+        "ValuesByLocale": {
+          "": 9.99
+        }
+      },
+      {
+        "AttributeId": "7d47d9c2-1fb0-58fc-b0c6-f8e9d5194edf",
+        "Name": "Piece Count",
+        "ValuesByLocale": {
+          "": 65
+        }
+      },
+      {
+        "AttributeId": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+        "Name": "Product Status",
+        "ValuesByLocale": {
+          "": "Active"
+        }
+      },
+      {
+        "AttributeId": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+        "Name": "Data Source URL(s)",
+        "ValuesByLocale": {
+          "": [
+            "https://www.ravensburger.us/en-US/pdp/11098177",
+            "https://www.gamenerdz.com/disney-lorcana-tcg-the-first-chapter-elsa-matte-card-sleeves-65"
+          ]
+        }
+      },
+      {
+        "AttributeId": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+        "Name": "Last Verified Date",
+        "ValuesByLocale": {
+          "": "2026-05-13"
+        }
+      },
+      {
+        "AttributeId": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+        "Name": "Primary Image",
+        "ValuesByLocale": {
+          "": "e1efde74-050a-5f0b-92b6-f4f1134169d2"
+        }
+      },
+      {
+        "AttributeId": "f772c6c8-899c-5d44-a8f8-abff1fcbf45d",
+        "Name": "Detail 1 Image",
+        "ValuesByLocale": {
+          "": "b964ad61-844c-52a3-b923-fece75a64e2f"
+        }
+      },
+      {
+        "AttributeId": "0eaf4fec-89b3-5b79-be5c-3575b190ccfb",
+        "Name": "Detail 2 Image",
+        "ValuesByLocale": {
+          "": "0022b19a-43d2-5e15-9e93-26d8c01821f9"
+        }
+      }
+    ],
+    "TaxonomyNodes": [
+      "4bb6771a-5e1f-5a58-997e-18041b6bf068"
+    ],
+    "LinkedRecipients": [
+      "45a4bb46-b7e7-585e-b582-a68c9d15f4fb",
+      "6ec2f769-4647-5910-8f90-d0bd297526a4"
+    ],
+    "Assets": [
+      {
+        "AssetId": "e1efde74-050a-5f0b-92b6-f4f1134169d2",
+        "Role": "Primary Image",
+        "SourceUrl": "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-The-first-Chapter-Elsa-11098177.webp",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-05-13"
+      },
+      {
+        "AssetId": "b964ad61-844c-52a3-b923-fece75a64e2f",
+        "Role": "Detail 1 Image",
+        "SourceUrl": "https://ravensburger.cloud/images/produktseiten/650x445/11098177_1.webp",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-05-13"
+      },
+      {
+        "AssetId": "0022b19a-43d2-5e15-9e93-26d8c01821f9",
+        "Role": "Detail 2 Image",
+        "SourceUrl": "https://ravensburger.cloud/images/produktseiten/650x445/11098177_2.webp",
+        "LicenseNote": "external reference, demo only",
+        "DateAdded": "2026-05-13"
+      }
+    ],
+    "WorkflowStatus": "In Progress",
+    "LastModified": "2026-05-13T14:00:00Z",
+    "LastModifiedBy": "mreyes"
+  }
+]

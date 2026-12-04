@@ -1,0 +1,16 @@
+{
+  "name": "syndigo-marketplace-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix syndigo-mcp ci && npm --prefix mock-syndigo ci && npm run build",
+    "build": "npm --prefix syndigo-mcp run build && npm --prefix mock-syndigo run build",
+    "start": "npm --prefix mock-syndigo start",
+    "test": "npm --prefix syndigo-mcp test && npm --prefix mock-syndigo test",
+    "skill:pack": "python3 skill/pack.py",
+    "demo:offline": "SYNDIGO_CATALOG_RESEARCH_MODE=offline npm start"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

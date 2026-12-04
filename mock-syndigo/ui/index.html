@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#292533" />
+    <title>Product catalog · Level Up Games &amp; Hobby</title>
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#workspace">Skip to workspace</a>
+    <header class="topbar">
+      <a
+        class="brand"
+        href="#catalog"
+        aria-label="Level Up Games & Hobby catalog"
+      >
+        <img class="brand-mark" src="/mark.svg" width="38" height="38" alt="" />
+        <span class="brand-type"
+          ><strong>LEVEL UP</strong><small>Games &amp; Hobby</small></span
+        >
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a id="nav-catalog" href="#catalog"
+          ><span data-icon="grid"></span> Product catalog</a
+        >
+        <a id="nav-queue" href="#proposals" hidden
+          ><span data-icon="inbox"></span> Approval queue
+          <span id="pending-count" class="nav-count">0</span></a
+        >
+      </nav>
+      <div class="header-tools">
+        <span id="connection" class="connection" role="status"
+          ><span class="connection-dot"></span><span>Connecting</span></span
+        >
+        <button id="reset" class="reset-button" type="button">
+          <span data-icon="reset"></span> Reset demo
+        </button>
+      </div>
+    </header>
+    <main id="workspace" class="workspace" tabindex="-1" aria-busy="true">
+      <p>Loading catalog…</p>
+    </main>
+    <div id="notification" class="toast" role="status" hidden></div>
+    <dialog id="confirm-dialog" aria-labelledby="dialog-title">
+      <div id="dialog-content"></div>
+    </dialog>
+  </body>
+</html>

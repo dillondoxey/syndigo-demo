@@ -1,0 +1,29 @@
+[
+  {
+    "Id": "5ea1eff3-f5f8-58c7-82bc-d5177a34e654",
+    "ProductId": "9fb5abd8-40db-5d33-b212-045504bba6d8",
+    "RecipientId": "6ec2f769-4647-5910-8f90-d0bd297526a4",
+    "Status": "Pending",
+    "Attribute": "Search Keywords",
+    "Message": "Include the deck’s two ink colors and lead characters in the search keywords.",
+    "CreatedAt": "2026-11-23T15:40:00Z"
+  },
+  {
+    "Id": "d1be0e71-cdd2-514a-8805-69e5907696c6",
+    "ProductId": "aeedbee2-5a41-585b-91f6-a6ebb0ea08a2",
+    "RecipientId": "6ec2f769-4647-5910-8f90-d0bd297526a4",
+    "Status": "Pending",
+    "Attribute": "Feature Bullet 1",
+    "Message": "Bullet 1 exceeds the 250-character limit. Replace it with a short line stating the pack count.",
+    "CreatedAt": "2026-11-23T15:40:00Z"
+  },
+  {
+    "Id": "0640c98e-d7f9-53d9-8e2a-fcfcfbd9b0d5",
+    "ProductId": "1340340f-6cd5-5c36-8b34-3d07ba73f5fc",
+    "RecipientId": "6ec2f769-4647-5910-8f90-d0bd297526a4",
+    "Status": "Pending",
+    "Attribute": "Feature Bullet 1",
+    "Message": "State how many individual sleeves are included in the first bullet.",
+    "CreatedAt": "2026-11-23T15:40:00Z"
+  }
+]

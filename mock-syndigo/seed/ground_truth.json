@@ -1,0 +1,3779 @@
+[
+  {
+    "id": "1d3cdcdb-db7b-51f9-93ed-0346a0ff120a",
+    "gtin": "00814743016934",
+    "category": "Model kits, paints & RC",
+    "name": "WindBots: 6-in-1 Wind-Powered Machine Kit",
+    "fields": {
+      "Brand": "Thames & Kosmos",
+      "Manufacturer": "Thames & Kosmos",
+      "Manufacturer Part Number": "550047",
+      "Minimum Age (years)": 8,
+      "Choking Hazard Warning": "Small Parts",
+      "Batteries Required": false,
+      "MSRP (USD)": 29.95,
+      "Product Status": "Active",
+      "Short Description": "Build six wind-powered machines with snap-fit parts and a hand-cranked fan.",
+      "Long Description": "Assemble a walking bot, a tricycle or one of four other models. Turn the hand crank to direct air at the model’s turbine and see how its gears carry motion through the build. The illustrated manual guides assembly and explains the wind experiments.",
+      "Feature Bullet 1": "Rebuild the same kit into six different machines.",
+      "Feature Bullet 2": "Snap the pieces together without glue.",
+      "Feature Bullet 3": "Drive the models with a hand-cranked wind generator.",
+      "Manual/Instructions PDF": "https://www.thamesandkosmos.com/manuals/full/550047-WindBots%20Manual%2002-041022.pdf",
+      "Package Width": {
+        "Value": 7.3,
+        "UOM": "in"
+      },
+      "Package Height": {
+        "Value": 11.0,
+        "UOM": "in"
+      },
+      "Package Depth": {
+        "Value": 3.9,
+        "UOM": "in"
+      },
+      "Product Weight": {
+        "Value": 0.9,
+        "UOM": "lb"
+      },
+      "Package Weight": {
+        "Value": 1.2,
+        "UOM": "lb"
+      },
+      "Case Pack Quantity": 6,
+      "Country of Origin": "Taiwan",
+      "GTIN": "00814743016934",
+      "Product Name": "WindBots: 6-in-1 Wind-Powered Machine Kit",
+      "Product Type": "Model Kit",
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit",
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit.js",
+        "https://toysandco.com/product/windbots-6-n-1-machine/"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550047_windbots_3Dbox.jpg?v=1793296460",
+      "Back Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550047_windbots_3Dbox_back.jpg?v=1793296460",
+      "Assembled Model Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550047_windbots_model_1.jpg?v=1793296460"
+    },
+    "fieldSources": {
+      "Brand": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Manufacturer": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Manufacturer Part Number": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit.js"
+      ],
+      "Minimum Age (years)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Choking Hazard Warning": [
+        "https://www.thamesandkosmos.com/manuals/full/550047-WindBots%20Manual%2002-041022.pdf#page=4"
+      ],
+      "Batteries Required": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "MSRP (USD)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Product Status": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Short Description": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Long Description": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Feature Bullet 1": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Feature Bullet 2": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Feature Bullet 3": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Manual/Instructions PDF": [
+        "https://www.thamesandkosmos.com/manuals/full/550047-WindBots%20Manual%2002-041022.pdf"
+      ],
+      "Package Width": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Height": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Depth": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Weight": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Package Weight": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Case Pack Quantity": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Country of Origin": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "GTIN": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit.js",
+        "https://toysandco.com/product/windbots-6-n-1-machine/"
+      ],
+      "Product Name": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Product Type": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Last Verified Date": [
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Primary Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550047_windbots_3Dbox.jpg?v=1793296460",
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Back Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550047_windbots_3Dbox_back.jpg?v=1793296460",
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ],
+      "Assembled Model Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550047_windbots_model_1.jpg?v=1793296460",
+        "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit"
+      ]
+    },
+    "identitySources": [
+      "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit.js",
+      "https://toysandco.com/product/windbots-6-n-1-machine/"
+    ],
+    "notes": [
+      "The manufacturer manual identifies the small-parts choking hazard on printed page 2 (PDF page 4). The manufacturer recommends the kit for ages 8 and older.",
+      "Thames & Kosmos 2026 Item Master, row 53, identifies single retail unit axes and 1.2 lb packaged vs 0.9 lb product weight in the storefront. It confirms Taiwan against the manufacturer product page. The different component counts reported by retailers are omitted and are outside the correction set."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "ab7d2edb-a48b-56e5-a3fe-90a48c145ee6",
+    "gtin": "00810172680975",
+    "category": "Model kits, paints & RC",
+    "name": "Remote-Control Robotics",
+    "fields": {
+      "Brand": "Thames & Kosmos",
+      "Manufacturer": "Thames & Kosmos",
+      "Manufacturer Part Number": "620405",
+      "Batteries Required": true,
+      "Choking Hazard Warning": "Small Parts",
+      "Piece Count": 230,
+      "Manual/Instructions PDF": "https://www.thamesandkosmos.com/manuals/full/620405-RemoteControlMachines-Manual-020626.pdf",
+      "Batteries Included": false,
+      "Battery Type": "AAA",
+      "Battery Quantity": 6,
+      "Short Description": "Build and drive a remote-control car, then rebuild its parts into nine other motorized models.",
+      "Long Description": "Use a six-button controller to run three motors independently. The 80-page illustrated manual starts with mechanisms such as cars and cranes and uses them to introduce gear ratios, pulleys and torque.",
+      "Feature Bullet 1": "Ten builds use the same set of components.",
+      "Feature Bullet 2": "Control motor direction from a six-button remote.",
+      "Feature Bullet 3": "Build a crane or a bulldozer after trying the race car.",
+      "Package Width": {
+        "Value": 14.6,
+        "UOM": "in"
+      },
+      "Package Height": {
+        "Value": 11.5,
+        "UOM": "in"
+      },
+      "Package Depth": {
+        "Value": 2.7,
+        "UOM": "in"
+      },
+      "Package Weight": {
+        "Value": 2.2,
+        "UOM": "lb"
+      },
+      "Case Pack Quantity": 6,
+      "Minimum Age (years)": 8,
+      "MSRP (USD)": 69.95,
+      "Country of Origin": "Taiwan",
+      "Product Status": "Active",
+      "GTIN": "00810172680975",
+      "Product Name": "Remote-Control Robotics",
+      "Product Type": "RC",
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/remote-control-robotics",
+        "https://thamesandkosmos.com/products/remote-control-robotics.js",
+        "https://toysandco.com/product/remote-control-robotics/"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/1_3bad3418-c873-4858-9b36-1edf433f4db7.jpg?v=1785870548",
+      "Detail 1 Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/2_660727c3-47c7-4794-af90-65d64bfc2016.jpg?v=1785870548",
+      "Detail 2 Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/3_1ce59cd7-a759-4a01-b0b0-bb02f02f716a.jpg?v=1785870548"
+    },
+    "fieldSources": {
+      "Brand": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Manufacturer": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Manufacturer Part Number": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Batteries Required": [
+        "https://www.thamesandkosmos.com/manuals/full/620405-RemoteControlMachines-Manual-020626.pdf",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Choking Hazard Warning": [
+        "https://www.thamesandkosmos.com/manuals/full/620405-RemoteControlMachines-Manual-020626.pdf",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Piece Count": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Manual/Instructions PDF": [
+        "https://thamesandkosmos.com/products/remote-control-robotics",
+        "https://www.thamesandkosmos.com/manuals/full/620405-RemoteControlMachines-Manual-020626.pdf"
+      ],
+      "Batteries Included": [
+        "https://www.thamesandkosmos.com/manuals/full/620405-RemoteControlMachines-Manual-020626.pdf",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Battery Type": [
+        "https://www.thamesandkosmos.com/manuals/full/620405-RemoteControlMachines-Manual-020626.pdf",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Battery Quantity": [
+        "https://www.thamesandkosmos.com/manuals/full/620405-RemoteControlMachines-Manual-020626.pdf",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Short Description": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Long Description": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Feature Bullet 1": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Feature Bullet 2": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Feature Bullet 3": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Package Width": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Height": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Depth": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Weight": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Case Pack Quantity": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Minimum Age (years)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "MSRP (USD)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Country of Origin": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Product Status": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "GTIN": [
+        "https://thamesandkosmos.com/products/remote-control-robotics.js",
+        "https://toysandco.com/product/remote-control-robotics/"
+      ],
+      "Product Name": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Product Type": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Last Verified Date": [
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Primary Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/1_3bad3418-c873-4858-9b36-1edf433f4db7.jpg?v=1785870548",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Detail 1 Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/2_660727c3-47c7-4794-af90-65d64bfc2016.jpg?v=1785870548",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ],
+      "Detail 2 Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/3_1ce59cd7-a759-4a01-b0b0-bb02f02f716a.jpg?v=1785870548",
+        "https://thamesandkosmos.com/products/remote-control-robotics"
+      ]
+    },
+    "identitySources": [
+      "https://thamesandkosmos.com/products/remote-control-robotics.js",
+      "https://toysandco.com/product/remote-control-robotics/"
+    ],
+    "notes": [
+      "Thames & Kosmos 2026 Item Master. Match column A on the model number. S/T/U/W describe the single boxed unit, separately from master case and shipping measurements."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "c5886b42-9269-5203-b925-2e2de01a486a",
+    "gtin": "00814743019430",
+    "category": "Model kits, paints & RC",
+    "name": "Air-Power Turbo Racer",
+    "fields": {
+      "Brand": "Thames & Kosmos",
+      "Manufacturer": "Thames & Kosmos",
+      "Manufacturer Part Number": "550057",
+      "Batteries Required": false,
+      "Choking Hazard Warning": "Small Parts",
+      "Piece Count": 91,
+      "Manual/Instructions PDF": "https://www.thamesandkosmos.com/manuals/full/550057_TurboRacer-WebManual_120924.pdf",
+      "Short Description": "Build a model race car with a hand pump and a pneumatic piston.",
+      "Long Description": "Assemble the car and use its pump to fill the air tank. Air from the tank moves a piston, which turns the rear axle as the car travels. The manual walks through construction and the engine cycle.",
+      "Feature Bullet 1": "Build the car from 91 pieces.",
+      "Feature Bullet 2": "Use the integrated pump to compress air in the tank.",
+      "Feature Bullet 3": "Watch the piston drive the rear axle.",
+      "Package Width": {
+        "Value": 7.3,
+        "UOM": "in"
+      },
+      "Package Height": {
+        "Value": 12.5,
+        "UOM": "in"
+      },
+      "Package Depth": {
+        "Value": 3.8,
+        "UOM": "in"
+      },
+      "Package Weight": {
+        "Value": 1.1,
+        "UOM": "lb"
+      },
+      "Case Pack Quantity": 6,
+      "Minimum Age (years)": 8,
+      "MSRP (USD)": 29.95,
+      "Country of Origin": "Taiwan",
+      "Product Status": "Active",
+      "GTIN": "00814743019430",
+      "Product Name": "Air-Power Turbo Racer",
+      "Product Type": "Model Kit",
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer",
+        "https://thamesandkosmos.com/products/air-power-turbo-racer.js",
+        "https://www.microcenter.com/product/694596/thames-and-kosmos-air-power-turbo-racer"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550057_TurboRacer-3DBox-Front.jpg?v=1782503591",
+      "Back Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550057_TurboRacer-3DBox-Back.jpg?v=1782503591",
+      "Lifestyle Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/4-APTRGo_1d5863a9-1e08-4830-b0e5-6c3286ceb391.jpg?v=1782503591"
+    },
+    "fieldSources": {
+      "Brand": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Manufacturer": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Manufacturer Part Number": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Batteries Required": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Choking Hazard Warning": [
+        "https://www.thamesandkosmos.com/manuals/full/550057_TurboRacer-WebManual_120924.pdf",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Piece Count": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Manual/Instructions PDF": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer",
+        "https://www.thamesandkosmos.com/manuals/full/550057_TurboRacer-WebManual_120924.pdf"
+      ],
+      "Short Description": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Long Description": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Feature Bullet 1": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Feature Bullet 2": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Feature Bullet 3": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Package Width": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Height": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Depth": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Weight": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Case Pack Quantity": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Minimum Age (years)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "MSRP (USD)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Country of Origin": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Product Status": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "GTIN": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer.js",
+        "https://www.microcenter.com/product/694596/thames-and-kosmos-air-power-turbo-racer"
+      ],
+      "Product Name": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Product Type": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Last Verified Date": [
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Primary Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550057_TurboRacer-3DBox-Front.jpg?v=1782503591",
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Back Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550057_TurboRacer-3DBox-Back.jpg?v=1782503591",
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ],
+      "Lifestyle Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/4-APTRGo_1d5863a9-1e08-4830-b0e5-6c3286ceb391.jpg?v=1782503591",
+        "https://thamesandkosmos.com/products/air-power-turbo-racer"
+      ]
+    },
+    "identitySources": [
+      "https://thamesandkosmos.com/products/air-power-turbo-racer.js",
+      "https://www.microcenter.com/product/694596/thames-and-kosmos-air-power-turbo-racer"
+    ],
+    "notes": [
+      "Thames & Kosmos 2026 Item Master. Match column A on the model number. S/T/U/W describe the single boxed unit, separately from master case and shipping measurements."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "2c387dfd-6cda-57c9-b486-92b987d8d17b",
+    "gtin": "05713799806603",
+    "category": "Model kits, paints & RC",
+    "name": "Warpaints Fanatic: Starter Set",
+    "fields": {
+      "Brand": "The Army Painter",
+      "Manufacturer": "The Army Painter",
+      "Manufacturer Part Number": "WP8066P",
+      "Minimum Age (years)": 14,
+      "Product Status": "Active",
+      "Paint Type": "Acrylic",
+      "Short Description": "Paint a first gaming miniature with a brush, primer, wash and a selection of acrylic colors.",
+      "Long Description": "Prime the supplied miniature and build up color with the included brush. The assortment pairs seven acrylic colors with two metallics and a wash for shading. A painting guide accompanies the tools and paints.",
+      "Feature Bullet 1": "Eleven bottles cover primer, color and shading.",
+      "Feature Bullet 2": "Two metallic paints add a metal finish to details.",
+      "Feature Bullet 3": "Practice on the included miniature using the starter brush.",
+      "MSRP (USD)": 43.19,
+      "Package Weight": {
+        "Value": 445,
+        "UOM": "g"
+      },
+      "GTIN": "05713799806603",
+      "Product Name": "Warpaints Fanatic: Starter Set",
+      "Product Type": "Hobby Paint Set",
+      "Data Source URL(s)": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p",
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+        "https://valhallahobby.com/shop/product/army-painter-warpaints-fanatic-starter-set/"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP8066-PROMOWebshop-Amazon02_fefc065f-e424-47b1-bdef-b29ce045255f.jpg?v=1755001599",
+      "Detail 1 Image": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP8066-PROMOWebshop-Amazon03.jpg?v=1755001599",
+      "Detail 2 Image": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP8066-PROMOWebshop-Amazon04.jpg?v=1755001599"
+    },
+    "fieldSources": {
+      "Brand": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Manufacturer": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Manufacturer Part Number": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Minimum Age (years)": [
+        "https://thearmypainter.com/en-gr/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p",
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Product Status": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Paint Type": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Short Description": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Long Description": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Feature Bullet 1": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Feature Bullet 2": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Feature Bullet 3": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "MSRP (USD)": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+        "https://kickassmailorder.com/warpaints-fanatic-starter-set/",
+        "https://fusionscalehobbies.com/products/armyp-wp8066"
+      ],
+      "Package Weight": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+        "https://www.sirengames.at/en/warpaints-fanatic-starter-set",
+        "https://luminous.cards/en/The-Army-Painter-Starter-Set-Warpaints-Fanatic/B240888"
+      ],
+      "GTIN": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+        "https://valhallahobby.com/shop/product/army-painter-warpaints-fanatic-starter-set/"
+      ],
+      "Product Name": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Product Type": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Data Source URL(s)": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Last Verified Date": [
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Primary Image": [
+        "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP8066-PROMOWebshop-Amazon02_fefc065f-e424-47b1-bdef-b29ce045255f.jpg?v=1755001599",
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Detail 1 Image": [
+        "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP8066-PROMOWebshop-Amazon03.jpg?v=1755001599",
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ],
+      "Detail 2 Image": [
+        "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP8066-PROMOWebshop-Amazon04.jpg?v=1755001599",
+        "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p"
+      ]
+    },
+    "identitySources": [
+      "https://us.thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js",
+      "https://valhallahobby.com/shop/product/army-painter-warpaints-fanatic-starter-set/"
+    ],
+    "notes": [
+      "The US manufacturer variant lists $43.19 without a comparison price. Two independent US hobby retailers explicitly identify the same $43.19 as MSRP, separately from their selling prices. Package origin and full boxed-unit measurements require confirmation."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "b671420f-685c-500f-aea6-cf101e33ac0a",
+    "gtin": "00045496598082",
+    "category": "Collector's / special editions",
+    "name": "The Legend of Zelda: Tears of the Kingdom Collector’s Edition – Nintendo Switch",
+    "fields": {
+      "Brand": "Nintendo",
+      "Manufacturer": "Nintendo",
+      "Publisher": "Nintendo",
+      "Product Status": "Active",
+      "Platform": [
+        "Nintendo Switch"
+      ],
+      "Number of Players": "1",
+      "Country of Origin": "Japan",
+      "Release Date": "2023-05-12",
+      "MSRP (USD)": 129.99,
+      "ESRB Rating": "E10+",
+      "ESRB Content Descriptors": [
+        "Fantasy Violence",
+        "Mild Suggestive Themes"
+      ],
+      "Short Description": "Explore the sky islands and surface of Hyrule with a boxed Switch game and a collection of physical extras.",
+      "Long Description": "This Collector’s Edition pairs the Nintendo Switch adventure with a hardcover art book, a SteelBook case, a poster and a pin set. Play as Link and use his new abilities to travel between Hyrule’s surface and the islands overhead.",
+      "Feature Bullet 1": "Includes a physical copy of the Nintendo Switch game.",
+      "Feature Bullet 2": "Display the poster and pin set or browse the hardcover art book.",
+      "Feature Bullet 3": "A SteelBook case accompanies the game.",
+      "GTIN": "00045496598082",
+      "Product Name": "The Legend of Zelda: Tears of the Kingdom Collector’s Edition – Nintendo Switch",
+      "Product Type": "Video Game",
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/",
+        "https://bitjumpgames.com/products/legend-of-zelda-tears-of-the-kingdom-collectors-edition-nintendo-switch"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%20Software/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/114529-legend-of-zelda-tears-of-the-kingdom-ce-package-1200x675",
+      "Contents Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%20Software/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/114529-legend-of-zelda-tears-of-the-kingdom-ce-items-1200x675",
+      "Screenshot 1 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%20Software/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/114529-112383-112384-legend-of-zelda-tears-of-the-kingdom-ss-5-1280x720"
+    },
+    "fieldSources": {
+      "Brand": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Manufacturer": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Publisher": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Product Status": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Platform": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Number of Players": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Country of Origin": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Release Date": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "MSRP (USD)": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "ESRB Rating": [
+        "https://www.esrb.org/ratings/38987/the-legend-of-zelda-tears-of-the-kingdom/"
+      ],
+      "ESRB Content Descriptors": [
+        "https://www.esrb.org/ratings/38987/the-legend-of-zelda-tears-of-the-kingdom/"
+      ],
+      "Short Description": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Long Description": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Feature Bullet 1": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Feature Bullet 2": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Feature Bullet 3": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "GTIN": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/",
+        "https://bitjumpgames.com/products/legend-of-zelda-tears-of-the-kingdom-collectors-edition-nintendo-switch"
+      ],
+      "Product Name": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Product Type": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Last Verified Date": [
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Primary Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%20Software/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/114529-legend-of-zelda-tears-of-the-kingdom-ce-package-1200x675",
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Contents Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%20Software/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/114529-legend-of-zelda-tears-of-the-kingdom-ce-items-1200x675",
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ],
+      "Screenshot 1 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%20Software/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/114529-112383-112384-legend-of-zelda-tears-of-the-kingdom-ss-5-1280x720",
+        "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/"
+      ]
+    },
+    "identitySources": [
+      "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-collector-s-edition-114529/",
+      "https://bitjumpgames.com/products/legend-of-zelda-tears-of-the-kingdom-collectors-edition-nintendo-switch"
+    ],
+    "notes": [
+      "Nintendo embeds SKU 114529 with countryOfOrigin and regularPrice in its store page. Active denotes the released selling unit retained in the demo retailer’s catalog. Outer package measures could not be verified. One source gives game-case measurements and another supplies only estimated shipping dimensions. Do not populate those fields from either listing."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "a306a736-d283-572a-bedb-31387e045689",
+    "gtin": "00850021028527",
+    "category": "Collector's / special editions",
+    "name": "TUNIC Deluxe Edition – Nintendo Switch",
+    "fields": {
+      "Product Status": "Active",
+      "Brand": "Fangamer",
+      "Platform": [
+        "Nintendo Switch"
+      ],
+      "Manufacturer Part Number": "TUNIC-GAME-DX-SWITCH",
+      "MSRP (USD)": 45.0,
+      "ESRB Rating": "E10+",
+      "ESRB Content Descriptors": [
+        "Fantasy Violence"
+      ],
+      "Short Description": "Play TUNIC on Switch with printed booklets and a foldout map in the Deluxe Edition box.",
+      "Long Description": "The boxed adventure includes a full printed version of the in-game manual. A separate booklet covers basic controls and concepts for players who want to discover the rest as they play. The box also holds stickers, a map and a download code for the soundtrack.",
+      "Feature Bullet 1": "Includes the physical Nintendo Switch game and case.",
+      "Feature Bullet 2": "Choose between a spoiler-free booklet and the complete printed manual.",
+      "Feature Bullet 3": "Unfold the map to see selected areas and dungeons.",
+      "GTIN": "00850021028527",
+      "Product Name": "TUNIC Deluxe Edition – Nintendo Switch",
+      "Product Type": "Video Game",
+      "Data Source URL(s)": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game",
+        "https://www.gamestop.com/video-games/nintendo-switch/products/tunic---nintendo-switch/397514.html",
+        "https://www.popngames.com/products/tunic-deluxe-edition"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://cdn.shopify.com/s/files/1/0014/1962/files/TUNIC_DX_carousel_switch_box.png?v=1778544003",
+      "Contents Image": "https://cdn.shopify.com/s/files/1/0014/1962/products/TUNIC_DX_carousel-SWITCH-CASE.jpg?v=1704477172",
+      "Booklet Image": "https://cdn.shopify.com/s/files/1/0014/1962/files/TUNIC_DX_carousel_switch_booklet.png?v=1778544076"
+    },
+    "fieldSources": {
+      "Product Status": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Brand": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Platform": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game.js"
+      ],
+      "MSRP (USD)": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game",
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game.js"
+      ],
+      "ESRB Rating": [
+        "https://www.esrb.org/ratings/38983/tunic/"
+      ],
+      "ESRB Content Descriptors": [
+        "https://www.esrb.org/ratings/38983/tunic/"
+      ],
+      "Short Description": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Long Description": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Feature Bullet 1": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Feature Bullet 2": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Feature Bullet 3": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "GTIN": [
+        "https://www.gamestop.com/video-games/nintendo-switch/products/tunic---nintendo-switch/397514.html",
+        "https://www.popngames.com/products/tunic-deluxe-edition"
+      ],
+      "Product Name": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Product Type": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Data Source URL(s)": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Last Verified Date": [
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Primary Image": [
+        "https://cdn.shopify.com/s/files/1/0014/1962/files/TUNIC_DX_carousel_switch_box.png?v=1778544003",
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Contents Image": [
+        "https://cdn.shopify.com/s/files/1/0014/1962/products/TUNIC_DX_carousel-SWITCH-CASE.jpg?v=1704477172",
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ],
+      "Booklet Image": [
+        "https://cdn.shopify.com/s/files/1/0014/1962/files/TUNIC_DX_carousel_switch_booklet.png?v=1778544076",
+        "https://www.fangamer.com/products/tunic-deluxe-edition-game"
+      ]
+    },
+    "identitySources": [
+      "https://www.gamestop.com/video-games/nintendo-switch/products/tunic---nintendo-switch/397514.html",
+      "https://www.popngames.com/products/tunic-deluxe-edition"
+    ],
+    "notes": [
+      "Manufacturer direct list price for the US Switch Deluxe edition, with no discount indicated. The edition is identified by the larger tuck box and art/booklet contents. A generic or standard Switch case cannot establish the outer package measurements or origin."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "526ef956-091e-54f9-ac3e-3ae9f5a20994",
+    "gtin": "00814743018983",
+    "category": "Board & tabletop games",
+    "name": "The Gang",
+    "fields": {
+      "Product Name": "The Gang",
+      "GTIN": "00814743018983",
+      "Brand": "Thames & Kosmos",
+      "Manufacturer": "Thames & Kosmos",
+      "Publisher": "Thames & Kosmos",
+      "Manufacturer Part Number": "683887",
+      "Product Status": "Active",
+      "Product Type": "Board Game",
+      "Short Description": "Read the other players’ poker hands without showing anyone your cards in this cooperative heist game.",
+      "Long Description": "Each player chooses a chip to signal the strength of their hand relative to the others. As community cards appear, the team can revise its rankings. Correctly rank every hand to open a vault.",
+      "Feature Bullet 1": "Play together in a group of three to six.",
+      "Feature Bullet 2": "Use chips to signal how your hand compares with the rest of the table.",
+      "Feature Bullet 3": "A session takes about 20 minutes.",
+      "Search Keywords": "cooperative poker, heist game, hand ranking",
+      "Number of Players": "3 to 6",
+      "Minimum Age (years)": 10,
+      "Choking Hazard Warning": "Small Parts",
+      "Batteries Required": false,
+      "Country of Origin": "China",
+      "Package Height": {
+        "Value": 7.0,
+        "UOM": "in"
+      },
+      "Package Width": {
+        "Value": 5.0,
+        "UOM": "in"
+      },
+      "Package Depth": {
+        "Value": 1.5,
+        "UOM": "in"
+      },
+      "Package Weight": {
+        "Value": 1.0,
+        "UOM": "lb"
+      },
+      "MSRP (USD)": 14.95,
+      "Case Pack Quantity": 24,
+      "Manual/Instructions PDF": "https://www.thamesandkosmos.com/manuals/full/683887_TheGang_Manual-Web_051624.pdf",
+      "Piece Count": 114,
+      "Product Video URL": "https://youtu.be/gxZiKhkbsAU",
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/the-gang",
+        "https://thamesandkosmos.com/products/the-gang.js",
+        "https://www.indigo.ca/products/the-gang-1"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/FINALIST__0000_TheGang-Nominee_1bd972a0-ad42-4533-af60-2059299a3d40.jpg?v=1731961617",
+      "Back Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/TheGang_BoxBack.jpg?v=1722549869",
+      "Lifestyle Image": "https://www.thamesandkosmos.co.uk/wp-content/uploads/2024/02/the-gang-kosmos-game-1.jpg"
+    },
+    "fieldSources": {
+      "Product Name": [
+        "https://thamesandkosmos.com/products/the-gang"
+      ],
+      "GTIN": [
+        "https://thamesandkosmos.com/products/the-gang.js",
+        "https://www.indigo.ca/products/the-gang-1"
+      ],
+      "Brand": [
+        "https://thamesandkosmos.com/products/the-gang",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manufacturer": [
+        "https://thamesandkosmos.com/products/the-gang",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Publisher": [
+        "https://thamesandkosmos.com/products/the-gang",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Status": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Type": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Short Description": [
+        "https://thamesandkosmos.com/products/the-gang",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Long Description": [
+        "https://thamesandkosmos.com/products/the-gang",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 1": [
+        "https://thamesandkosmos.com/products/the-gang",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 2": [
+        "https://thamesandkosmos.com/products/the-gang",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 3": [
+        "https://thamesandkosmos.com/products/the-gang",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Search Keywords": [
+        "https://thamesandkosmos.com/products/the-gang",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Number of Players": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Minimum Age (years)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Choking Hazard Warning": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Batteries Required": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Country of Origin": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Height": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Width": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Depth": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Weight": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "MSRP (USD)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Case Pack Quantity": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manual/Instructions PDF": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Piece Count": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Video URL": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/the-gang"
+      ],
+      "Last Verified Date": [
+        "https://thamesandkosmos.com/products/the-gang"
+      ],
+      "Primary Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/FINALIST__0000_TheGang-Nominee_1bd972a0-ad42-4533-af60-2059299a3d40.jpg?v=1731961617",
+        "https://thamesandkosmos.com/products/the-gang"
+      ],
+      "Back Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/TheGang_BoxBack.jpg?v=1722549869",
+        "https://thamesandkosmos.com/products/the-gang"
+      ],
+      "Lifestyle Image": [
+        "https://www.thamesandkosmos.co.uk/wp-content/uploads/2024/02/the-gang-kosmos-game-1.jpg",
+        "https://www.thamesandkosmos.co.uk/product/the-gang/"
+      ]
+    },
+    "identitySources": [
+      "https://thamesandkosmos.com/products/the-gang.js",
+      "https://www.indigo.ca/products/the-gang-1"
+    ],
+    "notes": [
+      "2026 US item master row 248. Columns S, T, U, W specifically describe the single packaged retail unit. Columns BB and BC separate CPSIA and other labels. The manufacturer gives an explicit small-parts warning in BC. Product status from discontinued flag F. Additional images are tabletop component photographs where marked."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "c00bf3ec-083e-5dc1-ab57-bc7c2fe1a0fd",
+    "gtin": "00814743013896",
+    "category": "Board & tabletop games",
+    "name": "Lost Cities: The Card Game with 6th Expedition",
+    "fields": {
+      "Product Name": "Lost Cities: The Card Game with 6th Expedition",
+      "GTIN": "00814743013896",
+      "Brand": "Thames & Kosmos",
+      "Manufacturer": "Thames & Kosmos",
+      "Publisher": "Thames & Kosmos",
+      "Manufacturer Part Number": "691821",
+      "Product Status": "Active",
+      "Product Type": "Board Game",
+      "Short Description": "Two explorers compete to score expeditions by playing cards along different routes.",
+      "Long Description": "Choose which expeditions to pursue and when to wager on their success. The double-sided board lets you play the original five-route game or add a sixth expedition using the cards in this edition.",
+      "Feature Bullet 1": "Choose between five expeditions and a six-expedition variant.",
+      "Feature Bullet 2": "Compare expedition scores after three rounds.",
+      "Feature Bullet 3": "Designed for two players, with a play time of about 30 minutes.",
+      "Search Keywords": "expedition card game, two players, Reiner Knizia",
+      "Number of Players": "2",
+      "Minimum Age (years)": 10,
+      "Choking Hazard Warning": "Small Parts",
+      "Batteries Required": false,
+      "Country of Origin": "Germany",
+      "Package Height": {
+        "Value": 8.0,
+        "UOM": "in"
+      },
+      "Package Width": {
+        "Value": 8.0,
+        "UOM": "in"
+      },
+      "Package Depth": {
+        "Value": 1.9,
+        "UOM": "in"
+      },
+      "Package Weight": {
+        "Value": 1.0,
+        "UOM": "lb"
+      },
+      "MSRP (USD)": 19.95,
+      "Case Pack Quantity": 6,
+      "Manual/Instructions PDF": "https://www.thamesandkosmos.com/manuals/full/691821_LC_Card_Game.pdf",
+      "Piece Count": 73,
+      "Product Video URL": "https://vimeopro.com/thamesandkosmos/productvideos/video/120164656",
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition.js",
+        "https://shop.thirdeyecomics.com/products/lost-cities-with-6th-expedition"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/691821_LC_Card_Game_3DBox.jpg?v=1607125008",
+      "Back Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/691821_LC_Card_Game_Boxback_4ca80172-76e1-4cb8-a726-4a52e8d16c54.jpg?v=1663596246",
+      "Lifestyle Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/691821_LC_Card_Game_Contents_4e00c734-70dc-418b-8caa-3741e6958ad9.jpg?v=1663596246"
+    },
+    "fieldSources": {
+      "Product Name": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition"
+      ],
+      "GTIN": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition.js",
+        "https://shop.thirdeyecomics.com/products/lost-cities-with-6th-expedition"
+      ],
+      "Brand": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manufacturer": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Publisher": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Status": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Type": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Short Description": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Long Description": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 1": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 2": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 3": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Search Keywords": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Number of Players": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Minimum Age (years)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Choking Hazard Warning": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Batteries Required": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Country of Origin": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Height": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Width": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Depth": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Weight": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "MSRP (USD)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Case Pack Quantity": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manual/Instructions PDF": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Piece Count": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Video URL": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition"
+      ],
+      "Last Verified Date": [
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition"
+      ],
+      "Primary Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/691821_LC_Card_Game_3DBox.jpg?v=1607125008",
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition"
+      ],
+      "Back Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/691821_LC_Card_Game_Boxback_4ca80172-76e1-4cb8-a726-4a52e8d16c54.jpg?v=1663596246",
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition"
+      ],
+      "Lifestyle Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/691821_LC_Card_Game_Contents_4e00c734-70dc-418b-8caa-3741e6958ad9.jpg?v=1663596246",
+        "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition"
+      ]
+    },
+    "identitySources": [
+      "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition.js",
+      "https://shop.thirdeyecomics.com/products/lost-cities-with-6th-expedition"
+    ],
+    "notes": [
+      "2026 US item master row 263. Columns S, T, U, W specifically describe the single packaged retail unit. Columns BB and BC separate CPSIA and other labels. The manufacturer gives an explicit small-parts warning in BC. Product status from discontinued flag F. Additional images are tabletop component photographs where marked."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "ddced60f-6ed4-541b-a2d4-d8068fbd126c",
+    "gtin": "05060282511316",
+    "category": "Board & tabletop games",
+    "name": "Ubongo 3D",
+    "fields": {
+      "Product Name": "Ubongo 3D",
+      "GTIN": "05060282511316",
+      "Brand": "Thames & Kosmos",
+      "Manufacturer": "Thames & Kosmos",
+      "Publisher": "Thames & Kosmos",
+      "Manufacturer Part Number": "694258",
+      "Product Status": "Active",
+      "Product Type": "Board Game",
+      "Short Description": "Race to fill a three-dimensional space with blocks before the timer runs out.",
+      "Long Description": "Pick a puzzle board and fit the required blocks inside its outline and height limit. Players collect gems for solving puzzles. Four difficulty levels let players adjust the challenge.",
+      "Feature Bullet 1": "Solve 671 puzzles across 72 boards.",
+      "Feature Bullet 2": "Play solo or race up to three opponents.",
+      "Feature Bullet 3": "Use the included hourglass to time each round.",
+      "Search Keywords": "geometric puzzle, 3D blocks, spatial reasoning",
+      "Number of Players": "1 to 4",
+      "Minimum Age (years)": 8,
+      "Choking Hazard Warning": "Small Parts",
+      "Batteries Required": false,
+      "Country of Origin": "Germany",
+      "Package Height": {
+        "Value": 11.6,
+        "UOM": "in"
+      },
+      "Package Width": {
+        "Value": 11.6,
+        "UOM": "in"
+      },
+      "Package Depth": {
+        "Value": 2.8,
+        "UOM": "in"
+      },
+      "Package Weight": {
+        "Value": 2.3,
+        "UOM": "lb"
+      },
+      "MSRP (USD)": 39.95,
+      "Case Pack Quantity": 5,
+      "Manual/Instructions PDF": "https://www.thamesandkosmos.com/manuals/full/694258_Ubongo3D_Manual.pdf",
+      "Piece Count": 165,
+      "Product Video URL": "https://vimeopro.com/thamesandkosmos/productvideos/video/757619555",
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/ubongo-3d",
+        "https://thamesandkosmos.com/products/ubongo-3d.js",
+        "https://www.uplay.it/en/gioco-da-tavolo-ubongo-3d--edizione-inglese-.html"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Ubongo3D_3DBox.jpg?v=1663616998",
+      "Back Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Ubongo3D_Boxback.jpg?v=1663616998",
+      "Lifestyle Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Ubongo3D_Contents4.jpg?v=1663616998"
+    },
+    "fieldSources": {
+      "Product Name": [
+        "https://thamesandkosmos.com/products/ubongo-3d"
+      ],
+      "GTIN": [
+        "https://thamesandkosmos.com/products/ubongo-3d.js",
+        "https://www.uplay.it/en/gioco-da-tavolo-ubongo-3d--edizione-inglese-.html"
+      ],
+      "Brand": [
+        "https://thamesandkosmos.com/products/ubongo-3d",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manufacturer": [
+        "https://thamesandkosmos.com/products/ubongo-3d",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Publisher": [
+        "https://thamesandkosmos.com/products/ubongo-3d",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Status": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Type": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Short Description": [
+        "https://thamesandkosmos.com/products/ubongo-3d",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Long Description": [
+        "https://thamesandkosmos.com/products/ubongo-3d",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 1": [
+        "https://thamesandkosmos.com/products/ubongo-3d",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 2": [
+        "https://thamesandkosmos.com/products/ubongo-3d",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 3": [
+        "https://thamesandkosmos.com/products/ubongo-3d",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Search Keywords": [
+        "https://thamesandkosmos.com/products/ubongo-3d",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Number of Players": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Minimum Age (years)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Choking Hazard Warning": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Batteries Required": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Country of Origin": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Height": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Width": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Depth": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Weight": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "MSRP (USD)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Case Pack Quantity": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manual/Instructions PDF": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Piece Count": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Video URL": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/ubongo-3d"
+      ],
+      "Last Verified Date": [
+        "https://thamesandkosmos.com/products/ubongo-3d"
+      ],
+      "Primary Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Ubongo3D_3DBox.jpg?v=1663616998",
+        "https://thamesandkosmos.com/products/ubongo-3d"
+      ],
+      "Back Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Ubongo3D_Boxback.jpg?v=1663616998",
+        "https://thamesandkosmos.com/products/ubongo-3d"
+      ],
+      "Lifestyle Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Ubongo3D_Contents4.jpg?v=1663616998",
+        "https://thamesandkosmos.com/products/ubongo-3d"
+      ]
+    },
+    "identitySources": [
+      "https://thamesandkosmos.com/products/ubongo-3d.js",
+      "https://www.uplay.it/en/gioco-da-tavolo-ubongo-3d--edizione-inglese-.html"
+    ],
+    "notes": [
+      "2026 US item master row 312. Columns S, T, U, W specifically describe the single packaged retail unit. Columns BB and BC separate CPSIA and other labels. The manufacturer gives an explicit small-parts warning in BC. Product status from discontinued flag F. Additional images are tabletop component photographs where marked."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "e00567c1-5f21-5b9c-a964-1172f6bb0cf2",
+    "gtin": "00814743018167",
+    "category": "Board & tabletop games",
+    "name": "My Island",
+    "fields": {
+      "Product Name": "My Island",
+      "GTIN": "00814743018167",
+      "Brand": "Thames & Kosmos",
+      "Manufacturer": "Thames & Kosmos",
+      "Publisher": "Thames & Kosmos",
+      "Manufacturer Part Number": "691487",
+      "Product Status": "Discontinued",
+      "Product Type": "Board Game",
+      "Short Description": "Build an island with hexagonal tiles across a 24-game campaign designed by Reiner Knizia.",
+      "Long Description": "Each player develops a separate island. Place tiles for fields, houses and trails as the island takes shape. At the beginning of each chapter, a sealed envelope introduces rules and components that change subsequent games.",
+      "Feature Bullet 1": "Play 24 games grouped into eight chapters.",
+      "Feature Bullet 2": "Give each player an individual island board.",
+      "Feature Bullet 3": "Continue with the repeatable play mode after the campaign.",
+      "Search Keywords": "legacy game, tile placement, island building",
+      "Number of Players": "2 to 4",
+      "Minimum Age (years)": 10,
+      "Choking Hazard Warning": "Small Parts",
+      "Batteries Required": false,
+      "Country of Origin": "China",
+      "Package Height": {
+        "Value": 11.6,
+        "UOM": "in"
+      },
+      "Package Width": {
+        "Value": 11.6,
+        "UOM": "in"
+      },
+      "Package Depth": {
+        "Value": 3.0,
+        "UOM": "in"
+      },
+      "Package Weight": {
+        "Value": 3.8,
+        "UOM": "lb"
+      },
+      "MSRP (USD)": 44.95,
+      "Case Pack Quantity": 6,
+      "Manual/Instructions PDF": "https://www.thamesandkosmos.com/manuals/full/691487_MyIsland_Manual_042523.pdf",
+      "Product Video URL": "https://youtu.be/OK6qXPgD53U",
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/my-island",
+        "https://thamesandkosmos.com/products/my-island.js",
+        "https://www.cardhaus.com/my-island/"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/MyIsland-1.jpg?v=1706650139",
+      "Back Image": "https://www.thamesandkosmos.co.uk/wp-content/uploads/2023/02/my-island-back-1.jpg",
+      "Lifestyle Image": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/My-Island-contents-web.jpg?v=1706650139"
+    },
+    "fieldSources": {
+      "Product Name": [
+        "https://thamesandkosmos.com/products/my-island"
+      ],
+      "GTIN": [
+        "https://thamesandkosmos.com/products/my-island.js",
+        "https://www.cardhaus.com/my-island/"
+      ],
+      "Brand": [
+        "https://thamesandkosmos.com/products/my-island",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manufacturer": [
+        "https://thamesandkosmos.com/products/my-island",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Publisher": [
+        "https://thamesandkosmos.com/products/my-island",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Status": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Type": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Short Description": [
+        "https://thamesandkosmos.com/products/my-island",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Long Description": [
+        "https://thamesandkosmos.com/products/my-island",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 1": [
+        "https://thamesandkosmos.com/products/my-island",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 2": [
+        "https://thamesandkosmos.com/products/my-island",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Feature Bullet 3": [
+        "https://thamesandkosmos.com/products/my-island",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Search Keywords": [
+        "https://thamesandkosmos.com/products/my-island",
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Number of Players": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Minimum Age (years)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Choking Hazard Warning": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Batteries Required": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Country of Origin": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Height": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Width": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Depth": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Package Weight": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "MSRP (USD)": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Case Pack Quantity": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Manual/Instructions PDF": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Product Video URL": [
+        "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+      ],
+      "Data Source URL(s)": [
+        "https://thamesandkosmos.com/products/my-island"
+      ],
+      "Last Verified Date": [
+        "https://thamesandkosmos.com/products/my-island"
+      ],
+      "Primary Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/MyIsland-1.jpg?v=1706650139",
+        "https://thamesandkosmos.com/products/my-island"
+      ],
+      "Back Image": [
+        "https://www.thamesandkosmos.co.uk/wp-content/uploads/2023/02/my-island-back-1.jpg",
+        "https://www.thamesandkosmos.co.uk/product/my-island/"
+      ],
+      "Lifestyle Image": [
+        "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/My-Island-contents-web.jpg?v=1706650139",
+        "https://thamesandkosmos.com/products/my-island"
+      ]
+    },
+    "identitySources": [
+      "https://thamesandkosmos.com/products/my-island.js",
+      "https://www.cardhaus.com/my-island/"
+    ],
+    "notes": [
+      "2026 US item master row 261. Columns S, T, U, W specifically describe the single packaged retail unit. Columns BB and BC separate CPSIA and other labels. The manufacturer gives an explicit small-parts warning in BC. Product status from discontinued flag F. Additional images are tabletop component photographs where marked."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "8d5633a7-fd53-5a7e-9d0d-b1a7d68484c5",
+    "gtin": "00045496590475",
+    "category": "Console video games",
+    "name": "Mario Kart 8 Deluxe",
+    "fields": {
+      "GTIN": "00045496590475",
+      "Product Name": "Mario Kart 8 Deluxe",
+      "Brand": "Nintendo",
+      "Manufacturer": "Nintendo",
+      "Product Status": "Active",
+      "MSRP (USD)": 59.99,
+      "Short Description": "Race across Mushroom Kingdom courses or challenge friends in Battle Mode.",
+      "Long Description": "Mario Kart 8 Deluxe brings the original Mario Kart 8 courses and its downloadable tracks to Nintendo Switch. Drive as familiar Mushroom Kingdom racers or choose an Inkling, then race together on the TV or online.",
+      "Feature Bullet 1": "Race with up to four people on one TV.",
+      "Feature Bullet 2": "Start a battle on dedicated battle courses.",
+      "Feature Bullet 3": "Choose from racers including King Boo, Dry Bones and Bowser Jr.",
+      "Search Keywords": "kart racing, Nintendo Switch, battle mode",
+      "Country of Origin": "Japan",
+      "Release Date": "2017-04-28",
+      "Product Type": "Video Game",
+      "Platform": [
+        "Nintendo Switch"
+      ],
+      "Publisher": "Nintendo",
+      "Genre": "Racing",
+      "ESRB Rating": "E",
+      "ESRB Content Descriptors": [
+        "Comic Mischief"
+      ],
+      "Number of Players": "1–4 on one system, up to 12 online",
+      "Online Features": "Save Data Cloud, Online Play",
+      "Developer": "Nintendo",
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/",
+        "https://www.target.com/p/-/A-52161278"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/games/switch/mario-kart-8-deluxe/105275-switch-mario-kart-8-deluxe-us-1200x675",
+      "Screenshot 1 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/mario-kart-8-deluxe-switch/screenshot-gallery/screenshot01",
+      "Screenshot 2 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/mario-kart-8-deluxe-switch/screenshot-gallery/screenshot02"
+    },
+    "fieldSources": {
+      "GTIN": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/",
+        "https://www.target.com/p/-/A-52161278"
+      ],
+      "Product Name": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Brand": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Manufacturer": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Product Status": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "MSRP (USD)": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Short Description": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Long Description": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Feature Bullet 1": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Feature Bullet 2": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Feature Bullet 3": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Search Keywords": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Country of Origin": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Release Date": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Product Type": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Platform": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Publisher": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Genre": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "ESRB Rating": [
+        "https://www.esrb.org/ratings/34765/mario-kart-8-deluxe/"
+      ],
+      "ESRB Content Descriptors": [
+        "https://www.esrb.org/ratings/34765/mario-kart-8-deluxe/"
+      ],
+      "Number of Players": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Online Features": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Developer": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Last Verified Date": [
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Primary Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/games/switch/mario-kart-8-deluxe/105275-switch-mario-kart-8-deluxe-us-1200x675",
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Screenshot 1 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/mario-kart-8-deluxe-switch/screenshot-gallery/screenshot01",
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ],
+      "Screenshot 2 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/mario-kart-8-deluxe-switch/screenshot-gallery/screenshot02",
+        "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/"
+      ]
+    },
+    "identitySources": [
+      "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/",
+      "https://www.target.com/p/-/A-52161278"
+    ],
+    "notes": [
+      "No safety warning or minimum age was inferred from an ESRB rating, a negative website-display flag or a missing field."
+    ],
+    "referenceNotes": {
+      "Retailer ship estimate": {
+        "measurements": {
+          "depth": 6.5,
+          "dimension_unit_of_measure": "INCH",
+          "weight": 0.143,
+          "weight_unit_of_measure": "POUND",
+          "height": 0.4,
+          "width": 4.1
+        },
+        "urls": [
+          "https://www.target.com/p/-/A-52161278"
+        ],
+        "status": "Single retailer estimated shipping data only; do not set verified package attributes without corroboration."
+      }
+    },
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "d3aa05c9-7aad-5577-9aa1-0789d286dd2f",
+    "gtin": "00045496590741",
+    "category": "Console video games",
+    "name": "Super Mario Odyssey",
+    "fields": {
+      "GTIN": "00045496590741",
+      "Product Name": "Super Mario Odyssey",
+      "Brand": "Nintendo",
+      "Manufacturer": "Nintendo",
+      "Product Status": "Active",
+      "MSRP (USD)": 59.99,
+      "Short Description": "Travel with Mario and Cappy to collect Power Moons across a series of 3D kingdoms.",
+      "Long Description": "Cappy helps Mario take control of objects and creatures as they pursue Bowser. Search each kingdom for Power Moons to fuel the Odyssey airship and reach new destinations.",
+      "Feature Bullet 1": "Throw Cappy to capture enemies and solve puzzles.",
+      "Feature Bullet 2": "Give a second player a Joy-Con to control Cappy.",
+      "Feature Bullet 3": "Explore open-ended kingdoms for hidden Power Moons.",
+      "Search Keywords": "Mario, Cappy, 3D platforming, Power Moons",
+      "Country of Origin": "Japan",
+      "Release Date": "2017-10-27",
+      "Product Type": "Video Game",
+      "Platform": [
+        "Nintendo Switch"
+      ],
+      "Publisher": "Nintendo",
+      "Genre": "Adventure",
+      "ESRB Rating": "E10+",
+      "ESRB Content Descriptors": [
+        "Cartoon Violence",
+        "Comic Mischief"
+      ],
+      "Number of Players": "1–2",
+      "Online Features": "Save Data Cloud",
+      "Developer": "Nintendo",
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/",
+        "https://www.target.com/p/-/A-52161284"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/games/switch/super-mario-odyssey/105879-switch-super-mario-odyssey-us-1200x675",
+      "Screenshot 1 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/s/super-mario-odyssey-switch/screenshot-gallery/screenshot01",
+      "Screenshot 2 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/s/super-mario-odyssey-switch/screenshot-gallery/screenshot02"
+    },
+    "fieldSources": {
+      "GTIN": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/",
+        "https://www.target.com/p/-/A-52161284"
+      ],
+      "Product Name": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Brand": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Manufacturer": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Product Status": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "MSRP (USD)": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Short Description": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Long Description": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Feature Bullet 1": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Feature Bullet 2": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Feature Bullet 3": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Search Keywords": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Country of Origin": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Release Date": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Product Type": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Platform": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Publisher": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Genre": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "ESRB Rating": [
+        "https://www.esrb.org/ratings/35042/super-mario-odyssey/"
+      ],
+      "ESRB Content Descriptors": [
+        "https://www.esrb.org/ratings/35042/super-mario-odyssey/"
+      ],
+      "Number of Players": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Online Features": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Developer": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Last Verified Date": [
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Primary Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/games/switch/super-mario-odyssey/105879-switch-super-mario-odyssey-us-1200x675",
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Screenshot 1 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/s/super-mario-odyssey-switch/screenshot-gallery/screenshot01",
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ],
+      "Screenshot 2 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/s/super-mario-odyssey-switch/screenshot-gallery/screenshot02",
+        "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/"
+      ]
+    },
+    "identitySources": [
+      "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/",
+      "https://www.target.com/p/-/A-52161284"
+    ],
+    "notes": [
+      "No safety warning or minimum age was inferred from an ESRB rating, a negative website-display flag or a missing field."
+    ],
+    "referenceNotes": {
+      "Retailer ship estimate": {
+        "measurements": {
+          "depth": 6.5,
+          "dimension_unit_of_measure": "INCH",
+          "weight": 0.1102,
+          "weight_unit_of_measure": "POUND",
+          "height": 0.2,
+          "width": 4.3
+        },
+        "urls": [
+          "https://www.target.com/p/-/A-52161284"
+        ],
+        "status": "Single retailer estimated shipping data only; do not set verified package attributes without corroboration."
+      }
+    },
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "5aa61053-91fd-5d33-a426-c66756a78e73",
+    "gtin": "00045496905453",
+    "category": "Console video games",
+    "name": "Mario Kart World",
+    "fields": {
+      "GTIN": "00045496905453",
+      "Product Name": "Mario Kart World",
+      "Brand": "Nintendo",
+      "Manufacturer": "Nintendo",
+      "Product Status": "Active",
+      "MSRP (USD)": 79.99,
+      "Short Description": "Drive between courses in an interconnected racing world on Nintendo Switch 2.",
+      "Long Description": "Follow connected roads from one Grand Prix course to the next. Knockout Tour narrows the field at checkpoints, while Free Roam lets players leave the race route to explore.",
+      "Feature Bullet 1": "Race with a field of up to 24 drivers.",
+      "Feature Bullet 2": "Use rails and wall jumps to find new routes.",
+      "Feature Bullet 3": "Join up to three other players on one system.",
+      "Search Keywords": "kart racing, Knockout Tour, Free Roam, Nintendo Switch 2",
+      "Country of Origin": "Japan",
+      "Release Date": "2025-06-05",
+      "Product Type": "Video Game",
+      "Platform": [
+        "Nintendo Switch 2"
+      ],
+      "Publisher": "Nintendo",
+      "Genre": "Racing",
+      "ESRB Rating": "E",
+      "ESRB Content Descriptors": [
+        "Mild Fantasy Violence"
+      ],
+      "Number of Players": "1–4 on one system, up to 24 online",
+      "Online Features": "Online Play, Save Data Cloud",
+      "Developer": "Nintendo",
+      "Package Height": {
+        "Value": 6.69,
+        "UOM": "in"
+      },
+      "Package Width": {
+        "Value": 4.13,
+        "UOM": "in"
+      },
+      "Package Depth": {
+        "Value": 0.43,
+        "UOM": "in"
+      },
+      "Package Weight": {
+        "Value": 0.13,
+        "UOM": "lb"
+      },
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/",
+        "https://www.target.com/p/-/A-94694198"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Mario%20Kart%20World/121472-nintendo-switch-2-mario-kart-world-2000x2000",
+      "Screenshot 1 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000095431/b8ca3bbb06f7a4149bea701e6764ed302b9ec0b41b3d7137d52eddb6ed05d704",
+      "Screenshot 2 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000095431/9d7ae6016a8ebf66742a83298fe229aaf81784ea6eb05f69625acdbd070b2b8b"
+    },
+    "fieldSources": {
+      "GTIN": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/",
+        "https://www.target.com/p/-/A-94694198"
+      ],
+      "Product Name": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Brand": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Manufacturer": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Product Status": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "MSRP (USD)": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Short Description": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Long Description": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Feature Bullet 1": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Feature Bullet 2": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Feature Bullet 3": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Search Keywords": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Country of Origin": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Release Date": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Product Type": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Platform": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Publisher": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Genre": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "ESRB Rating": [
+        "https://www.esrb.org/ratings/40339/mario-kart-world/"
+      ],
+      "ESRB Content Descriptors": [
+        "https://www.esrb.org/ratings/40339/mario-kart-world/"
+      ],
+      "Number of Players": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Online Features": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Developer": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Package Height": [
+        "https://www.gamestop.com/video-games/nintendo-switch-2/products/mario-kart-world---nintendo-switch-2/424544.html",
+        "https://www.bjs.com/product/nintendo-switch-2--mario-kart-world/3000000000005662799/"
+      ],
+      "Package Width": [
+        "https://www.gamestop.com/video-games/nintendo-switch-2/products/mario-kart-world---nintendo-switch-2/424544.html",
+        "https://www.bjs.com/product/nintendo-switch-2--mario-kart-world/3000000000005662799/"
+      ],
+      "Package Depth": [
+        "https://www.gamestop.com/video-games/nintendo-switch-2/products/mario-kart-world---nintendo-switch-2/424544.html",
+        "https://www.bjs.com/product/nintendo-switch-2--mario-kart-world/3000000000005662799/"
+      ],
+      "Package Weight": [
+        "https://www.gamestop.com/video-games/nintendo-switch-2/products/mario-kart-world---nintendo-switch-2/424544.html",
+        "https://www.bjs.com/product/nintendo-switch-2--mario-kart-world/3000000000005662799/"
+      ],
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Last Verified Date": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Primary Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Mario%20Kart%20World/121472-nintendo-switch-2-mario-kart-world-2000x2000",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Screenshot 1 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000095431/b8ca3bbb06f7a4149bea701e6764ed302b9ec0b41b3d7137d52eddb6ed05d704",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ],
+      "Screenshot 2 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000095431/9d7ae6016a8ebf66742a83298fe229aaf81784ea6eb05f69625acdbd070b2b8b",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/"
+      ]
+    },
+    "identitySources": [
+      "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-121472/",
+      "https://www.target.com/p/-/A-94694198"
+    ],
+    "notes": [
+      "Packaging fields describe the sellable retail unit. Retailer estimated shipping measurements may differ and are not a substitute for these matched values. No safety warning or minimum age was inferred from an ESRB rating, a negative website-display flag or a missing field."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "29e4682a-8c73-57df-a5c3-f8940d07fe1c",
+    "gtin": "00045496905576",
+    "category": "Console video games",
+    "name": "Donkey Kong Bananza",
+    "fields": {
+      "GTIN": "00045496905576",
+      "Product Name": "Donkey Kong Bananza",
+      "Brand": "Nintendo",
+      "Manufacturer": "Nintendo",
+      "Product Status": "Active",
+      "MSRP (USD)": 69.99,
+      "Short Description": "Dig through underground landscapes with Donkey Kong and Pauline.",
+      "Long Description": "Donkey Kong tears through rock and carves paths into underground layers in pursuit of stolen bananas. A second player can join as Pauline to help from Donkey Kong’s shoulder.",
+      "Feature Bullet 1": "Break walls and dig tunnels into new areas.",
+      "Feature Bullet 2": "Explore forests, canyons and lagoons beneath the surface.",
+      "Feature Bullet 3": "Play together on one system as Donkey Kong and Pauline.",
+      "Search Keywords": "Donkey Kong, Pauline, platform game, Nintendo Switch 2",
+      "Country of Origin": "Japan",
+      "Release Date": "2025-07-17",
+      "Product Type": "Video Game",
+      "Platform": [
+        "Nintendo Switch 2"
+      ],
+      "Publisher": "Nintendo",
+      "Genre": "Adventure",
+      "ESRB Rating": "E10+",
+      "ESRB Content Descriptors": [
+        "Fantasy Violence"
+      ],
+      "Number of Players": "1–2",
+      "Online Features": "Save Data Cloud",
+      "Developer": "Nintendo",
+      "Package Height": {
+        "Value": 6.69,
+        "UOM": "in"
+      },
+      "Package Width": {
+        "Value": 4.13,
+        "UOM": "in"
+      },
+      "Package Depth": {
+        "Value": 0.43,
+        "UOM": "in"
+      },
+      "Package Weight": {
+        "Value": 0.13,
+        "UOM": "lb"
+      },
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/",
+        "https://www.target.com/p/-/A-94694203"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Donkey%20Kong%20Bananza/121485-nintendo-switch-2-donkey-kong-bananza-2000x2000",
+      "Screenshot 1 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000096809/c111819ae2b07f446ab92d64c8d37e9ef8e541e30b687121fa6d5976096b61f9",
+      "Screenshot 2 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000096809/b8ae4b278d62fb9683adf9939c79a3fc5ac71a671d1d644eb8774c4904e34ee2"
+    },
+    "fieldSources": {
+      "GTIN": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/",
+        "https://www.target.com/p/-/A-94694203"
+      ],
+      "Product Name": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Brand": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Manufacturer": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Product Status": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "MSRP (USD)": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Short Description": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Long Description": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Feature Bullet 1": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Feature Bullet 2": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Feature Bullet 3": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Search Keywords": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Country of Origin": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Release Date": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Product Type": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Platform": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Publisher": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Genre": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "ESRB Rating": [
+        "https://www.esrb.org/ratings/40432/donkey-kong-bananza/"
+      ],
+      "ESRB Content Descriptors": [
+        "https://www.esrb.org/ratings/40432/donkey-kong-bananza/"
+      ],
+      "Number of Players": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Online Features": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Developer": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Package Height": [
+        "https://www.gamestop.com/video-games/nintendo-switch-2/products/donkey-kong-bananza---nintendo-switch-2/424546.html",
+        "https://www.bjs.com/product/donkey-kong-bananza--nintendo-switch-2/3000000000005684313/"
+      ],
+      "Package Width": [
+        "https://www.gamestop.com/video-games/nintendo-switch-2/products/donkey-kong-bananza---nintendo-switch-2/424546.html",
+        "https://www.bjs.com/product/donkey-kong-bananza--nintendo-switch-2/3000000000005684313/"
+      ],
+      "Package Depth": [
+        "https://www.gamestop.com/video-games/nintendo-switch-2/products/donkey-kong-bananza---nintendo-switch-2/424546.html",
+        "https://www.bjs.com/product/donkey-kong-bananza--nintendo-switch-2/3000000000005684313/"
+      ],
+      "Package Weight": [
+        "https://www.gamestop.com/video-games/nintendo-switch-2/products/donkey-kong-bananza---nintendo-switch-2/424546.html",
+        "https://www.bjs.com/product/donkey-kong-bananza--nintendo-switch-2/3000000000005684313/"
+      ],
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Last Verified Date": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Primary Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Donkey%20Kong%20Bananza/121485-nintendo-switch-2-donkey-kong-bananza-2000x2000",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Screenshot 1 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000096809/c111819ae2b07f446ab92d64c8d37e9ef8e541e30b687121fa6d5976096b61f9",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ],
+      "Screenshot 2 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/software/switch-2/70010000096809/b8ae4b278d62fb9683adf9939c79a3fc5ac71a671d1d644eb8774c4904e34ee2",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/"
+      ]
+    },
+    "identitySources": [
+      "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/",
+      "https://www.target.com/p/-/A-94694203"
+    ],
+    "notes": [
+      "Packaging fields describe the sellable retail unit. Retailer estimated shipping measurements may differ and are not a substitute for these matched values. No safety warning or minimum age was inferred from an ESRB rating, a negative website-display flag or a missing field."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "d6e721ee-ff61-51e4-b900-713bd4637b1c",
+    "gtin": "00045496906047",
+    "category": "Console video games",
+    "name": "Pokémon Pokopia",
+    "fields": {
+      "GTIN": "00045496906047",
+      "Product Name": "Pokémon Pokopia",
+      "Brand": "Nintendo",
+      "Manufacturer": "Nintendo",
+      "Product Status": "Active",
+      "MSRP (USD)": 69.99,
+      "Short Description": "Build a town for Pokémon as a Ditto who has taken human form.",
+      "Long Description": "Learn moves from other Pokémon to reshape the land. Gather materials, grow crops and build habitats with Professor Tangrowth as new residents move into the town. This physical edition uses a game-key card and requires a game download.",
+      "Feature Bullet 1": "Use Leafage to grow grass and Surf to cross water.",
+      "Feature Bullet 2": "Decorate habitats with crafted furniture.",
+      "Feature Bullet 3": "Visit other players’ towns through local wireless or online play.",
+      "Search Keywords": "Pokémon, Ditto, town building, simulation, game-key card",
+      "Country of Origin": "Japan",
+      "Release Date": "2026-03-05",
+      "Product Type": "Video Game",
+      "Platform": [
+        "Nintendo Switch 2"
+      ],
+      "Publisher": "Nintendo",
+      "Genre": "Simulation",
+      "ESRB Rating": "E",
+      "ESRB Content Descriptors": [],
+      "Number of Players": "1 per system, up to 4 through linked systems",
+      "Online Features": "Online Play, Save Data Cloud",
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/",
+        "https://www.target.com/p/-/A-95060636"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Pokemon%20Pokopia/121593-nintendo-pokemon-pokopia-2000x2000",
+      "Screenshot 1 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Pokemon%20Pokopia/121593-125647-nintendo-pokemon-pokopia-ss-1-1280x720",
+      "Screenshot 2 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Pokemon%20Pokopia/121593-125647-nintendo-pokemon-pokopia-ss-3-1280x720"
+    },
+    "fieldSources": {
+      "GTIN": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/",
+        "https://www.target.com/p/-/A-95060636"
+      ],
+      "Product Name": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Brand": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Manufacturer": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Product Status": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "MSRP (USD)": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Short Description": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Long Description": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Feature Bullet 1": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Feature Bullet 2": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Feature Bullet 3": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Search Keywords": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Country of Origin": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Release Date": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Product Type": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Platform": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Publisher": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Genre": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "ESRB Rating": [
+        "https://www.esrb.org/ratings/41026/pokemon-pokopia/"
+      ],
+      "ESRB Content Descriptors": [
+        "https://www.esrb.org/ratings/41026/pokemon-pokopia/"
+      ],
+      "Number of Players": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Online Features": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Last Verified Date": [
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Primary Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Pokemon%20Pokopia/121593-nintendo-pokemon-pokopia-2000x2000",
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Screenshot 1 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Pokemon%20Pokopia/121593-125647-nintendo-pokemon-pokopia-ss-1-1280x720",
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ],
+      "Screenshot 2 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Pokemon%20Pokopia/121593-125647-nintendo-pokemon-pokopia-ss-3-1280x720",
+        "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/"
+      ]
+    },
+    "identitySources": [
+      "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/",
+      "https://www.target.com/p/-/A-95060636"
+    ],
+    "notes": [
+      "ESRB reports No Descriptors. Users Interact and In-Game Purchases are interactive elements, not descriptors. No safety warning or minimum age was inferred from an ESRB rating, a negative website-display flag or a missing field."
+    ],
+    "referenceNotes": {
+      "Retailer ship estimate": {
+        "measurements": {
+          "depth": 6.62,
+          "dimension_unit_of_measure": "INCH",
+          "weight": 0.121,
+          "weight_unit_of_measure": "POUND",
+          "height": 0.55,
+          "width": 4.1
+        },
+        "urls": [
+          "https://www.target.com/p/-/A-95060636"
+        ],
+        "status": "Single retailer estimated shipping data only; do not set verified package attributes without corroboration."
+      }
+    },
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "c19683cd-cd3e-5668-adfe-a2017e99da87",
+    "gtin": "00045496591779",
+    "category": "Console video games",
+    "name": "Minecraft",
+    "fields": {
+      "GTIN": "00045496591779",
+      "Product Name": "Minecraft",
+      "Brand": "Minecraft",
+      "Manufacturer": "Mojang",
+      "Product Status": "Active",
+      "MSRP (USD)": 29.99,
+      "Short Description": "Build with blocks, explore generated worlds and craft tools in Minecraft for Nintendo Switch.",
+      "Long Description": "Start in Creative mode with access to unlimited resources, or gather supplies in Survival mode while defending against hostile mobs. The Bedrock release supports play with friends on compatible platforms.",
+      "Feature Bullet 1": "Build structures in Creative mode.",
+      "Feature Bullet 2": "Mine materials and craft armor in Survival mode.",
+      "Feature Bullet 3": "Share the screen with up to four players on one system.",
+      "Search Keywords": "Minecraft, Bedrock, crafting, sandbox, Nintendo Switch",
+      "Country of Origin": "Japan",
+      "Street Date": "2018-06-21",
+      "Product Type": "Video Game",
+      "Platform": [
+        "Nintendo Switch"
+      ],
+      "Publisher": "Mojang",
+      "Genre": "Simulation",
+      "ESRB Rating": "E10+",
+      "ESRB Content Descriptors": [
+        "Fantasy Violence"
+      ],
+      "Number of Players": "1–4 on one system, up to 8 online",
+      "Online Features": "Save Data Cloud, Online Play",
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/",
+        "https://www.target.com/p/-/A-53662394"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/games/switch/minecraft/106679-switch-minecraft-1200x675",
+      "Screenshot 1 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/minecraft-switch/screenshot-gallery/screenshot01",
+      "Screenshot 2 Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/minecraft-switch/screenshot-gallery/screenshot02"
+    },
+    "fieldSources": {
+      "GTIN": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/",
+        "https://www.target.com/p/-/A-53662394"
+      ],
+      "Product Name": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Brand": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Manufacturer": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Product Status": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "MSRP (USD)": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Short Description": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Long Description": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Feature Bullet 1": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Feature Bullet 2": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Feature Bullet 3": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Search Keywords": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Country of Origin": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Street Date": [
+        "https://feedback.minecraft.net/hc/en-us/articles/360004818752-Minecraft-for-Nintendo-Switch-Bedrock",
+        "https://www.minecraft.net/en-us/article/better-together-nintendo-switch"
+      ],
+      "Product Type": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Platform": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Publisher": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Genre": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "ESRB Rating": [
+        "https://www.esrb.org/ratings/39546/minecraft/"
+      ],
+      "ESRB Content Descriptors": [
+        "https://www.esrb.org/ratings/39546/minecraft/"
+      ],
+      "Number of Players": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Online Features": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Last Verified Date": [
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Primary Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/games/switch/minecraft/106679-switch-minecraft-1200x675",
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Screenshot 1 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/minecraft-switch/screenshot-gallery/screenshot01",
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ],
+      "Screenshot 2 Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/games/switch/m/minecraft-switch/screenshot-gallery/screenshot02",
+        "https://www.nintendo.com/us/store/products/minecraft-106679/"
+      ]
+    },
+    "identitySources": [
+      "https://www.nintendo.com/us/store/products/minecraft-106679/",
+      "https://www.target.com/p/-/A-53662394"
+    ],
+    "notes": [
+      "Mojang explicitly identifies June 21, 2018 as the physical retail street date; Nintendo’s product metadata gives June 20. Keep release-date field for human review. No safety warning or minimum age was inferred from an ESRB rating, a negative website-display flag or a missing field."
+    ],
+    "referenceNotes": {
+      "Retailer ship estimate": {
+        "measurements": {
+          "depth": 6.61,
+          "dimension_unit_of_measure": "INCH",
+          "weight": 0.1323,
+          "weight_unit_of_measure": "POUND",
+          "height": 0.47,
+          "width": 4.09
+        },
+        "urls": [
+          "https://www.target.com/p/-/A-53662394"
+        ],
+        "status": "Single retailer estimated shipping data only; do not set verified package attributes without corroboration."
+      }
+    },
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "cf25a3f8-04e2-517d-b751-c53354b00d65",
+    "gtin": "00045496885816",
+    "category": "Consoles & hardware",
+    "name": "Nintendo Switch 2 System",
+    "fields": {
+      "GTIN": "00045496885816",
+      "Product Name": "Nintendo Switch 2 System",
+      "Brand": "Nintendo",
+      "Manufacturer": "Nintendo",
+      "Product Status": "Active",
+      "MSRP (USD)": 499.99,
+      "Short Description": "Play on a 7.9-inch handheld display or connect the included dock to a television.",
+      "Long Description": "The standalone Nintendo Switch 2 system includes left and right Joy-Con 2 controllers that attach magnetically. Use the console in handheld, TV or tabletop mode, with 256 GB of internal storage for system software and games.",
+      "Feature Bullet 1": "The built-in LCD supports 1080p resolution.",
+      "Feature Bullet 2": "Use Joy-Con 2 mouse controls in compatible software.",
+      "Feature Bullet 3": "The dock supports up to 4K output with a compatible game and TV.",
+      "Search Keywords": "Nintendo Switch 2, game console, Joy-Con 2, TV dock",
+      "Country of Origin": "China",
+      "Release Date": "2025-06-05",
+      "Product Type": "Console",
+      "Battery Quantity": 3,
+      "Battery Type": "Lithium-ion",
+      "Batteries Required": true,
+      "Batteries Included": true,
+      "Product Height": {
+        "Value": 4.5,
+        "UOM": "in"
+      },
+      "Product Width": {
+        "Value": 10.7,
+        "UOM": "in"
+      },
+      "Product Depth": {
+        "Value": 0.55,
+        "UOM": "in"
+      },
+      "Product Weight": {
+        "Value": 1.18,
+        "UOM": "lb"
+      },
+      "Package Height": {
+        "Value": 8.86,
+        "UOM": "in"
+      },
+      "Package Width": {
+        "Value": 8.66,
+        "UOM": "in"
+      },
+      "Package Depth": {
+        "Value": 4.21,
+        "UOM": "in"
+      },
+      "Package Weight": {
+        "Value": 3.74,
+        "UOM": "lb"
+      },
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/",
+        "https://www.target.com/p/-/A-94693225"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/123669-nintendo-switch-2-package-front-2000x2000",
+      "Back Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/123669-nintendo-switch-2-back-2000x2000",
+      "Lifestyle Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/123669-nintendo-switch-2-hand-pulling-right-joy-con-off-1200x675"
+    },
+    "fieldSources": {
+      "GTIN": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/",
+        "https://www.target.com/p/-/A-94693225"
+      ],
+      "Product Name": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Brand": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Manufacturer": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Product Status": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "MSRP (USD)": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/",
+        "https://www.nintendo.com/us/whatsnew/price-revision-for-nintendo-switch-2-system/"
+      ],
+      "Short Description": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Long Description": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Feature Bullet 1": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Feature Bullet 2": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Feature Bullet 3": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Search Keywords": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Country of Origin": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Release Date": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Product Type": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Battery Quantity": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Battery Type": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/"
+      ],
+      "Batteries Required": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/"
+      ],
+      "Batteries Included": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Product Height": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/"
+      ],
+      "Product Width": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/"
+      ],
+      "Product Depth": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/"
+      ],
+      "Product Weight": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/"
+      ],
+      "Package Height": [
+        "https://www.target.com/p/-/A-94693225",
+        "https://www.bjs.com/product/-/3000000000005662798/"
+      ],
+      "Package Width": [
+        "https://www.target.com/p/-/A-94693225",
+        "https://www.bjs.com/product/-/3000000000005662798/"
+      ],
+      "Package Depth": [
+        "https://www.target.com/p/-/A-94693225",
+        "https://www.bjs.com/product/-/3000000000005662798/"
+      ],
+      "Package Weight": [
+        "https://www.target.com/p/-/A-94693225",
+        "https://www.bjs.com/product/-/3000000000005662798/"
+      ],
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Last Verified Date": [
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Primary Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/123669-nintendo-switch-2-package-front-2000x2000",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Back Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/123669-nintendo-switch-2-back-2000x2000",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ],
+      "Lifestyle Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/123669-nintendo-switch-2-hand-pulling-right-joy-con-off-1200x675",
+        "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/"
+      ]
+    },
+    "identitySources": [
+      "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/",
+      "https://www.target.com/p/-/A-94693225"
+    ],
+    "notes": [
+      "Product measurements are for the handheld console with both Joy-Con 2 attached; depth excludes thumbstick protrusion. The retail system contains one internal battery in the console and one in each Joy-Con 2. Packaging fields describe the sellable retail unit. Retailer estimated shipping measurements may differ and are not a substitute for these matched values. No safety warning or minimum age was inferred from an ESRB rating, a negative website-display flag or a missing field."
+    ],
+    "referenceNotes": {
+      "Previous MSRP": {
+        "value": 449.99,
+        "urls": [
+          "https://www.nintendo.com/us/whatsnew/price-revision-for-nintendo-switch-2-system/"
+        ],
+        "endDate": "2026-08-31"
+      }
+    },
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "9f3fd202-1541-5e2e-856b-f7d7f1b9e708",
+    "gtin": "00045496590161",
+    "category": "Consoles & hardware",
+    "name": "Nintendo Switch Pro Controller",
+    "fields": {
+      "GTIN": "00045496590161",
+      "Product Name": "Nintendo Switch Pro Controller",
+      "Brand": "Nintendo",
+      "Manufacturer": "Nintendo",
+      "Product Status": "Active",
+      "MSRP (USD)": 79.99,
+      "Short Description": "Use motion controls and HD rumble with a full-size wireless Nintendo Switch controller.",
+      "Long Description": "The black Nintendo Switch Pro Controller pairs with the system for wireless play. Its NFC touchpoint reads compatible amiibo figures, and the internal battery recharges through USB.",
+      "Feature Bullet 1": "Use motion controls in supported games.",
+      "Feature Bullet 2": "Read compatible amiibo with the built-in NFC touchpoint.",
+      "Feature Bullet 3": "Recharge the internal battery through the USB port.",
+      "Search Keywords": "Nintendo Switch Pro Controller, wireless gamepad, HD rumble, amiibo",
+      "Country of Origin": "Cambodia",
+      "Product Type": "Controller",
+      "Battery Quantity": 1,
+      "Battery Type": "Lithium-ion",
+      "Batteries Required": true,
+      "Batteries Included": true,
+      "Product Height": {
+        "Value": 106,
+        "UOM": "mm"
+      },
+      "Product Width": {
+        "Value": 152,
+        "UOM": "mm"
+      },
+      "Product Depth": {
+        "Value": 60,
+        "UOM": "mm"
+      },
+      "Product Weight": {
+        "Value": 246,
+        "UOM": "g"
+      },
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/pro-controller/",
+        "https://www.target.com/p/-/A-52180631"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/accessories/nintendo-switch/controllers/pro-controllers/nintendo-switch-pro-controller/104888-nintendo-switch-pro-controller-black-package-1200x675",
+      "Back Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/accessories/nintendo-switch/controllers/pro-controllers/nintendo-switch-pro-controller/104888-nintendo-switch-pro-controller-black-back-1200x675",
+      "Lifestyle Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/accessories/nintendo-switch/controllers/pro-controllers/nintendo-switch-pro-controller/104888-nintendo-switch-pro-controller-black-lifestyle-1200x675"
+    },
+    "fieldSources": {
+      "GTIN": [
+        "https://www.nintendo.com/us/store/products/pro-controller/",
+        "https://www.target.com/p/-/A-52180631"
+      ],
+      "Product Name": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Brand": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Manufacturer": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Product Status": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "MSRP (USD)": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Short Description": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Long Description": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Feature Bullet 1": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Feature Bullet 2": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Feature Bullet 3": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Search Keywords": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Country of Origin": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Product Type": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Battery Quantity": [
+        "https://www.nintendo.com/my/hardware/switch/accessories/procon.html"
+      ],
+      "Battery Type": [
+        "https://www.nintendo.com/my/hardware/switch/accessories/procon.html"
+      ],
+      "Batteries Required": [
+        "https://www.nintendo.com/my/hardware/switch/accessories/procon.html"
+      ],
+      "Batteries Included": [
+        "https://www.nintendo.com/my/hardware/switch/accessories/procon.html"
+      ],
+      "Product Height": [
+        "https://www.nintendo.com/my/hardware/switch/accessories/procon.html"
+      ],
+      "Product Width": [
+        "https://www.nintendo.com/my/hardware/switch/accessories/procon.html"
+      ],
+      "Product Depth": [
+        "https://www.nintendo.com/my/hardware/switch/accessories/procon.html"
+      ],
+      "Product Weight": [
+        "https://www.nintendo.com/my/hardware/switch/accessories/procon.html"
+      ],
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Last Verified Date": [
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Primary Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/accessories/nintendo-switch/controllers/pro-controllers/nintendo-switch-pro-controller/104888-nintendo-switch-pro-controller-black-package-1200x675",
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Back Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/accessories/nintendo-switch/controllers/pro-controllers/nintendo-switch-pro-controller/104888-nintendo-switch-pro-controller-black-back-1200x675",
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ],
+      "Lifestyle Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/en_US/products/accessories/nintendo-switch/controllers/pro-controllers/nintendo-switch-pro-controller/104888-nintendo-switch-pro-controller-black-lifestyle-1200x675",
+        "https://www.nintendo.com/us/store/products/pro-controller/"
+      ]
+    },
+    "identitySources": [
+      "https://www.nintendo.com/us/store/products/pro-controller/",
+      "https://www.target.com/p/-/A-52180631"
+    ],
+    "notes": [
+      "No safety warning or minimum age was inferred from an ESRB rating, a negative website-display flag or a missing field."
+    ],
+    "referenceNotes": {
+      "Previous MSRP": {
+        "value": 69.99,
+        "urls": [
+          "https://web.archive.org/web/20240222044005id_/http://www.nintendo.com/us/store/products/pro-controller/"
+        ],
+        "verifiedAt": "2024-02-22"
+      },
+      "Retailer ship estimate": {
+        "measurements": {
+          "depth": 6.18,
+          "dimension_unit_of_measure": "INCH",
+          "weight": 0.79,
+          "weight_unit_of_measure": "POUND",
+          "height": 2.71,
+          "width": 5.78
+        },
+        "urls": [
+          "https://www.target.com/p/-/A-52180631"
+        ],
+        "status": "Single retailer estimated shipping data only; do not set verified package attributes without corroboration."
+      }
+    },
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "ce57c516-9339-5783-9ea7-a2c3ffcf8795",
+    "gtin": "00840454402179",
+    "category": "Consoles & hardware",
+    "name": "Turtle Beach Airlite Fit Wired Gaming Headset for Nintendo Switch 2 – White & Black",
+    "fields": {
+      "GTIN": "00840454402179",
+      "Product Name": "Turtle Beach Airlite Fit Wired Gaming Headset for Nintendo Switch 2 – White & Black",
+      "Brand": "Turtle Beach",
+      "Manufacturer": "Turtle Beach",
+      "Product Status": "Active",
+      "MSRP (USD)": 27.99,
+      "Short Description": "Connect this white and black wired gaming headset to a Nintendo Switch 2 audio jack.",
+      "Long Description": "The Airlite Fit pairs 40 mm drivers with closed over-ear cushions wrapped in jersey knit. Adjust the volume on the earcup and lift the microphone to mute it during play.",
+      "Feature Bullet 1": "Plug the 3.5 mm cable into a compatible Switch system.",
+      "Feature Bullet 2": "Flip the bidirectional microphone up to mute it.",
+      "Feature Bullet 3": "Adjust the master volume with the onboard wheel.",
+      "Search Keywords": "gaming headset, 3.5 mm, flip-to-mute, Nintendo Switch 2",
+      "Product Type": "Headset",
+      "Manufacturer Part Number": "TBS-8003-05",
+      "Material": "Jersey knit over foam (ear cushions)",
+      "Product Weight": {
+        "Value": 228,
+        "UOM": "g"
+      },
+      "Compatible With": "Nintendo Switch 2, Nintendo Switch, Nintendo Switch Lite, Nintendo Switch OLED Model",
+      "Package Height": {
+        "Value": 228,
+        "UOM": "mm"
+      },
+      "Package Width": {
+        "Value": 228,
+        "UOM": "mm"
+      },
+      "Package Depth": {
+        "Value": 98,
+        "UOM": "mm"
+      },
+      "Package Weight": {
+        "Value": 470,
+        "UOM": "g"
+      },
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/",
+        "https://www.target.com/p/-/A-1006521709"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/Nintendo%20Stores%20Merchandise/Video%20Game%20Accessories%20(VGA)/Peripherals/127447-turtle-beach-airlite-fit-wired-headset-black-and-white-front-1200x675",
+      "Side Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/Nintendo%20Stores%20Merchandise/Video%20Game%20Accessories%20(VGA)/Peripherals/127447-turtle-beach-airlite-fit-wired-headset-black-and-white-right-side-1200x675",
+      "Top Image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/Nintendo%20Stores%20Merchandise/Video%20Game%20Accessories%20(VGA)/Peripherals/127447-turtle-beach-airlite-fit-wired-headset-black-and-white-top-1200x675"
+    },
+    "fieldSources": {
+      "GTIN": [
+        "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/",
+        "https://www.target.com/p/-/A-1006521709"
+      ],
+      "Product Name": [
+        "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/"
+      ],
+      "Brand": [
+        "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/"
+      ],
+      "Manufacturer": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Product Status": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "MSRP (USD)": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Short Description": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Long Description": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Feature Bullet 1": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Feature Bullet 2": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Feature Bullet 3": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Search Keywords": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Product Type": [
+        "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.bjs.com/product/turtle-beach-airlite-fit-wired-gaming-headset--whiteblack-for-nintendo-switch-2/3000000000006368753/",
+        "https://www.csmegastore.dk/i/24825349/turtle-beach-airlite-fit-black-and-white-ledningsf%C3%B8rt-spil-20-20000-hz-228-g-headset-sort-hvid"
+      ],
+      "Material": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Product Weight": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Compatible With": [
+        "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack"
+      ],
+      "Package Height": [
+        "https://www.bjs.com/product/turtle-beach-airlite-fit-wired-gaming-headset--whiteblack-for-nintendo-switch-2/3000000000006368753/",
+        "https://www.csmegastore.dk/i/24825349/turtle-beach-airlite-fit-black-and-white-ledningsf%C3%B8rt-spil-20-20000-hz-228-g-headset-sort-hvid"
+      ],
+      "Package Width": [
+        "https://www.bjs.com/product/turtle-beach-airlite-fit-wired-gaming-headset--whiteblack-for-nintendo-switch-2/3000000000006368753/",
+        "https://www.csmegastore.dk/i/24825349/turtle-beach-airlite-fit-black-and-white-ledningsf%C3%B8rt-spil-20-20000-hz-228-g-headset-sort-hvid"
+      ],
+      "Package Depth": [
+        "https://www.bjs.com/product/turtle-beach-airlite-fit-wired-gaming-headset--whiteblack-for-nintendo-switch-2/3000000000006368753/",
+        "https://www.csmegastore.dk/i/24825349/turtle-beach-airlite-fit-black-and-white-ledningsf%C3%B8rt-spil-20-20000-hz-228-g-headset-sort-hvid"
+      ],
+      "Package Weight": [
+        "https://www.bjs.com/product/turtle-beach-airlite-fit-wired-gaming-headset--whiteblack-for-nintendo-switch-2/3000000000006368753/",
+        "https://www.csmegastore.dk/i/24825349/turtle-beach-airlite-fit-black-and-white-ledningsf%C3%B8rt-spil-20-20000-hz-228-g-headset-sort-hvid"
+      ],
+      "Data Source URL(s)": [
+        "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/"
+      ],
+      "Last Verified Date": [
+        "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/"
+      ],
+      "Primary Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/Nintendo%20Stores%20Merchandise/Video%20Game%20Accessories%20(VGA)/Peripherals/127447-turtle-beach-airlite-fit-wired-headset-black-and-white-front-1200x675",
+        "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/"
+      ],
+      "Side Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/Nintendo%20Stores%20Merchandise/Video%20Game%20Accessories%20(VGA)/Peripherals/127447-turtle-beach-airlite-fit-wired-headset-black-and-white-right-side-1200x675",
+        "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/"
+      ],
+      "Top Image": [
+        "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/ncom/Nintendo%20Stores%20Merchandise/Video%20Game%20Accessories%20(VGA)/Peripherals/127447-turtle-beach-airlite-fit-wired-headset-black-and-white-top-1200x675",
+        "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/"
+      ]
+    },
+    "identitySources": [
+      "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/",
+      "https://www.target.com/p/-/A-1006521709"
+    ],
+    "notes": [
+      "US Nintendo storefront specifies Vietnam, but a Danish distributor lists China for the same UPC. Confirm the US unit label before assigning country. Turtle Beach USA offers this color for sale even though Nintendo’s storefront shows sold out. Manufacturer lists power as passive, audio input as wired 3.5 mm. No explicit battery-required declaration on brand page. Manufacturer product weight is 228 g. Packaging fields describe the sellable retail unit. Retailer estimated shipping measurements may differ and are not a substitute for these matched values. No safety warning or minimum age was inferred from an ESRB rating, a negative website-display flag or a missing field."
+    ],
+    "referenceNotes": {
+      "Country of Origin": {
+        "candidates": [
+          "Vietnam",
+          "China"
+        ],
+        "urls": [
+          "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/",
+          "https://www.csmegastore.dk/i/24825349/turtle-beach-airlite-fit-black-and-white-ledningsf%C3%B8rt-spil-20-20000-hz-228-g-headset-sort-hvid"
+        ]
+      }
+    },
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "59c6b795-f52d-5411-acac-4433da8c8cbf",
+    "gtin": "00045496883041",
+    "category": "Consoles & hardware",
+    "name": "Game & Watch: Super Mario Bros.",
+    "fields": {
+      "GTIN": "00045496883041",
+      "Product Name": "Game & Watch: Super Mario Bros.",
+      "Brand": "Nintendo",
+      "Manufacturer": "Nintendo",
+      "Product Status": "Discontinued",
+      "MSRP (USD)": 49.99,
+      "Short Description": "Play Super Mario Bros. on a gold-and-red handheld made for the game’s 35th anniversary.",
+      "Long Description": "This Game & Watch system includes Super Mario Bros., Super Mario Bros.: The Lost Levels and a Mario version of Ball. Its digital clock displays scenes inspired by the original Super Mario Bros.",
+      "Feature Bullet 1": "Switch between three built-in games.",
+      "Feature Bullet 2": "Check the time on the animated Mario clock.",
+      "Feature Bullet 3": "Charge the internal battery using the supplied USB cable.",
+      "Search Keywords": "Game & Watch, Super Mario Bros., 35th anniversary, handheld",
+      "Product Type": "Console",
+      "Release Date": "2020-11-13",
+      "Manufacturer Part Number": "HXA-001",
+      "Battery Quantity": 1,
+      "Battery Type": "Lithium-ion",
+      "Batteries Required": true,
+      "Batteries Included": true,
+      "Product Height": {
+        "Value": 67,
+        "UOM": "mm"
+      },
+      "Product Width": {
+        "Value": 112,
+        "UOM": "mm"
+      },
+      "Product Depth": {
+        "Value": 12.5,
+        "UOM": "mm"
+      },
+      "Product Weight": {
+        "Value": 0.15,
+        "UOM": "lb"
+      },
+      "Data Source URL(s)": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/",
+        "https://www.gamestop.com/toys-games/electronic-toys/products/nintendo-game-and-watch-super-mario-bros/234393.html",
+        "https://bitjumpgames.com/collections/nintendo-nes-consoles/products/game-watch-super-mario-bros"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://www.nintendo.com/eu/media/images/08_content_images/others_2/game___watch__super_mario_bros_/NSwitch_GameWatch_Legendary_Hardware.png",
+      "Lifestyle Image": "https://www.nintendo.com/eu/media/images/08_content_images/others_2/game___watch__super_mario_bros_/NSwitch_GameWatch_Blast_Hardware_Hands_image600w.png",
+      "Display Image": "https://www.nintendo.com/eu/media/images/08_content_images/others_2/game___watch__super_mario_bros_/NSwitch_GameWatch_Fun_Hardware_image600w.png"
+    },
+    "fieldSources": {
+      "GTIN": [
+        "https://www.gamestop.com/toys-games/electronic-toys/products/nintendo-game-and-watch-super-mario-bros/234393.html",
+        "https://bitjumpgames.com/collections/nintendo-nes-consoles/products/game-watch-super-mario-bros"
+      ],
+      "Product Name": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Brand": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Manufacturer": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Product Status": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "MSRP (USD)": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Short Description": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Long Description": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Feature Bullet 1": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Feature Bullet 2": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Feature Bullet 3": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Search Keywords": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Product Type": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Release Date": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/",
+        "https://www.nintendo.com/en-gb/Misc-/Game-Watch-Super-Mario-Bros-/Game-Watch-Super-Mario-Bros-1827867.html"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.nintendo.com/eu/media/downloads/support_1/other_19/GameAndWatchSuperMarioBros_Information.pdf"
+      ],
+      "Battery Quantity": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Battery Type": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Batteries Required": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Batteries Included": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Product Height": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Product Width": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Product Depth": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Product Weight": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Data Source URL(s)": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Last Verified Date": [
+        "https://web.archive.org/web/20210115204205id_/https://gameandwatch.nintendo.com/"
+      ],
+      "Primary Image": [
+        "https://www.nintendo.com/eu/media/images/08_content_images/others_2/game___watch__super_mario_bros_/NSwitch_GameWatch_Legendary_Hardware.png",
+        "https://www.nintendo.com/en-gb/Misc-/Game-Watch-Super-Mario-Bros-/Game-Watch-Super-Mario-Bros-1827867.html"
+      ],
+      "Lifestyle Image": [
+        "https://www.nintendo.com/eu/media/images/08_content_images/others_2/game___watch__super_mario_bros_/NSwitch_GameWatch_Blast_Hardware_Hands_image600w.png",
+        "https://www.nintendo.com/en-gb/Misc-/Game-Watch-Super-Mario-Bros-/Game-Watch-Super-Mario-Bros-1827867.html"
+      ],
+      "Display Image": [
+        "https://www.nintendo.com/eu/media/images/08_content_images/others_2/game___watch__super_mario_bros_/NSwitch_GameWatch_Fun_Hardware_image600w.png",
+        "https://www.nintendo.com/en-gb/Misc-/Game-Watch-Super-Mario-Bros-/Game-Watch-Super-Mario-Bros-1827867.html"
+      ]
+    },
+    "identitySources": [
+      "https://www.gamestop.com/toys-games/electronic-toys/products/nintendo-game-and-watch-super-mario-bros/234393.html",
+      "https://bitjumpgames.com/collections/nintendo-nes-consoles/products/game-watch-super-mario-bros"
+    ],
+    "notes": [
+      "Historic US manufacturer page explicitly labels US $49.99 MSRP. Retail shipments ended approximately March 31, 2021, while supplies lasted. Exact discontinuation date and country of manufacture are unverified; omit both. No safety warning or minimum age was inferred from an ESRB rating, a negative website-display flag or a missing field."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "38633275-2c3f-5fe4-b4ae-f26a16464158",
+    "gtin": "04050368986139",
+    "category": "Trading card games",
+    "name": "Disney Lorcana TCG: Fabled Illumineer’s Trove",
+    "fields": {
+      "Product Name": "Disney Lorcana TCG: Fabled Illumineer’s Trove",
+      "GTIN": "04050368986139",
+      "Manufacturer Part Number": "11098613",
+      "Brand": "Disney Lorcana",
+      "Manufacturer": "Ravensburger Verlag GmbH",
+      "Publisher": "Ravensburger",
+      "Product Type": "Trading Card Game",
+      "Short Description": "A Fabled card storage box with eight booster packs and accessories for organizing a Disney Lorcana collection.",
+      "Long Description": "Sort cards by ink with six dividers, then use the dice and counter during play. Each of the eight booster packs adds 12 cards to your collection.",
+      "Feature Bullet 1": "Store cards in the included illustrated box.",
+      "Feature Bullet 2": "Six ink-themed dice track damage.",
+      "Feature Bullet 3": "Use the spin-dial counter to keep score during play.",
+      "Search Keywords": "card storage, Fabled boosters, dice, lore counter",
+      "Minimum Age (years)": 8,
+      "MSRP (USD)": 49.99,
+      "Release Date": "2025-09-05",
+      "Street Date": "2025-09-05",
+      "Package Height": {
+        "Value": 10.2,
+        "UOM": "cm"
+      },
+      "Package Width": {
+        "Value": 15.7,
+        "UOM": "cm"
+      },
+      "Package Depth": {
+        "Value": 15.7,
+        "UOM": "cm"
+      },
+      "Country of Origin": "United States",
+      "Package Weight": {
+        "Value": 0.9,
+        "UOM": "lb"
+      },
+      "Product Status": "Active",
+      "Data Source URL(s)": [
+        "https://www.ravensburger.us/en-US/pdp/11098613",
+        "https://www.target.com/p/-/A-94734932"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-Fabled-Illumineers-Trove-11098613.webp",
+      "Detail 1 Image": "https://ravensburger.cloud/images/produktseiten/650x445/11098613_1.webp",
+      "Detail 2 Image": "https://ravensburger.cloud/images/produktseiten/650x445/11098613_2.webp"
+    },
+    "fieldSources": {
+      "Product Name": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "GTIN": [
+        "https://www.ravensburger.us/en-US/pdp/11098613",
+        "https://www.target.com/p/-/A-94734932"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Brand": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Manufacturer": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Publisher": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Product Type": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Short Description": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Long Description": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Feature Bullet 1": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Feature Bullet 2": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Feature Bullet 3": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Search Keywords": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Minimum Age (years)": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "MSRP (USD)": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Release Date": [
+        "https://disneylorcana.com/en/news/2025/08/2025-8-fabled-prerelease-primer/"
+      ],
+      "Street Date": [
+        "https://disneylorcana.com/en/news/2025/08/2025-8-fabled-prerelease-primer/"
+      ],
+      "Package Height": [
+        "https://www.ravensburger.us/en-US/pdp/11098613",
+        "https://www.maziply.com/products/disney-lorcana-tcg-fabled-illumineers-trove"
+      ],
+      "Package Width": [
+        "https://www.ravensburger.us/en-US/pdp/11098613",
+        "https://www.maziply.com/products/disney-lorcana-tcg-fabled-illumineers-trove"
+      ],
+      "Package Depth": [
+        "https://www.ravensburger.us/en-US/pdp/11098613",
+        "https://www.maziply.com/products/disney-lorcana-tcg-fabled-illumineers-trove"
+      ],
+      "Country of Origin": [
+        "https://www.maziply.com/products/disney-lorcana-tcg-fabled-illumineers-trove",
+        "https://www.entertainmentearth.com/product/disney-lorcana-set-9-fabled-illumineers-trove/ra8613"
+      ],
+      "Package Weight": [
+        "https://www.target.com/p/-/A-94734932",
+        "https://www.entertainmentearth.com/product/disney-lorcana-set-9-fabled-illumineers-trove/ra8613",
+        "https://www.maziply.com/products/disney-lorcana-tcg-fabled-illumineers-trove"
+      ],
+      "Product Status": [
+        "https://www.ravensburger.us/en-US/pdp/11098613",
+        "https://www.target.com/p/-/A-94734932"
+      ],
+      "Data Source URL(s)": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Last Verified Date": [
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Primary Image": [
+        "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-Fabled-Illumineers-Trove-11098613.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Detail 1 Image": [
+        "https://ravensburger.cloud/images/produktseiten/650x445/11098613_1.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ],
+      "Detail 2 Image": [
+        "https://ravensburger.cloud/images/produktseiten/650x445/11098613_2.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098613"
+      ]
+    },
+    "identitySources": [
+      "https://www.ravensburger.us/en-US/pdp/11098613",
+      "https://www.target.com/p/-/A-94734932"
+    ],
+    "notes": [
+      "The publisher lists this SKU as currently out of stock. No formal active or discontinued lifecycle designation was found. Choking Hazard Warning requires a manufacturer statement or verified package warning. Retailer-only claims are withheld. Both dates denote general retail release. Local game stores started prerelease sales on August 29. Manufacturer page gives an unlabeled sequence of box dimensions. Axis assignments below use a same-SKU retailer packaging specification. Weight to the nearest tenth of a pound: Target estimated ship weight 0.9, Entertainment Earth single-pack weight 0.90 and Maziply 14 oz (=0.875 lb). Both independent specialist sellers report USA.",
+      "Active is the demo retailer’s internal assortment status for this released item."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "9fb5abd8-40db-5d33-b212-045504bba6d8",
+    "gtin": "04050368986030",
+    "category": "Trading card games",
+    "name": "Disney Lorcana TCG: Fabled Amber & Sapphire Ariel & Mulan Single-Player Deck",
+    "fields": {
+      "Product Name": "Disney Lorcana TCG: Fabled Amber & Sapphire Ariel & Mulan Single-Player Deck",
+      "GTIN": "04050368986030",
+      "Manufacturer Part Number": "11098603",
+      "Brand": "Disney Lorcana",
+      "Manufacturer": "Ravensburger Verlag GmbH",
+      "Publisher": "Ravensburger",
+      "Product Type": "Trading Card Game",
+      "Short Description": "A ready-to-play deck featuring Ariel and Mulan in the Amber and Sapphire ink colors.",
+      "Long Description": "Start with the 60-card deck, including two foil cards. The box supplies a paper playmat, tracker token, damage counters and rules for play. A separate booster pack adds twelve randomized cards.",
+      "Feature Bullet 1": "Play with the Amber and Sapphire ink combination.",
+      "Feature Bullet 2": "Track damage with eleven included counters.",
+      "Feature Bullet 3": "Consult the quick-start rulebook as you learn.",
+      "Search Keywords": "Fabled starter deck, Amber, Sapphire, Ariel, Mulan",
+      "Minimum Age (years)": 8,
+      "MSRP (USD)": 16.99,
+      "Release Date": "2025-09-05",
+      "Street Date": "2025-09-05",
+      "Package Height": {
+        "Value": 15.8,
+        "UOM": "cm"
+      },
+      "Package Width": {
+        "Value": 9.6,
+        "UOM": "cm"
+      },
+      "Package Depth": {
+        "Value": 2.9,
+        "UOM": "cm"
+      },
+      "Product Status": "Active",
+      "Data Source URL(s)": [
+        "https://www.ravensburger.us/en-US/pdp/11098603",
+        "https://www.gamestop.com/toys-games/trading-cards/products/disney-lorcana-fabled-chapter-9-starter-deck---amber-sapphire-ariel-and-mulan/428163.html"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-Fabled-Amber-Sapphire-Ariel-Mulan-11098603.webp",
+      "Detail 1 Image": "https://ravensburger.cloud/images/produktseiten/650x445/11098603_1.webp",
+      "Detail 2 Image": "https://ravensburger.cloud/images/produktseiten/650x445/11098603_2.webp"
+    },
+    "fieldSources": {
+      "Product Name": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "GTIN": [
+        "https://www.ravensburger.us/en-US/pdp/11098603",
+        "https://www.gamestop.com/toys-games/trading-cards/products/disney-lorcana-fabled-chapter-9-starter-deck---amber-sapphire-ariel-and-mulan/428163.html"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Brand": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Manufacturer": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Publisher": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Product Type": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Short Description": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Long Description": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Feature Bullet 1": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Feature Bullet 2": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Feature Bullet 3": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Search Keywords": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Minimum Age (years)": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "MSRP (USD)": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Release Date": [
+        "https://disneylorcana.com/en/news/2025/08/2025-8-fabled-prerelease-primer/"
+      ],
+      "Street Date": [
+        "https://disneylorcana.com/en/news/2025/08/2025-8-fabled-prerelease-primer/"
+      ],
+      "Package Height": [
+        "https://www.ravensburger.us/en-US/pdp/11098603",
+        "https://www.maziply.com/products/disney-lorcana-tcg-fabled-single-player-deck-ariel-and-mulan"
+      ],
+      "Package Width": [
+        "https://www.ravensburger.us/en-US/pdp/11098603",
+        "https://www.maziply.com/products/disney-lorcana-tcg-fabled-single-player-deck-ariel-and-mulan"
+      ],
+      "Package Depth": [
+        "https://www.ravensburger.us/en-US/pdp/11098603",
+        "https://www.maziply.com/products/disney-lorcana-tcg-fabled-single-player-deck-ariel-and-mulan"
+      ],
+      "Product Status": [
+        "https://www.ravensburger.us/en-US/pdp/11098603",
+        "https://www.gamestop.com/toys-games/trading-cards/products/disney-lorcana-fabled-chapter-9-starter-deck---amber-sapphire-ariel-and-mulan/428163.html"
+      ],
+      "Data Source URL(s)": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Last Verified Date": [
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Primary Image": [
+        "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-Fabled-Amber-Sapphire-Ariel-Mulan-11098603.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Detail 1 Image": [
+        "https://ravensburger.cloud/images/produktseiten/650x445/11098603_1.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ],
+      "Detail 2 Image": [
+        "https://ravensburger.cloud/images/produktseiten/650x445/11098603_2.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098603"
+      ]
+    },
+    "identitySources": [
+      "https://www.ravensburger.us/en-US/pdp/11098603",
+      "https://www.gamestop.com/toys-games/trading-cards/products/disney-lorcana-fabled-chapter-9-starter-deck---amber-sapphire-ariel-and-mulan/428163.html"
+    ],
+    "notes": [
+      "The publisher lists this SKU as currently out of stock. No formal active or discontinued lifecycle designation was found. Choking Hazard Warning requires a manufacturer statement or verified package warning. Retailer-only claims are withheld. Both dates denote general retail release. Local game stores started prerelease sales on August 29. Manufacturer page gives an unlabeled sequence of box dimensions. Axis assignments below use a same-SKU retailer packaging specification. Packaging dimensions use the publisher’s numeric values. Two retailers give different weights so weight is omitted.",
+      "Active is the demo retailer’s internal assortment status for this released item."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "aeedbee2-5a41-585b-91f6-a6ebb0ea08a2",
+    "gtin": "04050368985583",
+    "category": "Trading card games",
+    "name": "Disney Lorcana TCG: Reign of Jafar Booster Display Box",
+    "fields": {
+      "Product Name": "Disney Lorcana TCG: Reign of Jafar Booster Display Box",
+      "GTIN": "04050368985583",
+      "Manufacturer Part Number": "11098558",
+      "Brand": "Disney Lorcana",
+      "Manufacturer": "Ravensburger Verlag GmbH",
+      "Publisher": "Ravensburger",
+      "Product Type": "Trading Card Game",
+      "Short Description": "A 24-pack display of Reign of Jafar boosters for the Disney Lorcana trading card game.",
+      "Long Description": "Each pack adds twelve randomized cards. Open the full display for 288 cards to collect, exchange or use to customize decks.",
+      "Feature Bullet 1": "Open 24 separate Reign of Jafar booster packs.",
+      "Feature Bullet 2": "Each pack has six common and three uncommon cards.",
+      "Feature Bullet 3": "A foil of random rarity occupies one slot per pack.",
+      "Search Keywords": "Reign of Jafar, booster display, trading cards",
+      "Minimum Age (years)": 8,
+      "MSRP (USD)": 143.99,
+      "Package Height": {
+        "Value": 3.9,
+        "UOM": "cm"
+      },
+      "Package Width": {
+        "Value": 20.5,
+        "UOM": "cm"
+      },
+      "Package Depth": {
+        "Value": 12.5,
+        "UOM": "cm"
+      },
+      "Product Status": "Active",
+      "Data Source URL(s)": [
+        "https://www.ravensburger.us/en-US/pdp/11098558",
+        "https://www.target.com/p/-/A-94681761"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-Reign-of-Jafar-Booster-Display-Box-11098558.webp",
+      "Detail 1 Image": "https://ravensburger.cloud/images/produktseiten/650x445/11098558_1.webp",
+      "Detail 2 Image": "https://ravensburger.cloud/images/produktseiten/650x445/11098558_2.webp"
+    },
+    "fieldSources": {
+      "Product Name": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "GTIN": [
+        "https://www.ravensburger.us/en-US/pdp/11098558",
+        "https://www.target.com/p/-/A-94681761"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Brand": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Manufacturer": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Publisher": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Product Type": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Short Description": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Long Description": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Feature Bullet 1": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Feature Bullet 2": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Feature Bullet 3": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Search Keywords": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Minimum Age (years)": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "MSRP (USD)": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Package Height": [
+        "https://www.ravensburger.us/en-US/pdp/11098558",
+        "https://www.maziply.com/products/lorcana-tcg-reign-of-jafar-booster-display-box-24-packs"
+      ],
+      "Package Width": [
+        "https://www.ravensburger.us/en-US/pdp/11098558",
+        "https://www.maziply.com/products/lorcana-tcg-reign-of-jafar-booster-display-box-24-packs"
+      ],
+      "Package Depth": [
+        "https://www.ravensburger.us/en-US/pdp/11098558",
+        "https://www.maziply.com/products/lorcana-tcg-reign-of-jafar-booster-display-box-24-packs"
+      ],
+      "Product Status": [
+        "https://www.ravensburger.us/en-US/pdp/11098558",
+        "https://www.target.com/p/-/A-94681761"
+      ],
+      "Data Source URL(s)": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Last Verified Date": [
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Primary Image": [
+        "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-Reign-of-Jafar-Booster-Display-Box-11098558.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Detail 1 Image": [
+        "https://ravensburger.cloud/images/produktseiten/650x445/11098558_1.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ],
+      "Detail 2 Image": [
+        "https://ravensburger.cloud/images/produktseiten/650x445/11098558_2.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098558"
+      ]
+    },
+    "identitySources": [
+      "https://www.ravensburger.us/en-US/pdp/11098558",
+      "https://www.target.com/p/-/A-94681761"
+    ],
+    "notes": [
+      "Four distinct manufacturer gallery images are available. Marketing copy derives from confirmed pack configuration. Axis ordering corroborated by independent specialty retailer. Warnings are retailer-only. Single US origin report (Maziply). Manufacturer retail announcement says June 6, 2025, but its archive says June 5, so release date is omitted. Retail weights conflict.",
+      "Active is the demo retailer’s internal assortment status for this released item."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "1340340f-6cd5-5c36-8b34-3d07ba73f5fc",
+    "gtin": "04050368981776",
+    "category": "Trading card games",
+    "name": "Disney Lorcana TCG: The First Chapter Elsa Card Sleeves",
+    "fields": {
+      "Product Name": "Disney Lorcana TCG: The First Chapter Elsa Card Sleeves",
+      "GTIN": "04050368981776",
+      "Manufacturer Part Number": "11098177",
+      "Brand": "Disney Lorcana",
+      "Manufacturer": "Ravensburger Verlag GmbH",
+      "Publisher": "Ravensburger",
+      "Product Type": "Trading Card Game",
+      "Short Description": "A pack of 65 matte trading card sleeves illustrated with Elsa from The First Chapter.",
+      "Long Description": "Slide Disney Lorcana cards into individual sleeves to protect them during play. The Elsa illustration matches a coordinating First Chapter deck box sold separately.",
+      "Feature Bullet 1": "Contains 65 individual sleeves.",
+      "Feature Bullet 2": "Matte-finish sleeves carry art from The First Chapter.",
+      "Feature Bullet 3": "Coordinate the Elsa artwork with the matching deck box.",
+      "Search Keywords": "Elsa, The First Chapter, matte sleeves, Disney Lorcana accessories",
+      "Minimum Age (years)": 8,
+      "MSRP (USD)": 9.99,
+      "Piece Count": 65,
+      "Product Status": "Active",
+      "Data Source URL(s)": [
+        "https://www.ravensburger.us/en-US/pdp/11098177",
+        "https://www.gamenerdz.com/disney-lorcana-tcg-the-first-chapter-elsa-matte-card-sleeves-65"
+      ],
+      "Last Verified Date": "2026-12-03",
+      "Primary Image": "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-The-first-Chapter-Elsa-11098177.webp",
+      "Detail 1 Image": "https://ravensburger.cloud/images/produktseiten/650x445/11098177_1.webp",
+      "Detail 2 Image": "https://ravensburger.cloud/images/produktseiten/650x445/11098177_2.webp"
+    },
+    "fieldSources": {
+      "Product Name": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "GTIN": [
+        "https://www.ravensburger.us/en-US/pdp/11098177",
+        "https://www.gamenerdz.com/disney-lorcana-tcg-the-first-chapter-elsa-matte-card-sleeves-65"
+      ],
+      "Manufacturer Part Number": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Brand": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Manufacturer": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Publisher": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Product Type": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Short Description": [
+        "https://www.ravensburger.us/en-US/pdp/11098177",
+        "https://www.disneylorcana.com/en-GB/product"
+      ],
+      "Long Description": [
+        "https://www.ravensburger.us/en-US/pdp/11098177",
+        "https://www.disneylorcana.com/en-GB/product"
+      ],
+      "Feature Bullet 1": [
+        "https://www.ravensburger.us/en-US/pdp/11098177",
+        "https://www.disneylorcana.com/en-GB/product"
+      ],
+      "Feature Bullet 2": [
+        "https://www.ravensburger.us/en-US/pdp/11098177",
+        "https://www.disneylorcana.com/en-GB/product"
+      ],
+      "Feature Bullet 3": [
+        "https://www.ravensburger.us/en-US/pdp/11098177",
+        "https://www.disneylorcana.com/en-GB/product"
+      ],
+      "Search Keywords": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Minimum Age (years)": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "MSRP (USD)": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Piece Count": [
+        "https://www.disneylorcana.com/en-GB/product",
+        "https://www.gamenerdz.com/disney-lorcana-tcg-the-first-chapter-elsa-matte-card-sleeves-65"
+      ],
+      "Product Status": [
+        "https://www.ravensburger.us/en-US/pdp/11098177",
+        "https://www.gamenerdz.com/disney-lorcana-tcg-the-first-chapter-elsa-matte-card-sleeves-65"
+      ],
+      "Data Source URL(s)": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Last Verified Date": [
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Primary Image": [
+        "https://ravensburger.cloud/images/product-cover/650x445/Disney-Lorcana-TCG-The-first-Chapter-Elsa-11098177.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Detail 1 Image": [
+        "https://ravensburger.cloud/images/produktseiten/650x445/11098177_1.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ],
+      "Detail 2 Image": [
+        "https://ravensburger.cloud/images/produktseiten/650x445/11098177_2.webp",
+        "https://www.ravensburger.us/en-US/pdp/11098177"
+      ]
+    },
+    "identitySources": [
+      "https://www.ravensburger.us/en-US/pdp/11098177",
+      "https://www.gamenerdz.com/disney-lorcana-tcg-the-first-chapter-elsa-matte-card-sleeves-65"
+    ],
+    "notes": [
+      "The publisher lists this SKU as currently out of stock. No formal active or discontinued lifecycle designation was found. Choking Hazard Warning requires a manufacturer statement or verified package warning. Retailer-only claims are withheld. Publisher box dimensions are 2.50 × 7.50 × 12.60 cm; axes not labeled. Country and package weight unconfirmed.",
+      "Active is the demo retailer’s internal assortment status for this released item."
+    ],
+    "referenceNotes": {},
+    "checked": "2026-12-03"
+  }
+]

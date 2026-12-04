@@ -1,0 +1,44 @@
+[
+  {
+    "Id": "a4a2d5ef-8faf-59e7-8410-930e69886d0c",
+    "Name": "Games & hobby",
+    "ParentId": null,
+    "TaxonomyId": "9bb98707-6fc3-5625-a384-eefd262612d3"
+  },
+  {
+    "Id": "03ec95ba-f3d2-526d-b651-1db061912c93",
+    "Name": "Model kits, paints & RC",
+    "ParentId": "a4a2d5ef-8faf-59e7-8410-930e69886d0c",
+    "TaxonomyId": "9bb98707-6fc3-5625-a384-eefd262612d3"
+  },
+  {
+    "Id": "4dc1794b-e154-5565-8ee8-7ec89b3cbbda",
+    "Name": "Collector's / special editions",
+    "ParentId": "a4a2d5ef-8faf-59e7-8410-930e69886d0c",
+    "TaxonomyId": "9bb98707-6fc3-5625-a384-eefd262612d3"
+  },
+  {
+    "Id": "f8f4d70f-b3ca-518e-93e1-a7610d1650c0",
+    "Name": "Board & tabletop games",
+    "ParentId": "a4a2d5ef-8faf-59e7-8410-930e69886d0c",
+    "TaxonomyId": "9bb98707-6fc3-5625-a384-eefd262612d3"
+  },
+  {
+    "Id": "b43ad84d-52b6-5968-b28d-2ffcb5bbcb10",
+    "Name": "Console video games",
+    "ParentId": "a4a2d5ef-8faf-59e7-8410-930e69886d0c",
+    "TaxonomyId": "9bb98707-6fc3-5625-a384-eefd262612d3"
+  },
+  {
+    "Id": "d4e6d0f7-f61f-5b8c-a5b9-6df334907ae8",
+    "Name": "Consoles & hardware",
+    "ParentId": "a4a2d5ef-8faf-59e7-8410-930e69886d0c",
+    "TaxonomyId": "9bb98707-6fc3-5625-a384-eefd262612d3"
+  },
+  {
+    "Id": "4bb6771a-5e1f-5a58-997e-18041b6bf068",
+    "Name": "Trading card games",
+    "ParentId": "a4a2d5ef-8faf-59e7-8410-930e69886d0c",
+    "TaxonomyId": "9bb98707-6fc3-5625-a384-eefd262612d3"
+  }
+]

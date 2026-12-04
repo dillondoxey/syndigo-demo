@@ -1,0 +1,805 @@
+[
+  {
+    "id": "tk-694258-2026-item-master",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Thames & Kosmos",
+    "gtin": "05060282511316",
+    "productName": "Ubongo 3D",
+    "productType": "Board Game",
+    "packageType": "BaseUnit",
+    "mpn": "694258",
+    "sourceUrl": "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+    "identityUrl": "https://thamesandkosmos.com/products/ubongo-3d.js",
+    "identityEvidence": "IMD_ALL!A312 and B312 identify SKU 694258 and barcode 5060282511316. They match the single retail kit or game in the manufacturer variant data. R312 gives a selling quantity of one.",
+    "facts": "Row 312 of the 2026 item master gives front-panel width and height, on-shelf depth and packaged weight for one retail unit. Display and carton measures have separate columns.",
+    "supportingUrls": [
+      "https://www.sonassociates.com/sonvendors"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 11.6,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!S312 gives 11.6 in. The heading in S2 identifies the single retail unit front-panel width.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "width",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 11.6,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!T312 gives 11.6 in. The heading in T2 identifies the single retail unit front-panel height.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "height",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 2.8,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!U312 gives 2.8 in. The heading in U2 identifies the single retail unit on-shelf depth.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "depth",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Weight",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 2.3,
+          "UOM": "lb"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!W312 gives 2.3 lb. The heading in W2 identifies the single retail unit retail unit weight.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "weight",
+          "unit": "lb",
+          "weightBasis": "gross"
+        }
+      }
+    ],
+    "market": "US"
+  },
+  {
+    "id": "tk-691821-2026-item-master",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Thames & Kosmos",
+    "gtin": "00814743013896",
+    "productName": "Lost Cities: The Card Game with 6th Expedition",
+    "productType": "Board Game",
+    "packageType": "BaseUnit",
+    "mpn": "691821",
+    "sourceUrl": "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+    "identityUrl": "https://thamesandkosmos.com/products/lost-cities-card-game-with-6th-expedition.js",
+    "identityEvidence": "IMD_ALL!A263 and B263 identify SKU 691821 and barcode 814743013896. They match the single retail kit or game in the manufacturer variant data. R263 gives a selling quantity of one.",
+    "facts": "Row 263 of the 2026 item master gives front-panel width and height, on-shelf depth and packaged weight for one retail unit. Display and carton measures have separate columns.",
+    "supportingUrls": [
+      "https://www.sonassociates.com/sonvendors"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 8,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!S263 gives 8 in. The heading in S2 identifies the single retail unit front-panel width.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "width",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 8,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!T263 gives 8 in. The heading in T2 identifies the single retail unit front-panel height.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "height",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 1.9,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!U263 gives 1.9 in. The heading in U2 identifies the single retail unit on-shelf depth.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "depth",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Weight",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 1,
+          "UOM": "lb"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!W263 gives 1 lb. The heading in W2 identifies the single retail unit retail unit weight.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "weight",
+          "unit": "lb",
+          "weightBasis": "gross"
+        }
+      }
+    ],
+    "market": "US"
+  },
+  {
+    "id": "tk-691487-2026-item-master",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Thames & Kosmos",
+    "gtin": "00814743018167",
+    "productName": "My Island",
+    "productType": "Board Game",
+    "packageType": "BaseUnit",
+    "mpn": "691487",
+    "sourceUrl": "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+    "identityUrl": "https://thamesandkosmos.com/products/my-island.js",
+    "identityEvidence": "IMD_ALL!A261 and B261 identify SKU 691487 and barcode 814743018167. They match the single retail kit or game in the manufacturer variant data. R261 gives a selling quantity of one.",
+    "facts": "Row 261 of the 2026 item master gives front-panel width and height, on-shelf depth and packaged weight for one retail unit. Display and carton measures have separate columns.",
+    "supportingUrls": [
+      "https://www.sonassociates.com/sonvendors"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 11.6,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!S261 gives 11.6 in. The heading in S2 identifies the single retail unit front-panel width.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "width",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 11.6,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!T261 gives 11.6 in. The heading in T2 identifies the single retail unit front-panel height.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "height",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 3,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!U261 gives 3 in. The heading in U2 identifies the single retail unit on-shelf depth.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "depth",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Weight",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 3.8,
+          "UOM": "lb"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!W261 gives 3.8 lb. The heading in W2 identifies the single retail unit retail unit weight.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "weight",
+          "unit": "lb",
+          "weightBasis": "gross"
+        }
+      }
+    ],
+    "market": "US"
+  },
+  {
+    "id": "tk-683887-2026-item-master",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Thames & Kosmos",
+    "gtin": "00814743018983",
+    "productName": "The Gang",
+    "productType": "Board Game",
+    "packageType": "BaseUnit",
+    "mpn": "683887",
+    "sourceUrl": "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+    "identityUrl": "https://thamesandkosmos.com/products/the-gang.js",
+    "identityEvidence": "IMD_ALL!A248 and B248 identify SKU 683887 and barcode 814743018983. They match the single retail kit or game in the manufacturer variant data. R248 gives a selling quantity of one.",
+    "facts": "Row 248 of the 2026 item master gives front-panel width and height, on-shelf depth and packaged weight for one retail unit. Display and carton measures have separate columns.",
+    "supportingUrls": [
+      "https://www.sonassociates.com/sonvendors"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 5,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!S248 gives 5 in. The heading in S2 identifies the single retail unit front-panel width.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "width",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 7,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!T248 gives 7 in. The heading in T2 identifies the single retail unit front-panel height.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "height",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 1.5,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!U248 gives 1.5 in. The heading in U2 identifies the single retail unit on-shelf depth.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "depth",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Weight",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 1,
+          "UOM": "lb"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!W248 gives 1 lb. The heading in W2 identifies the single retail unit retail unit weight.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "weight",
+          "unit": "lb",
+          "weightBasis": "gross"
+        }
+      }
+    ],
+    "market": "US"
+  },
+  {
+    "id": "tk-620405-2026-item-master",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Thames & Kosmos",
+    "gtin": "00810172680975",
+    "productName": "Remote-Control Robotics",
+    "productType": "RC",
+    "packageType": "BaseUnit",
+    "mpn": "620405",
+    "sourceUrl": "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+    "identityUrl": "https://thamesandkosmos.com/products/remote-control-robotics.js",
+    "identityEvidence": "IMD_ALL!A156 and B156 identify SKU 620405 and barcode 810172680975. They match the single retail kit or game in the manufacturer variant data. R156 gives a selling quantity of one.",
+    "facts": "Row 156 of the 2026 item master gives front-panel width and height, on-shelf depth and packaged weight for one retail unit. Display and carton measures have separate columns.",
+    "supportingUrls": [
+      "https://www.sonassociates.com/sonvendors"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 14.6,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!S156 gives 14.6 in. The heading in S2 identifies the single retail unit front-panel width.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "width",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 11.5,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!T156 gives 11.5 in. The heading in T2 identifies the single retail unit front-panel height.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "height",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 2.7,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!U156 gives 2.7 in. The heading in U2 identifies the single retail unit on-shelf depth.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "depth",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Weight",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 2.2,
+          "UOM": "lb"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!W156 gives 2.2 lb. The heading in W2 identifies the single retail unit retail unit weight.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "weight",
+          "unit": "lb",
+          "weightBasis": "gross"
+        }
+      }
+    ],
+    "market": "US"
+  },
+  {
+    "id": "tk-550057-2026-item-master",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Thames & Kosmos",
+    "gtin": "00814743019430",
+    "productName": "Air-Power Turbo Racer",
+    "productType": "Model Kit",
+    "packageType": "BaseUnit",
+    "mpn": "550057",
+    "sourceUrl": "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+    "identityUrl": "https://thamesandkosmos.com/products/air-power-turbo-racer.js",
+    "identityEvidence": "IMD_ALL!A62 and B62 identify SKU 550057 and barcode 814743019430. They match the single retail kit or game in the manufacturer variant data. R62 gives a selling quantity of one.",
+    "facts": "Row 62 of the 2026 item master gives front-panel width and height, on-shelf depth and packaged weight for one retail unit. Display and carton measures have separate columns.",
+    "supportingUrls": [
+      "https://www.sonassociates.com/sonvendors"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 7.3,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!S62 gives 7.3 in. The heading in S2 identifies the single retail unit front-panel width.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "width",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 12.5,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!T62 gives 12.5 in. The heading in T2 identifies the single retail unit front-panel height.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "height",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 3.8,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!U62 gives 3.8 in. The heading in U2 identifies the single retail unit on-shelf depth.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "depth",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Weight",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 1.1,
+          "UOM": "lb"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!W62 gives 1.1 lb. The heading in W2 identifies the single retail unit retail unit weight.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "weight",
+          "unit": "lb",
+          "weightBasis": "gross"
+        }
+      }
+    ],
+    "market": "US"
+  },
+  {
+    "id": "windbots-2026-item-master",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Thames & Kosmos",
+    "gtin": "00814743016934",
+    "productName": "WindBots: 6-in-1 Wind-Powered Machine Kit",
+    "productType": "Model Kit",
+    "packageType": "BaseUnit",
+    "mpn": "550047",
+    "sourceUrl": "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx",
+    "identityUrl": "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit.js",
+    "identityEvidence": "IMD_ALL!A53 and B53 identify SKU 550047 and barcode 814743016934. They match the single retail kit or game in the manufacturer variant data. R53 gives a selling quantity of one.",
+    "facts": "Row 53 of the 2026 item master gives front-panel width and height, on-shelf depth and packaged weight for one retail unit. Display and carton measures have separate columns.",
+    "supportingUrls": [
+      "https://www.sonassociates.com/sonvendors"
+    ],
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 7.3,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!S53 gives 7.3 in. The heading in S2 identifies the single retail unit front-panel width.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "width",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 11,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!T53 gives 11 in. The heading in T2 identifies the single retail unit front-panel height.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "height",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 3.9,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!U53 gives 3.9 in. The heading in U2 identifies the single retail unit on-shelf depth.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "depth",
+          "unit": "in"
+        }
+      },
+      {
+        "attribute": "Package Weight",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 1.2,
+          "UOM": "lb"
+        },
+        "fillOnly": true,
+        "sourceFact": "IMD_ALL!W53 gives 1.2 lb. The heading in W2 identifies the single retail unit retail unit weight.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "weight",
+          "unit": "lb",
+          "weightBasis": "gross"
+        }
+      }
+    ],
+    "market": "US"
+  },
+  {
+    "id": "windbots-us-warning",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Thames & Kosmos",
+    "gtin": "00814743016934",
+    "productName": "WindBots: 6-in-1 Wind-Powered Machine Kit",
+    "productType": "Model Kit",
+    "packageType": "BaseUnit",
+    "mpn": "550047",
+    "sourceUrl": "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit",
+    "identityUrl": "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit.js",
+    "identityEvidence": "The manufacturer variant pairs SKU 550047 with UPC 814743016934 for the single US WindBots kit.",
+    "facts": "The back of the WindBots box and the safety information in its English experiment manual identify a small-parts choking hazard.",
+    "supportingUrls": [
+      "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/550047_windbots_3Dbox_back.jpg?v=1793296460",
+      "https://drive.google.com/file/d/12a7KmixvSJI-DR9hb6jR9F9skdmhAVTk/view"
+    ],
+    "claims": [
+      {
+        "attribute": "Choking Hazard Warning",
+        "expectedOldValue": null,
+        "value": "Small Parts",
+        "sourceFact": "The lower rear box panel and the manual’s printed page 2 (PDF page 4) explicitly warn that small parts pose a choking hazard."
+      }
+    ]
+  },
+  {
+    "id": "remote-control-robotics-batteries",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Thames & Kosmos",
+    "gtin": "00810172680975",
+    "productName": "Remote-Control Robotics",
+    "productType": "RC",
+    "packageType": "BaseUnit",
+    "mpn": "620405",
+    "sourceUrl": "https://thamesandkosmos.com/products/remote-control-robotics",
+    "identityUrl": "https://thamesandkosmos.com/products/remote-control-robotics.js",
+    "identityEvidence": "The single US kit variant lists SKU 620405 and UPC 810172680975. Its product page links the manual for model 620405.",
+    "facts": "The product specification and English manual describe six AAA batteries. The manual says the buyer supplies them.",
+    "supportingUrls": [
+      "https://drive.google.com/file/d/1af88dUh4Yv6THaMhTomtDlazisaIWjSf/view",
+      "https://www.sonassociates.com/_files/ugd/e69021_92117343acba4033a7196b1ccf171de0.xlsx"
+    ],
+    "claims": [
+      {
+        "attribute": "Batteries Required",
+        "expectedOldValue": null,
+        "value": true,
+        "sourceFact": "The product page lists a battery requirement, and printed page 2 of the manual says the models need batteries to operate.",
+        "specification": "battery"
+      },
+      {
+        "attribute": "Batteries Included",
+        "expectedOldValue": null,
+        "value": false,
+        "sourceFact": "The manual’s Safety for Experiments with Batteries section on printed page 2 (PDF page 4) explicitly excludes batteries from the kit.",
+        "specification": "battery"
+      },
+      {
+        "attribute": "Battery Type",
+        "expectedOldValue": null,
+        "value": "AAA",
+        "sourceFact": "The product specification names AAA batteries. The manual repeats the size on printed page 2.",
+        "specification": "battery"
+      },
+      {
+        "attribute": "Battery Quantity",
+        "expectedOldValue": null,
+        "value": 6,
+        "sourceFact": "The battery requirement in the product specifications gives a quantity of six, matching printed page 2 of the manual.",
+        "specification": "battery"
+      }
+    ]
+  },
+  {
+    "id": "airlite-fit-passive-power",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Turtle Beach",
+    "gtin": "00840454402179",
+    "productName": "Turtle Beach Airlite Fit Wired Gaming Headset for Nintendo Switch 2 – White & Black",
+    "productType": "Headset",
+    "packageType": "BaseUnit",
+    "mpn": "TBS-8003-05",
+    "sourceUrl": "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack",
+    "identityUrl": "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/",
+    "identityEvidence": "Nintendo identifies SKU 127447 and UPC 00840454402179 for the white-and-black Switch 2 Airlite Fit. The manufacturer source selects the matching color and platform.",
+    "facts": "This wired headset is passive. Turtle Beach lists the headset and quick-start insert as the entire box contents.",
+    "claims": [
+      {
+        "attribute": "Batteries Required",
+        "expectedOldValue": null,
+        "value": false,
+        "sourceFact": "Turtle Beach specifies passive headset power through the 3.5 mm connection, so operation requires no battery.",
+        "specification": "battery"
+      },
+      {
+        "attribute": "Batteries Included",
+        "expectedOldValue": null,
+        "value": false,
+        "sourceFact": "The manufacturer specifies passive power and lists exactly the headset and quick-start insert under the box contents.",
+        "specification": "battery"
+      }
+    ]
+  },
+  {
+    "id": "mario-kart-8-us-rating",
+    "simulated": false,
+    "kind": "rating-authority-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "ESRB",
+    "gtin": "00045496590475",
+    "productName": "Mario Kart 8 Deluxe",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "sourceUrl": "https://www.esrb.org/ratings/34765/mario-kart-8-deluxe/",
+    "identityUrl": "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-105275/",
+    "identityEvidence": "Nintendo identifies the US physical Mario Kart 8 Deluxe game for Nintendo Switch with SKU 105275 and UPC 00045496590475. ESRB names the matching publisher, title and platform.",
+    "facts": "ESRB lists the Nintendo Switch version of Mario Kart 8 Deluxe at Everyone.",
+    "claims": [
+      {
+        "attribute": "ESRB Rating",
+        "expectedOldValue": null,
+        "value": "E",
+        "reference": { "kind": "esrb-rating", "title": "Mario Kart 8 Deluxe", "platform": "Nintendo Switch", "publisher": "Nintendo", "rating": "E" },
+        "sourceFact": "The rating summary for the base Nintendo Switch game identifies the E (Everyone) rating."
+      }
+    ]
+  },
+  {
+    "id": "switch-2-us-msrp",
+    "market": "US",
+    "sourceMarket": "US",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Nintendo",
+    "gtin": "00045496885816",
+    "productName": "Nintendo Switch 2 System",
+    "productType": "Console",
+    "packageType": "BaseUnit",
+    "sourceUrl": "https://www.nintendo.com/us/whatsnew/price-revision-for-nintendo-switch-2-system/",
+    "identityUrl": "https://www.nintendo.com/us/store/products/nintendo-switch-2-system-123669/",
+    "identityEvidence": "The Nintendo US product page lists the unbundled Nintendo Switch 2 System under SKU 123669 and UPC 00045496885816.",
+    "facts": "Nintendo announced a US list-price increase for the standalone Switch 2 system effective September 1, 2026.",
+    "claims": [
+      {
+        "attribute": "MSRP (USD)",
+        "expectedOldValue": 449.99,
+        "value": 499.99,
+        "reference": { "kind": "msrp-notice", "currency": "USD", "effectiveOn": "2026-09-01", "amount": 499.99 },
+        "sourceFact": "Nintendo’s May 7, 2026 notice changes the US system MSRP to USD 499.99 effective September 1, 2026."
+      }
+    ]
+  },
+  {
+    "id": "switch-pro-controller-us-price",
+    "market": "US",
+    "sourceMarket": "US",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Nintendo",
+    "gtin": "00045496590161",
+    "productName": "Nintendo Switch Pro Controller",
+    "productType": "Controller",
+    "packageType": "BaseUnit",
+    "sourceUrl": "https://www.nintendo.com/us/gaming-systems/switch/",
+    "identityUrl": "https://www.nintendo.com/us/store/products/pro-controller/",
+    "identityEvidence": "The US store identifies the original Nintendo Switch Pro Controller as SKU 104888 and UPC 00045496590161. The Switch family page uses that same SKU and product URL.",
+    "facts": "The US Nintendo Switch family page carries a manufacturer suggested-price footnote, and its store data gives the regular US price for controller 104888.",
+    "supportingUrls": [
+      "https://www.nintendo.com/us/whatsnew/nintendo-switch-pricing-update/"
+    ],
+    "claims": [
+      {
+        "attribute": "MSRP (USD)",
+        "expectedOldValue": 69.99,
+        "value": 79.99,
+        "reference": {
+          "kind": "suggested-price-catalog",
+          "sku": "104888",
+          "currency": "USD",
+          "regularPrice": 79.99,
+          "itemPageRegularPrice": 79.99,
+          "discounted": false,
+          "priceLegend": "Manufacturer’s Suggested Retail Price, actual price may vary.",
+          "pricingNoticeUrl": "https://www.nintendo.com/us/whatsnew/nintendo-switch-pricing-update/"
+        },
+        "sourceFact": "The Switch family page identifies manufacturer-suggested pricing and lists SKU 104888 with regularPrice 79.99 USD and discounted false. The controller page independently publishes the same regular price in its product data."
+      }
+    ]
+  },
+  {
+    "id": "fabled-us-deck-origin",
+    "simulated": false,
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Ravensburger",
+    "gtin": "04050368986030",
+    "productName": "Disney Lorcana TCG: Fabled Amber & Sapphire Ariel & Mulan Single-Player Deck",
+    "productType": "Trading Card Game",
+    "packageType": "BaseUnit",
+    "mpn": "11098603",
+    "sourceUrl": "https://www.ravensburger.us/en-US/pdp/11098603",
+    "identityUrl": "https://ravensburger.cloud/images/produktseiten/1200x1200/11098603_1.webp",
+    "identityEvidence": "The Ravensburger page names article 11098603 and EAN 4050368986030. The same barcode appears on the English Ariel and Mulan deck in the rear photograph.",
+    "facts": "On the manufacturer’s photograph, the origin mark and barcode are printed together on the bottom-left corner of the deck’s rear panel.",
+    "claims": [
+      {
+        "attribute": "Country of Origin",
+        "expectedOldValue": null,
+        "value": "United States",
+        "sourceFact": "The English deck packaging identifies the United States directly below barcode 4050368986030."
+      }
+    ]
+  }
+]

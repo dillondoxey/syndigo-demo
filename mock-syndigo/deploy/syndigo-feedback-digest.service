@@ -1,0 +1,14 @@
+[Unit]
+Description=Email the skill owner the closed Syndigo feedback digests
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=demo
+Group=demo
+UMask=0077
+NoNewPrivileges=true
+Environment=SYNDIGO_FEEDBACK_DIR=/var/lib/syndigo-demo/feedback
+EnvironmentFile=/etc/syndigo-demo/feedback-mail.env
+ExecStart=/usr/bin/python3 /opt/syndigo-demo/skill/syndigo-product-enrichment/scripts/feedback.py deliver-due

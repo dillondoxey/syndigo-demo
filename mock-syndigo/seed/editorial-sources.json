@@ -1,0 +1,342 @@
+[
+  {
+    "id": "windbots-kit",
+    "simulated": false,
+    "issuer": "Thames & Kosmos",
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "gtin": "00814743016934",
+    "productName": "WindBots: 6-in-1 Wind-Powered Machine Kit",
+    "productType": "Model Kit",
+    "packageType": "BaseUnit",
+    "mpn": "550047",
+    "facts": "The maker describes six models, snap-together assembly and a wind generator turned by hand.",
+    "claims": [
+      {
+        "attribute": "Long Description",
+        "expectedOldValue": null,
+        "value": "Build six machines from snap-fit parts and use the hand-cranked fan to set them in motion. Rebuild the kit to explore how each design uses wind.",
+        "sourceFact": "The maker describes six models, snap-together assembly and a wind generator turned by hand."
+      },
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": null,
+        "value": "Build six wind-powered machines from one kit.",
+        "sourceFact": "The maker describes six models, snap-together assembly and a wind generator turned by hand."
+      },
+      {
+        "attribute": "Feature Bullet 2",
+        "expectedOldValue": null,
+        "value": "Use the hand-cranked fan to supply wind.",
+        "sourceFact": "The maker describes six models, snap-together assembly and a wind generator turned by hand."
+      },
+      {
+        "attribute": "Feature Bullet 3",
+        "expectedOldValue": null,
+        "value": "Connect the snap-fit parts and rebuild them into another machine.",
+        "sourceFact": "The maker describes six models, snap-together assembly and a wind generator turned by hand."
+      }
+    ],
+    "sourceUrl": "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit",
+    "identityEvidence": "The US store variant pairs UPC 814743016934 with model 550047.",
+    "identityUrl": "https://thamesandkosmos.com/products/windbots-6-in-1-wind-powered-machine-kit.js"
+  },
+  {
+    "id": "fabled-deck",
+    "simulated": false,
+    "issuer": "Ravensburger",
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "gtin": "04050368986030",
+    "productName": "Disney Lorcana TCG: Fabled Amber & Sapphire Ariel & Mulan Single-Player Deck",
+    "productType": "Trading Card Game",
+    "packageType": "BaseUnit",
+    "mpn": "11098603",
+    "facts": "The item title identifies a single-player deck pairing the Amber and Sapphire inks and the Ariel and Mulan characters.",
+    "claims": [
+      {
+        "attribute": "Search Keywords",
+        "expectedOldValue": "starter deck",
+        "value": "Disney Lorcana, Fabled, starter deck, Amber, Sapphire, Ariel, Mulan",
+        "feedbackId": "5ea1eff3-f5f8-58c7-82bc-d5177a34e654",
+        "feedbackMessage": "Include the deck’s two ink colors and lead characters in the search keywords.",
+        "recipientId": "6ec2f769-4647-5910-8f90-d0bd297526a4",
+        "sourceFact": "The item title identifies a single-player deck pairing the Amber and Sapphire inks and the Ariel and Mulan characters."
+      },
+      {
+        "attribute": "Long Description",
+        "expectedOldValue": null,
+        "value": "Play the Fabled chapter of Disney Lorcana with an Amber and Sapphire single-player deck featuring Ariel and Mulan.",
+        "sourceFact": "The item title identifies a single-player deck pairing the Amber and Sapphire inks and the Ariel and Mulan characters."
+      },
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": null,
+        "value": "Pairs Amber and Sapphire ink colors.",
+        "sourceFact": "The item title identifies a single-player deck pairing the Amber and Sapphire inks and the Ariel and Mulan characters."
+      },
+      {
+        "attribute": "Feature Bullet 2",
+        "expectedOldValue": null,
+        "value": "Features Ariel and Mulan.",
+        "sourceFact": "The item title identifies a single-player deck pairing the Amber and Sapphire inks and the Ariel and Mulan characters."
+      },
+      {
+        "attribute": "Feature Bullet 3",
+        "expectedOldValue": null,
+        "value": "A single-player deck from the Fabled set.",
+        "sourceFact": "The item title identifies a single-player deck pairing the Amber and Sapphire inks and the Ariel and Mulan characters."
+      }
+    ],
+    "sourceUrl": "https://www.ravensburger.us/en-US/pdp/11098603",
+    "identityEvidence": "Article 11098603 and EAN 4050368986030 identify the single-player Fabled deck."
+  },
+  {
+    "id": "jafar-display",
+    "simulated": false,
+    "issuer": "Ravensburger",
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "gtin": "04050368985583",
+    "productName": "Disney Lorcana TCG: Reign of Jafar Booster Display Box",
+    "productType": "Trading Card Game",
+    "packageType": "BaseUnit",
+    "mpn": "11098558",
+    "facts": "The contents list specifies 24 individual booster packs per display.",
+    "claims": [
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": "This boxed display contains individual booster packs from the Reign of Jafar set for Disney Lorcana. This boxed display contains individual booster packs from the Reign of Jafar set for Disney Lorcana. This boxed display contains individual booster packs from the Reign of Jafar set for Disney Lorcana.",
+        "value": "Contains 24 Reign of Jafar booster packs.",
+        "feedbackId": "d1be0e71-cdd2-514a-8805-69e5907696c6",
+        "feedbackMessage": "Bullet 1 exceeds the 250-character limit. Replace it with a short line stating the pack count.",
+        "recipientId": "6ec2f769-4647-5910-8f90-d0bd297526a4",
+        "sourceFact": "The contents list specifies 24 individual booster packs per display."
+      }
+    ],
+    "sourceUrl": "https://www.ravensburger.us/en-US/pdp/11098558",
+    "identityEvidence": "Article 11098558, EAN 4050368985583, is a display box for Reign of Jafar."
+  },
+  {
+    "id": "elsa-sleeves",
+    "simulated": false,
+    "issuer": "Ravensburger",
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "gtin": "04050368981776",
+    "productName": "Disney Lorcana TCG: The First Chapter Elsa Card Sleeves",
+    "productType": "Trading Card Game",
+    "packageType": "BaseUnit",
+    "mpn": "11098177",
+    "facts": "The official First Chapter accessories guide specifies 65 sleeves per pack and includes the Elsa design.",
+    "claims": [
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": "Each pack includes a set of card sleeves.",
+        "value": "Includes 65 individual card sleeves with Elsa artwork.",
+        "feedbackId": "0640c98e-d7f9-53d9-8e2a-fcfcfbd9b0d5",
+        "feedbackMessage": "State how many individual sleeves are included in the first bullet.",
+        "recipientId": "6ec2f769-4647-5910-8f90-d0bd297526a4",
+        "sourceFact": "The official First Chapter accessories guide specifies 65 sleeves per pack and includes the Elsa design."
+      }
+    ],
+    "sourceUrl": "https://disneylorcana.com/en/product/the-first-chapter/",
+    "identityEvidence": "The Ravensburger listing ties article 11098177 and EAN 4050368981776 to the First Chapter Elsa sleeves.",
+    "identityUrl": "https://www.ravensburger.us/en-US/pdp/11098177"
+  },
+  {
+    "id": "minecraft-switch",
+    "simulated": false,
+    "issuer": "Nintendo",
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "gtin": "00045496591779",
+    "productName": "Minecraft",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "facts": "Nintendo identifies this particular physical Minecraft edition as a Nintendo Switch game.",
+    "claims": [
+      {
+        "attribute": "Platform",
+        "expectedOldValue": [
+          "PlayStation 4"
+        ],
+        "value": [
+          "Nintendo Switch"
+        ],
+        "sourceFact": "Nintendo identifies this particular physical Minecraft edition as a Nintendo Switch game."
+      }
+    ],
+    "sourceUrl": "https://www.nintendo.com/us/store/products/minecraft-106679/",
+    "identityEvidence": "The US physical version, store item 106679, has GTIN 00045496591779 in the Nintendo product page."
+  },
+  {
+    "id": "airlite-headset",
+    "simulated": false,
+    "issuer": "Turtle Beach",
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "gtin": "00840454402179",
+    "productName": "Turtle Beach Airlite Fit Wired Gaming Headset for Nintendo Switch 2 – White & Black",
+    "productType": "Headset",
+    "packageType": "BaseUnit",
+    "mpn": "TBS-8003-05",
+    "facts": "The Turtle Beach technical specifications list headset product weight as 228 g. This is the headset alone.",
+    "claims": [
+      {
+        "attribute": "Product Weight",
+        "expectedOldValue": {
+          "Value": 8.04,
+          "UOM": "lb"
+        },
+        "value": {
+          "Value": 228,
+          "UOM": "g"
+        },
+        "sourceFact": "The Turtle Beach technical specifications list headset product weight as 228 g. This is the headset alone.",
+        "measurement": {
+          "scope": "unpackaged-product",
+          "axis": "weight",
+          "unit": "g",
+          "weightBasis": "net"
+        }
+      }
+    ],
+    "sourceUrl": "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset-nintendo-switch-2?Color=White%2FBlack",
+    "identityEvidence": "Nintendo lists GTIN 00840454402179 for the white and black Airlite Fit Switch 2 headset. The manufacturer page specifies the same model and color.",
+    "identityUrl": "https://www.nintendo.com/us/store/products/airlite-fit-wired-headset-for-nintendo-switch-2-white-black-127447/",
+    "market": "US"
+  },
+  {
+    "id": "tunic-deluxe",
+    "simulated": false,
+    "issuer": "Fangamer",
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "gtin": "00850021028527",
+    "productName": "TUNIC Deluxe Edition – Nintendo Switch",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "facts": "Fangamer describes the physical Deluxe Edition with a game manual, a second introductory manual and a foldout map.",
+    "claims": [
+      {
+        "attribute": "Long Description",
+        "expectedOldValue": null,
+        "value": "Play TUNIC on Nintendo Switch with the printed booklets and foldout map from the physical Deluxe Edition.",
+        "sourceFact": "Fangamer describes the physical Deluxe Edition with a game manual, a second introductory manual and a foldout map."
+      },
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": null,
+        "value": "Includes TUNIC for Nintendo Switch.",
+        "sourceFact": "Fangamer describes the physical Deluxe Edition with a game manual, a second introductory manual and a foldout map."
+      },
+      {
+        "attribute": "Feature Bullet 2",
+        "expectedOldValue": null,
+        "value": "Consult the printed booklets included in the box.",
+        "sourceFact": "Fangamer describes the physical Deluxe Edition with a game manual, a second introductory manual and a foldout map."
+      },
+      {
+        "attribute": "Feature Bullet 3",
+        "expectedOldValue": null,
+        "value": "Unfold the map supplied with the Deluxe Edition.",
+        "sourceFact": "Fangamer describes the physical Deluxe Edition with a game manual, a second introductory manual and a foldout map."
+      }
+    ],
+    "mpn": "TUNIC-GAME-DX-SWITCH",
+    "sourceUrl": "https://www.fangamer.com/products/tunic-deluxe-edition-game",
+    "identityEvidence": "The publisher lists its Switch variant as TUNIC-GAME-DX-SWITCH. The retail variant listing matches Nintendo Switch / New with UPC 850021028527.",
+    "identityUrl": "https://www.popngames.com/products/tunic-deluxe-edition"
+  },
+  {
+    "id": "odyssey-switch",
+    "simulated": false,
+    "issuer": "Nintendo",
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "gtin": "00045496590741",
+    "productName": "Super Mario Odyssey",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "facts": "Nintendo describes a 3D adventure in which Mario explores kingdoms with Cappy and collects Power Moons.",
+    "claims": [
+      {
+        "attribute": "Long Description",
+        "expectedOldValue": null,
+        "value": "Travel with Mario and Cappy across three-dimensional kingdoms on Nintendo Switch. Search each kingdom for Power Moons as you explore.",
+        "sourceFact": "Nintendo describes a 3D adventure in which Mario explores kingdoms with Cappy and collects Power Moons."
+      },
+      {
+        "attribute": "Feature Bullet 1",
+        "expectedOldValue": null,
+        "value": "Explore three-dimensional kingdoms with Mario.",
+        "sourceFact": "Nintendo describes a 3D adventure in which Mario explores kingdoms with Cappy and collects Power Moons."
+      },
+      {
+        "attribute": "Feature Bullet 2",
+        "expectedOldValue": null,
+        "value": "Travel with Mario’s companion Cappy.",
+        "sourceFact": "Nintendo describes a 3D adventure in which Mario explores kingdoms with Cappy and collects Power Moons."
+      },
+      {
+        "attribute": "Feature Bullet 3",
+        "expectedOldValue": null,
+        "value": "Search the kingdoms for Power Moons.",
+        "sourceFact": "Nintendo describes a 3D adventure in which Mario explores kingdoms with Cappy and collects Power Moons."
+      }
+    ],
+    "sourceUrl": "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/",
+    "identityEvidence": "The US physical Nintendo Switch edition, item 105879, has GTIN 00045496590741 in the Nintendo product page."
+  },
+  {
+    "id": "warpaints-set",
+    "simulated": false,
+    "issuer": "The Army Painter",
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "gtin": "05713799806603",
+    "productName": "Warpaints Fanatic: Starter Set",
+    "productType": "Hobby Paint Set",
+    "packageType": "BaseUnit",
+    "mpn": "WP8066P",
+    "facts": "The product listing and its vendor field identify the brand as The Army Painter.",
+    "claims": [
+      {
+        "attribute": "Brand",
+        "expectedOldValue": "The Army Paintre",
+        "value": "The Army Painter",
+        "reference": { "kind": "manufacturer-brand", "brand": "The Army Painter" },
+        "sourceFact": "The product listing and its vendor field identify the brand as The Army Painter."
+      }
+    ],
+    "sourceUrl": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p",
+    "identityEvidence": "The manufacturer variant lists SKU WP8066P and barcode 5713799806603 for the starter set.",
+    "identityUrl": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-starter-set-wp8066p.js"
+  },
+  {
+    "id": "game-watch",
+    "simulated": false,
+    "issuer": "Nintendo",
+    "kind": "manufacturer-snapshot",
+    "observedOn": "2026-12-03",
+    "gtin": "00045496883041",
+    "productName": "Game & Watch: Super Mario Bros.",
+    "productType": "Console",
+    "packageType": "BaseUnit",
+    "mpn": "HXA-001",
+    "facts": "Nintendo announced the end of retailer shipments around March 31, 2021, with sales continuing while stock lasted. The archived US announcement confirms the same terms; current retailer inventory is unknown.",
+    "claims": [
+      {
+        "attribute": "Product Status",
+        "expectedOldValue": "Active",
+        "value": null,
+        "sourceFact": "Nintendo announced the end of retailer shipments around March 31, 2021, with sales continuing while stock lasted. The archived US announcement confirms the same terms; current retailer inventory is unknown.",
+        "reviewOnly": "Check remaining US sell-through stock with merchandising. The historical shipment cutoff does not establish this retailer’s current lifecycle status."
+      }
+    ],
+    "sourceUrl": "https://www.nintendo.com/en-gb/News/2021/March/Important-information-regarding-the-end-of-Super-Mario-Bros-35th-Anniversary-1931798.html",
+    "identityEvidence": "The US selling-unit identity is the previously matched Super Mario Bros. 35th anniversary handheld, model HXA-001, UPC 045496883041. The Nintendo notice identifies the anniversary edition.",
+    "identityUrl": "https://www.gamestop.com/toys-games/electronic-toys/products/nintendo-game-and-watch-super-mario-bros/234393.html"
+  }
+]

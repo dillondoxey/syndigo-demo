@@ -1,0 +1,326 @@
+[
+  {
+    "id": "odyssey-playasia-us-package",
+    "simulated": false,
+    "kind": "retailer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Playasia",
+    "market": "US",
+    "gtin": "00045496590741",
+    "productName": "Super Mario Odyssey",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "sourceUrl": "https://kr.play-asia.com/en/super-mario-odyssey/13/70d0zt",
+    "identityUrl": "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/",
+    "supportingUrls": [
+      "https://www.play-asia.com/en/info/packing"
+    ],
+    "identityEvidence": "Further Info identifies Version US, Item Code 045496590741, and Catalog No. HAC-P-AAACA-USA.",
+    "facts": "The retailer’s Further Info table lists the three sides of this physical game package in centimeters. Playasia describes separate outer boxes and inserts for shipping. The upright axes come from the independently published inch listing. The retailer labels its weight as product weight.",
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 10.5,
+          "UOM": "cm"
+        },
+        "fillOnly": true,
+        "sourceFact": "Further Info, Package Measures: 17 × 10.5 × 1.1 cm. The second reading is 10.5 cm. The merchant does not label an axis.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "unspecified",
+          "unit": "cm",
+          "packageDimensions": [
+            17,
+            10.5,
+            1.1
+          ]
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 17,
+          "UOM": "cm"
+        },
+        "fillOnly": true,
+        "sourceFact": "Further Info, Package Measures: 17 × 10.5 × 1.1 cm. The first reading is 17 cm. The merchant does not label an axis.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "unspecified",
+          "unit": "cm",
+          "packageDimensions": [
+            17,
+            10.5,
+            1.1
+          ]
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 1.1,
+          "UOM": "cm"
+        },
+        "fillOnly": true,
+        "sourceFact": "Further Info, Package Measures: 17 × 10.5 × 1.1 cm. The third reading is 1.1 cm. The merchant does not label an axis.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "unspecified",
+          "unit": "cm",
+          "packageDimensions": [
+            17,
+            10.5,
+            1.1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "odyssey-vast-us-unit",
+    "simulated": false,
+    "kind": "retailer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Vast",
+    "market": "US",
+    "gtin": "00045496590741",
+    "productName": "Super Mario Odyssey",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "sourceUrl": "https://vastvideogames.com/nintendo/switch/super-mario-odyssey-switch/",
+    "identityUrl": "https://www.nintendo.com/us/store/products/super-mario-odyssey-105879/",
+    "supportingUrls": [
+      "https://vastvideogames.com/retailers/"
+    ],
+    "identityEvidence": "Vast lists UPC 045496590741, MPN HACPAAACA and condition New. Nintendo identifies the corresponding US physical edition.",
+    "facts": "Vast gives dimensions for the new game and lists its 1 / 24 case pack separately. The three values agree with the independently labeled retail package in centimeters when converted at the printed precision. Weight scope is unspecified.",
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 4.13,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "Extra Information lists Width 4.13 (in). The sheet separately lists the case pack as 1 / 24.",
+        "measurement": {
+          "scope": "unspecified-unit",
+          "axis": "width",
+          "unit": "in",
+          "packageDimensions": [
+            4.13,
+            6.69,
+            0.43
+          ]
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 6.69,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "Extra Information lists Height 6.69 (in). The sheet separately lists the case pack as 1 / 24.",
+        "measurement": {
+          "scope": "unspecified-unit",
+          "axis": "height",
+          "unit": "in",
+          "packageDimensions": [
+            4.13,
+            6.69,
+            0.43
+          ]
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 0.43,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "Extra Information lists Depth 0.43 (in). The sheet separately lists the case pack as 1 / 24.",
+        "measurement": {
+          "scope": "unspecified-unit",
+          "axis": "depth",
+          "unit": "in",
+          "packageDimensions": [
+            4.13,
+            6.69,
+            0.43
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "pokopia-playasia-us-package",
+    "simulated": false,
+    "kind": "retailer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "Playasia",
+    "market": "US",
+    "gtin": "00045496906047",
+    "productName": "Pokémon Pokopia",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "sourceUrl": "https://kr.play-asia.com/en/pokemon-pokopia/13/70j1ez",
+    "identityUrl": "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/",
+    "supportingUrls": [
+      "https://www.play-asia.com/en/info/packing"
+    ],
+    "identityEvidence": "Further Info identifies Version US, Item Code 045496906047, and Catalog No. 906047. The listing identifies the Game Key Cart.",
+    "facts": "The retailer’s Further Info table lists the three sides of this physical game package in centimeters. Playasia describes separate outer boxes and inserts for shipping. The upright axes come from the independently published inch listing. The retailer labels its weight as product weight.",
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 10.5,
+          "UOM": "cm"
+        },
+        "fillOnly": true,
+        "sourceFact": "Further Info, Package Measures: 17 × 10.5 × 1.1 cm. The second reading is 10.5 cm. The merchant does not label an axis.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "unspecified",
+          "unit": "cm",
+          "packageDimensions": [
+            17,
+            10.5,
+            1.1
+          ]
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 17,
+          "UOM": "cm"
+        },
+        "fillOnly": true,
+        "sourceFact": "Further Info, Package Measures: 17 × 10.5 × 1.1 cm. The first reading is 17 cm. The merchant does not label an axis.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "unspecified",
+          "unit": "cm",
+          "packageDimensions": [
+            17,
+            10.5,
+            1.1
+          ]
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 1.1,
+          "UOM": "cm"
+        },
+        "fillOnly": true,
+        "sourceFact": "Further Info, Package Measures: 17 × 10.5 × 1.1 cm. The third reading is 1.1 cm. The merchant does not label an axis.",
+        "measurement": {
+          "scope": "consumer-package",
+          "axis": "unspecified",
+          "unit": "cm",
+          "packageDimensions": [
+            17,
+            10.5,
+            1.1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "pokopia-bjs-us-unit",
+    "simulated": false,
+    "kind": "retailer-snapshot",
+    "observedOn": "2026-12-03",
+    "issuer": "BJ's Wholesale Club",
+    "market": "US",
+    "gtin": "00045496906047",
+    "productName": "Pokémon Pokopia",
+    "productType": "Video Game",
+    "packageType": "BaseUnit",
+    "sourceUrl": "https://www.bjs.com/product/pokemon-pokopia---nintendo-switch-2/3000000000006269261/",
+    "identityUrl": "https://www.nintendo.com/us/store/products/pokemon-pokopia-121593/",
+    "supportingUrls": [
+      "https://vastvideogames.com/homepage-display/pokemon-pokopia-switch-2-game-key-card/"
+    ],
+    "identityEvidence": "UPC 45496906047 pads to 00045496906047. The supplier-provided Specifications say Nintendo Switch 2, and Product Features identifies the included game key card.",
+    "facts": "BJ’s publishes supplier-provided item dimensions for the physical game-key card. Width and height are named. Length is the remaining front-to-back dimension of this upright pack. The independently labeled retail package in centimeters agrees at the printed precision. Vast gives different unit figures without a retail-package definition (4.25 × 6.75 × 0.50 inches W/H/D).",
+    "claims": [
+      {
+        "attribute": "Package Width",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 4.13,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "Specifications, Item Dimensions, lists 0.43″L × 4.13″W × 6.69″H. W is the width.",
+        "measurement": {
+          "scope": "unspecified-unit",
+          "axis": "width",
+          "unit": "in",
+          "packageDimensions": [
+            4.13,
+            6.69,
+            0.43
+          ]
+        }
+      },
+      {
+        "attribute": "Package Height",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 6.69,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "Specifications, Item Dimensions, lists 0.43″L × 4.13″W × 6.69″H. H is the height.",
+        "measurement": {
+          "scope": "unspecified-unit",
+          "axis": "height",
+          "unit": "in",
+          "packageDimensions": [
+            4.13,
+            6.69,
+            0.43
+          ]
+        }
+      },
+      {
+        "attribute": "Package Depth",
+        "expectedOldValue": null,
+        "value": {
+          "Value": 0.43,
+          "UOM": "in"
+        },
+        "fillOnly": true,
+        "sourceFact": "Specifications, Item Dimensions, lists 0.43″L × 4.13″W × 6.69″H. L is the remaining dimension perpendicular to the front face defined by W and H.",
+        "measurement": {
+          "scope": "unspecified-unit",
+          "axis": "depth",
+          "unit": "in",
+          "packageDimensions": [
+            4.13,
+            6.69,
+            0.43
+          ]
+        }
+      }
+    ]
+  }
+]

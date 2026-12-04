@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Mario Kart 8 Deluxe",
+    "platform": "Nintendo Switch",
+    "publisher": "Nintendo",
+    "gtin": "00045496590475",
+    "model": "HACPAABPA",
+    "gameStopUrl": "https://www.gamestop.com/video-games/nintendo-switch/products/mario-kart-8-deluxe---nintendo-switch/141784.html",
+    "front": {
+      "observedOn": "2026-12-03",
+      "pageUrl": "https://mariokart8.nintendo.com/",
+      "imageUrl": "https://mariokart8.nintendo.com/assets/img/buy/box-art.png",
+      "orientation": "upright-portrait-thin-case",
+      "observation": "Nintendo's physical-edition artwork shows the complete thin Switch case, upright readable title, Switch branding and US ESRB E mark. The tallest edge runs vertically along the front. The intermediate edge spans the front horizontally. The shortest edge is the spine thickness."
+    },
+    "package": {
+      "observedOn": "2026-12-03",
+      "url": "https://kr.play-asia.com/en/mario-kart-8-deluxe/13/70av73",
+      "version": "US",
+      "edition": "Standard",
+      "upc": "045496590475",
+      "catalogNumber": "HAC-P-AABPA-USA",
+      "packageCm": [17, 10.5, 1.1]
+    },
+    "retailUnit": {
+      "observedOn": "2026-12-03",
+      "url": "https://www.bjs.com/product/mario-kart-8-deluxe-nintendo-switch/3000000000002681805",
+      "upc": "045496590475",
+      "itemInches": [0.43, 4.13, 6.69]
+    }
+  }
+]

@@ -1,0 +1,705 @@
+[
+  {
+    "Id": "79f3e9b1-7e43-5527-acb1-0cfeb3b37d79",
+    "Name": "GTIN",
+    "Group": "Identity",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "a7ffce56-60aa-5fd3-bff3-123f72ef756c",
+    "Name": "Product Name",
+    "Group": "Identity",
+    "DataType": "text",
+    "Localized": true,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "2f8493c2-c188-56dc-b197-5a307be55a7e",
+    "Name": "Brand",
+    "Group": "Identity",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "712bc5a4-f2ca-572b-8f0f-4f502e64a524",
+    "Name": "Manufacturer",
+    "Group": "Identity",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "1cf020f6-d0a0-53c4-bcce-3d54ad6e7d23",
+    "Name": "Manufacturer Part Number",
+    "Group": "Identity",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "1516e98a-09c8-5008-b3c5-9737864a3d95",
+    "Name": "Product Status",
+    "Group": "Identity",
+    "DataType": "enum",
+    "Localized": false,
+    "Options": [
+      "Active",
+      "Pre-Order",
+      "Discontinued"
+    ],
+    "HelpText": "Choose one of the listed values."
+  },
+  {
+    "Id": "b3a24b56-f6f4-5d14-abb3-e9d3c62d9d13",
+    "Name": "Short Description",
+    "Group": "Marketing",
+    "DataType": "text",
+    "Localized": true,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "89262fd8-cd05-573d-93d9-9538337fde66",
+    "Name": "Long Description",
+    "Group": "Marketing",
+    "DataType": "longtext",
+    "Localized": true,
+    "Options": [],
+    "HelpText": "Long-form product copy."
+  },
+  {
+    "Id": "cf7bc04b-cb1a-51d2-8f9a-4e5db6b5af72",
+    "Name": "Feature Bullet 1",
+    "Group": "Marketing",
+    "DataType": "text",
+    "Localized": true,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "a3e52a57-db46-50c3-87f6-41b755f8e3d9",
+    "Name": "Feature Bullet 2",
+    "Group": "Marketing",
+    "DataType": "text",
+    "Localized": true,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "6eccd640-fbac-5da6-af4b-4ecf5a3261b7",
+    "Name": "Feature Bullet 3",
+    "Group": "Marketing",
+    "DataType": "text",
+    "Localized": true,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "b9b05461-173d-54a0-9b8e-ac320f269e7e",
+    "Name": "Feature Bullet 4",
+    "Group": "Marketing",
+    "DataType": "text",
+    "Localized": true,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "6baf6069-e94c-5068-b6db-cbc5a56c6b89",
+    "Name": "Feature Bullet 5",
+    "Group": "Marketing",
+    "DataType": "text",
+    "Localized": true,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "c9cb6c59-ad60-5ac7-bca6-caccc74f172b",
+    "Name": "Search Keywords",
+    "Group": "Marketing",
+    "DataType": "text",
+    "Localized": true,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "d8cfbb6c-71c6-5bd0-bcae-065625ee2e3a",
+    "Name": "Product Type",
+    "Group": "Classification",
+    "DataType": "enum",
+    "Localized": false,
+    "Options": [
+      "Video Game",
+      "Console",
+      "Controller",
+      "Headset",
+      "Trading Card Game",
+      "Board Game",
+      "Model Kit",
+      "RC",
+      "Hobby Paint Set",
+      "Electronics",
+      "Toy"
+    ],
+    "HelpText": "Choose one of the listed values."
+  },
+  {
+    "Id": "51d8bee1-219c-5990-8f9f-e643b728ecb7",
+    "Name": "Target Audience",
+    "Group": "Classification",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "a0fbf559-8fb0-57a2-8e89-658c22916cb9",
+    "Name": "Primary Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "1929918f-9457-579e-b9f7-a9095e558d52",
+    "Name": "Back Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "dd49cc5f-bfd3-5dd7-a70d-6de880be0faa",
+    "Name": "Side Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "a6600d09-5389-5148-a0b7-be8a69f0c76b",
+    "Name": "Lifestyle Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "5b8ba3ee-da13-5ec0-9012-8d385d72a76d",
+    "Name": "Assembled Model Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "c52c9fac-9fcb-51bf-99ec-d4b047aae968",
+    "Name": "Contents Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "69944f1c-279c-53e8-8ee1-7dc58c7cc430",
+    "Name": "Screenshot 1 Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "4f9ebddc-53b8-5aa2-b3d9-5e4c0fdbaa52",
+    "Name": "Screenshot 2 Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "f772c6c8-899c-5d44-a8f8-abff1fcbf45d",
+    "Name": "Detail 1 Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "0eaf4fec-89b3-5b79-be5c-3575b190ccfb",
+    "Name": "Detail 2 Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "311b8c57-37bc-5a61-81c7-a79282bad104",
+    "Name": "Booklet Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "dcd197bf-fe31-5215-8abe-011e0ab3d983",
+    "Name": "Top Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "6990864b-40f2-5223-bb14-129626d79257",
+    "Name": "Display Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "d671d9ce-e2a6-5841-b8ba-922f35617648",
+    "Name": "Promotional Image",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "b9d7b1db-3471-55cf-9080-f35104ed6fe7",
+    "Name": "Screenshot",
+    "Group": "Assets",
+    "DataType": "asset",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An asset reference returned by the transfer service."
+  },
+  {
+    "Id": "25b2703d-a82e-5240-b0af-5f690dd1ff9d",
+    "Name": "Product Video URL",
+    "Group": "Assets",
+    "DataType": "url",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An absolute HTTP or HTTPS source URL."
+  },
+  {
+    "Id": "45044ca6-dbfb-5b6b-a159-7e6f034e7bc6",
+    "Name": "Manual/Instructions PDF",
+    "Group": "Assets",
+    "DataType": "url",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "An absolute HTTP or HTTPS source URL."
+  },
+  {
+    "Id": "e3d54abf-3689-54ca-b7c3-da4aae42a551",
+    "Name": "Product Height",
+    "Group": "Dimensions & logistics",
+    "DataType": "measure",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A positive numeric Value and a compatible UOM."
+  },
+  {
+    "Id": "b6fe5406-c1d8-535d-a8d3-5fde59e6560f",
+    "Name": "Product Width",
+    "Group": "Dimensions & logistics",
+    "DataType": "measure",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A positive numeric Value and a compatible UOM."
+  },
+  {
+    "Id": "984ea547-b988-5d18-939c-10b1796c1684",
+    "Name": "Product Depth",
+    "Group": "Dimensions & logistics",
+    "DataType": "measure",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A positive numeric Value and a compatible UOM."
+  },
+  {
+    "Id": "f543d6b9-4c5b-5777-8c7d-ded8e4b70d10",
+    "Name": "Product Weight",
+    "Group": "Dimensions & logistics",
+    "DataType": "measure",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A positive numeric Value and a compatible UOM."
+  },
+  {
+    "Id": "36c323f9-fec5-5585-9527-68fa3fdbc697",
+    "Name": "Package Height",
+    "Group": "Dimensions & logistics",
+    "DataType": "measure",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A positive numeric Value and a compatible UOM."
+  },
+  {
+    "Id": "b94ba5f8-1a25-5940-83fc-56bb8ac4577a",
+    "Name": "Package Width",
+    "Group": "Dimensions & logistics",
+    "DataType": "measure",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A positive numeric Value and a compatible UOM."
+  },
+  {
+    "Id": "42d7894d-d63b-53b3-b295-cdb6d91af85b",
+    "Name": "Package Depth",
+    "Group": "Dimensions & logistics",
+    "DataType": "measure",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A positive numeric Value and a compatible UOM."
+  },
+  {
+    "Id": "cc9166c1-9d4b-5329-a0f6-cc2bc8400512",
+    "Name": "Package Weight",
+    "Group": "Dimensions & logistics",
+    "DataType": "measure",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A positive numeric Value and a compatible UOM."
+  },
+  {
+    "Id": "dc360185-9db6-576c-97b2-10bab034164c",
+    "Name": "Country of Origin",
+    "Group": "Dimensions & logistics",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "e810b67d-b871-555d-a051-146ac8d94841",
+    "Name": "Case Pack Quantity",
+    "Group": "Dimensions & logistics",
+    "DataType": "number",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A nonnegative numeric value."
+  },
+  {
+    "Id": "99f3c936-c6d4-5497-9d72-40b09b011994",
+    "Name": "MSRP (USD)",
+    "Group": "Pricing & dates",
+    "DataType": "number",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A nonnegative numeric value."
+  },
+  {
+    "Id": "5213f0e2-002d-5b5c-b8cd-a0efa0350b74",
+    "Name": "Release Date",
+    "Group": "Pricing & dates",
+    "DataType": "date",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Calendar date in YYYY-MM-DD format."
+  },
+  {
+    "Id": "9f611891-d128-5d88-a6b4-fb8600d32efe",
+    "Name": "Street Date",
+    "Group": "Pricing & dates",
+    "DataType": "date",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Calendar date in YYYY-MM-DD format."
+  },
+  {
+    "Id": "282ad58a-d075-58e3-ba46-651c541f79d1",
+    "Name": "Discontinue Date",
+    "Group": "Pricing & dates",
+    "DataType": "date",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Calendar date in YYYY-MM-DD format."
+  },
+  {
+    "Id": "70c94665-9ca4-53b4-9cc0-c07f4e0ca314",
+    "Name": "Minimum Age (years)",
+    "Group": "Compliance & safety",
+    "DataType": "number",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A nonnegative numeric value."
+  },
+  {
+    "Id": "31240f44-0d61-59ea-b3b1-7cb20df55c7e",
+    "Name": "Choking Hazard Warning",
+    "Group": "Compliance & safety",
+    "DataType": "enum",
+    "Localized": false,
+    "Options": [
+      "None",
+      "Small Parts",
+      "Small Ball",
+      "Marble",
+      "Balloon"
+    ],
+    "HelpText": "Choose one of the listed values."
+  },
+  {
+    "Id": "80f92d40-e0ab-5d57-a0fb-177f2272547f",
+    "Name": "Prop 65 Warning",
+    "Group": "Compliance & safety",
+    "DataType": "boolean",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Use true or false."
+  },
+  {
+    "Id": "5f849c1f-3c74-599c-b40a-4b9e09a69b8f",
+    "Name": "Prop 65 Warning Text",
+    "Group": "Compliance & safety",
+    "DataType": "longtext",
+    "Localized": true,
+    "Options": [],
+    "HelpText": "Long-form product copy."
+  },
+  {
+    "Id": "3db40392-2e91-5133-9cd2-1bbd59303482",
+    "Name": "Batteries Required",
+    "Group": "Compliance & safety",
+    "DataType": "boolean",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Use true or false."
+  },
+  {
+    "Id": "0636443a-8cb3-563c-95ad-673a265e87a3",
+    "Name": "Batteries Included",
+    "Group": "Compliance & safety",
+    "DataType": "boolean",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Use true or false."
+  },
+  {
+    "Id": "50584327-4db4-5792-9011-8fc42121a359",
+    "Name": "Battery Type",
+    "Group": "Compliance & safety",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "83de1641-1835-5cee-a1b1-9958a240e597",
+    "Name": "Battery Quantity",
+    "Group": "Compliance & safety",
+    "DataType": "number",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A nonnegative numeric value."
+  },
+  {
+    "Id": "72afa38f-7b4e-5ea2-b8c8-22dc7e8a5a3b",
+    "Name": "Material",
+    "Group": "Compliance & safety",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "c3eb9f98-5882-51b1-8bb0-be44ef7e8d1a",
+    "Name": "Platform",
+    "Group": "Video game",
+    "DataType": "multienum",
+    "Localized": false,
+    "Options": [
+      "Nintendo Switch",
+      "Nintendo Switch 2",
+      "PlayStation 4",
+      "PlayStation 5",
+      "Xbox One",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "HelpText": "List of supported options."
+  },
+  {
+    "Id": "1e481552-c67b-5d1a-a270-3e00f5fe6d80",
+    "Name": "ESRB Rating",
+    "Group": "Video game",
+    "DataType": "enum",
+    "Localized": false,
+    "Options": [
+      "E",
+      "E10+",
+      "T",
+      "M",
+      "AO",
+      "RP"
+    ],
+    "HelpText": "Choose one of the listed values."
+  },
+  {
+    "Id": "fec10184-7728-53b8-86b9-3e1e7faff882",
+    "Name": "ESRB Content Descriptors",
+    "Group": "Video game",
+    "DataType": "multienum",
+    "Localized": false,
+    "Options": [
+      "Animated Blood",
+      "Blood",
+      "Blood and Gore",
+      "Cartoon Violence",
+      "Comic Mischief",
+      "Crude Humor",
+      "Fantasy Violence",
+      "Intense Violence",
+      "Language",
+      "Mild Fantasy Violence",
+      "Mild Language",
+      "Mild Suggestive Themes",
+      "Mild Violence",
+      "Simulated Gambling",
+      "Strong Language",
+      "Suggestive Themes",
+      "Violence"
+    ],
+    "HelpText": "List of supported options."
+  },
+  {
+    "Id": "131ce050-169d-54a8-84f4-cbe71f373283",
+    "Name": "Genre",
+    "Group": "Video game",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "41c16482-fcaf-5157-b2d9-9f5af81081c1",
+    "Name": "Publisher",
+    "Group": "Video game",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "a9f333c0-5bb8-50fc-9a57-b34f222a24b5",
+    "Name": "Developer",
+    "Group": "Video game",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "dede6471-b277-5868-9f0c-7f8abb54daa3",
+    "Name": "Number of Players",
+    "Group": "Video game",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "5a432387-8618-53d3-b1cd-77e5ca623a00",
+    "Name": "Online Features",
+    "Group": "Video game",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "7d47d9c2-1fb0-58fc-b0c6-f8e9d5194edf",
+    "Name": "Piece Count",
+    "Group": "Hobby",
+    "DataType": "number",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "A nonnegative numeric value."
+  },
+  {
+    "Id": "d4c43f2c-8c4d-53f0-a9ef-e38ef8d96aff",
+    "Name": "Scale",
+    "Group": "Hobby",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "0b1c2996-b2e2-5c8d-b5d1-1e4c448cc9a8",
+    "Name": "Skill Level",
+    "Group": "Hobby",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "5d0842f0-3ef8-5617-a5ff-ff553f9e93c6",
+    "Name": "Compatible With",
+    "Group": "Hobby",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "8e7d1121-ee14-589e-976d-068fbf556a94",
+    "Name": "Paint Type",
+    "Group": "Hobby",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "3085a707-5c28-564d-8072-a4786d8ce975",
+    "Name": "Paint Finish",
+    "Group": "Hobby",
+    "DataType": "text",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Text in the retailer vocabulary."
+  },
+  {
+    "Id": "9caf06da-c9b4-5b5f-871c-4a54e3f66c72",
+    "Name": "Data Source URL(s)",
+    "Group": "Governance",
+    "DataType": "url",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "List one or more absolute HTTP or HTTPS evidence URLs."
+  },
+  {
+    "Id": "5c8cd5c6-f50e-52f5-9070-4d55aa7d8d02",
+    "Name": "Last Verified Date",
+    "Group": "Governance",
+    "DataType": "date",
+    "Localized": false,
+    "Options": [],
+    "HelpText": "Calendar date in YYYY-MM-DD format."
+  }
+]
